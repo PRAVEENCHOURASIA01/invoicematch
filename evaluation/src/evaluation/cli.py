@@ -1,15 +1,26 @@
 import argparse
+import os
 import subprocess
 import tomllib
 from pathlib import Path
 
+from invoicematch.llm.providers import LlmFailed, Provider, load_llm_limits, provider_from
 from invoicematch.rules_file import load_rules
 
-from evaluation.paths import DATA, RESULTS, ROOT, RULES, SEEDS
+from evaluation.mapping import measure_layout, save_mapping, show_mapping, totals
+from evaluation.paths import DATA, LIMITS, RESULTS, ROOT, RULES, SEEDS
 from evaluation.report import build_report, save, show
 from evaluation.run import pair_seeds, run_split
+from evaluation.writing import cases_in, load_words, save_texts, show_texts, summarise_texts, write_all
 
 CODE = ("backend", "simulator", "config", "evaluation/src", "evaluation/seeds.toml", "evaluation/uv.lock")
+
+READY = {
+    "type": "object",
+    "properties": {"ready": {"type": "boolean"}},
+    "required": ["ready"],
+    "additionalProperties": False,
+}
 
 
 def git(*command: str) -> str:
@@ -33,6 +44,7 @@ def describe_run(split: str, pairs: list[tuple[int, str]]) -> dict:
 def read_arguments() -> argparse.Namespace:
     parser = argparse.ArgumentParser(prog="evaluation")
     parser.add_argument("--split", choices=("development", "test"), required=True)
+    parser.add_argument("--measure", choices=tuple(MEASURES), default="matching")
     parser.add_argument("--save", action="store_true")
     parser.add_argument("--data", type=Path, default=DATA)
     return parser.parse_args()
@@ -41,13 +53,72 @@ def read_arguments() -> argparse.Namespace:
 def main() -> None:
     arguments = read_arguments()
     split = tomllib.loads(SEEDS.read_text(encoding="utf-8"))[arguments.split]
-    pairs, rules = pair_seeds(split), load_rules(RULES)
-    run = describe_run(arguments.split, pairs)
+    MEASURES[arguments.measure](arguments, split)
+
+
+def refuse_uncommitted(arguments: argparse.Namespace, run: dict) -> None:
     if arguments.save and run["uncommitted_code_changes"]:
         raise SystemExit("Commit the code first, so the saved commit is the code that ran.")
+
+
+def working_provider() -> Provider | None:
+    provider = provider_from(os.environ, load_llm_limits(LIMITS))
+    if provider:
+        try:
+            provider.ask("Answer in JSON.", "Set ready to true.", READY)
+        except LlmFailed as failure:
+            raise SystemExit(f"The LLM does not answer: {failure}. Nothing was measured.") from None
+    return provider
+
+
+def measure_mapping(arguments: argparse.Namespace, split: dict) -> None:
+    provider = working_provider()
+    layouts, seed = split["layouts"], split["seeds"][0]
+    run = describe_run(arguments.split, [(seed, layout) for layout in layouts])
+    run["command"] += " --measure mapping"
+    run["model"] = provider.model if provider else None
+    run["column_mapping"] = "suggested, and compared with the true mapping of the layout"
+    refuse_uncommitted(arguments, run)
+    calls: list[dict] = []
+    scores = [
+        score
+        for layout in layouts
+        for score in measure_layout(layout, seed, layouts, arguments.data, provider, calls)
+    ]
+    report = {"run": run, "totals": totals(scores), "llm_calls": calls}
+    print(show_mapping(report))
+    if arguments.save:
+        save_mapping(RESULTS / arguments.split, report, scores)
+        print(f"\nSaved to {RESULTS.relative_to(ROOT) / arguments.split}")
+
+
+def measure_writing(arguments: argparse.Namespace, split: dict) -> None:
+    provider = working_provider()
+    if provider is None:
+        raise SystemExit("Set LLM_PROVIDER first.")
+    pairs, wording = pair_seeds(split), load_words()
+    run = describe_run(arguments.split, pairs)
+    run["command"] += " --measure writing"
+    run["model"] = provider.model
+    refuse_uncommitted(arguments, run)
+    texts = write_all(cases_in(pairs, arguments.data, load_rules(RULES)), wording, provider)
+    found = summarise_texts(texts)
+    print(show_texts({"totals": found}))
+    if arguments.save:
+        save_texts(RESULTS / arguments.split, run, found, texts)
+        print(f"\nSaved to {RESULTS.relative_to(ROOT) / arguments.split}")
+
+
+def measure_matching(arguments: argparse.Namespace, split: dict) -> None:
+    pairs, rules = pair_seeds(split), load_rules(RULES)
+    run = describe_run(arguments.split, pairs)
+    refuse_uncommitted(arguments, run)
     scored = run_split(pairs, arguments.data, rules)
     report = build_report(run, rules, scored)
     print(show(report["totals"]))
     if arguments.save:
         save(RESULTS / arguments.split, report, scored)
         print(f"\nSaved to {RESULTS.relative_to(ROOT) / arguments.split}")
+
+
+MEASURES = {"matching": measure_matching, "mapping": measure_mapping, "writing": measure_writing}
