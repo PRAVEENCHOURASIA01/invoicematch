@@ -38,7 +38,8 @@ The GSTR-2B check is separate. It protects the tax credit.
 | Amounts payable under the Act are rounded to the nearest rupee | Explains why small rounding differences are normal | [CGST Act, section 170][sec170] |
 | The main GST rates are 5% (merit), 18% (standard) and 40% (special de-merit) | The allowed-rate list in configuration | [PIB release on the 56th GST Council meeting][pib56], [PIB FAQ naming Notification 9/2025][pibfaq] |
 
-The State codes used in the simulated data come from the [e-invoice portal master codes][states].
+The State codes used in the simulated data and in `config/states.toml` come from the
+[e-invoice portal master codes][states]. The codes for other countries (96 and 99) are left out.
 The items, HSN codes and the rate given to each item are illustrative, not classification advice.
 
 ## 3. How the government's own tool matches
@@ -88,7 +89,7 @@ The proposals below were accepted on 24 December 2026.
 
 Credit and debit notes, reverse charge, imports, input service distributors, e-commerce operators, SEZ supplies,
 TDS, the 180-day payment rule and IMS actions. A row marked reverse charge goes to a person and is never
-cleared automatically.
+cleared automatically. A GSTR-2B row whose document type is not an invoice is set aside when the file is read.
 
 Section 16(2) also says that when goods on one invoice arrive in lots, credit is available only on the last lot.
 Version 1 checks quantities against receipts but does not decide when credit may be claimed.

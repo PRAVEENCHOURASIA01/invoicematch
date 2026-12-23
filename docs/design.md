@@ -176,10 +176,10 @@ Every table that holds visitor data has a `workspace_id`.
 
 | Table | Purpose | Main columns |
 |---|---|---|
-| `workspaces` | One anonymous visitor | `token_hash`, `expires_at`, `state` |
-| `uploads` | One file | `kind`, `source_name`, `file_hash`, `header_fingerprint`, `row_count`, `status` |
-| `column_mappings` | A proposed or approved mapping | `source_name`, `kind`, `header_fingerprint`, `fields`, `date_format`, `number_format`, `approved_at` |
-| `source_rows` | Each original row, unchanged | `upload_id`, `row_number`, `raw`, `issues` |
+| `workspaces` | One anonymous visitor | `token_hash`, `expires_at`, `state`, `data_version` |
+| `uploads` | One file | `kind`, `source_name`, `file_hash`, `headers`, `header_fingerprint`, `row_count`, `rows_set_aside`, `status` |
+| `column_mappings` | The approved mapping of a source | `source_name`, `kind`, `header_fingerprint`, `fields`, `date_format`, `number_format`, `approved_at` |
+| `source_rows` | Each original row, unchanged | `upload_id`, `row_number`, `raw`, `issues`, `set_aside` |
 | `request_counters` | Rate limits | `key`, `window_start`, `count` |
 
 **Business documents**
@@ -188,19 +188,19 @@ Every table that holds visitor data has a `workspace_id`.
 |---|---|---|
 | `purchase_order_lines` | What was ordered | `po_number`, `supplier_gstin`, `item_code`, `quantity`, `unit_price`, `gst_rate` |
 | `goods_receipt_lines` | What arrived | `grn_number`, `received_on`, `po_number`, `item_code`, `quantity` |
-| `invoices` | One per invoice | `entry_number`, `supplier_gstin`, `invoice_number`, `normalised_number`, `invoice_date`, `financial_year`, `po_number`, `place_of_supply`, `taxable_value`, `igst`, `cgst`, `sgst`, `cess`, `total` |
-| `invoice_lines` | Items on an invoice | `invoice_id`, `item_code`, `hsn`, `quantity`, `unit_price`, `taxable_value`, `gst_rate` |
-| `gstr2b_entries` | What the supplier reported | `return_period`, `supplier_gstin`, `invoice_number`, `normalised_number`, `invoice_date`, `taxable_value`, tax by head, `reverse_charge`, `itc_available`, `filed_on` |
+| `invoices` | One per invoice | `entry_number`, `supplier_gstin`, `invoice_number`, `invoice_date`, `po_number`, `place_of_supply`, `invoice_total` |
+| `invoice_lines` | Items on an invoice | `invoice_id`, `item_code`, `quantity`, `unit_price`, `taxable_value`, `gst_rate`, tax by head |
+| `gstr2b_entries` | What the supplier reported | `return_period`, `supplier_gstin`, `invoice_number`, `invoice_date`, `taxable_value`, tax by head, `reverse_charge`, `itc_available`, `itc_reason` |
 
 **Decisions**
 
 | Table | Purpose | Main columns |
 |---|---|---|
-| `match_runs` | One run of the engine | `engine_version`, `config_snapshot`, `started_at`, `finished_at` |
-| `match_results` | One outcome per invoice per run | `invoice_id`, `outcome`, `order_level`, `filing_level`, `overpayment_at_risk`, `credit_at_risk`, `review_status` |
-| `match_exceptions` | One per problem found | `result_id`, `type`, `rule_id`, `facts`, `amount_at_risk` |
-| `result_evidence` | Links a result to its source rows | `result_id`, `source_row_id`, `role` |
-| `drafts` | Explanations and messages, one row per version | `result_id`, `kind`, `text`, `author` |
+| `match_runs` | One run of the engine | `engine_version`, `config_snapshot`, `data_version`, `started_at`, `finished_at` |
+| `match_results` | One outcome per invoice per run | a copy of the invoice's number, date, supplier and total, `outcome`, `order_level`, `filing_level`, `overpayment_at_risk`, `credit_at_risk`, `amount_at_risk`, `fingerprint`, `review_status` |
+| `match_exceptions` | One per problem found | `result_id`, `type`, `rule_id`, `facts`, `overpayment`, `credit` |
+| `result_evidence` | Links a result to its source rows | `result_id`, `source_row_id` |
+| `drafts` (Phase 4) | Explanations and messages, one row per version | `result_id`, `kind`, `text`, `author` |
 | `audit_log` | Who did what, when and why | `occurred_at`, `actor_type`, `actor_name`, `action`, `subject`, `reason`, `details` |
 
 Why it looks like this:
@@ -210,6 +210,10 @@ Why it looks like this:
   only compared line by line.
 - **`entry_number` is the buyer's own booking number.** Two copies of one invoice share the supplier's number, so only
   the entry number tells them apart.
+- **A result copies the invoice's main details.** Removing a file deletes its invoices, but an old decision must still
+  make sense.
+- **Normalised numbers and financial years are not stored.** The engine works them out, so there is one place where that
+  rule can change.
 - **`config_snapshot` is saved with each run**, so an old decision can still be explained after a tolerance changes.
 - **A new run does not lose human decisions.** They carry over if the findings are identical. Otherwise the invoice
   reopens, and the audit log says why.
@@ -227,7 +231,9 @@ These two requirements conflict. The rule is:
 
 - The application has a function to add audit rows and none to change them.
 - Database triggers block every update, and block deletes unless the whole workspace is being purged.
-- After a purge only the workspace ID and its dates remain.
+- After a purge only the workspace ID, its state and its dates remain.
+
+More about files, workspaces and decisions over time: [api.md](api.md).
 
 ## 7. Folder structure
 
@@ -235,6 +241,8 @@ These two requirements conflict. The rule is:
 invoicematch/
   config/
     rules.toml               GST rates and tolerances
+    states.toml              GST State codes
+    limits.toml              file, request and workspace limits
   backend/
     migrations/              Alembic
     src/invoicematch/
@@ -242,8 +250,9 @@ invoicematch/
       rules_file.py          reads config/rules.toml
       ingest/                read files, map columns, parse, validate
       llm/                   provider interface, Ollama, hosted, guards, templates
-      store/                 tables, money type, queries
-      api/                   routes, workspaces, limits
+      store/                 tables, money type, workspace scope, audit log
+      workflow/              uploads, runs, reviews, reports: joins the parts above
+      api/                   routes and the shape of each answer
     tests/
   simulator/                 seeded generator, error injection, ERP layouts
   evaluation/

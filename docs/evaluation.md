@@ -22,7 +22,8 @@ scores and rows. Only the commit changes, if the project has moved on.
 | `engine.csv` | One row per invoice: expected and actual result |
 | `baseline.csv` | The same for the baseline |
 
-No LLM is used yet, so `model` is empty. The columns are mapped correctly in advance, so this measures matching only.
+No LLM is used yet, so `model` is empty. Files are read and validated by the same code as in the app. The columns are
+mapped correctly in advance, so this measures reading and matching, but not column mapping.
 
 ## What is compared
 
@@ -88,6 +89,7 @@ amount at risk was too low.
   duplicate rule, duplicate recall falls.
 - Small hand-made cases test every formula in the scoring.
 - All five development layouts give the engine exactly the same facts and decisions.
+- Uploading the same files through the API gives the same decision and amounts for every invoice.
 
 ## Limits
 
