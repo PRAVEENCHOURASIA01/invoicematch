@@ -6,7 +6,16 @@ from audit import Auditor
 
 from simulator.dataset import story_counts
 from simulator.money import invoice_line, tax_of, total_of
-from simulator.records import CLEARED, EXCEPTION_TYPES, NEEDS_REVIEW, PRICE, QUANTITY, WAITING, Item
+from simulator.records import (
+    CLEARED,
+    DUPLICATE,
+    EXCEPTION_TYPES,
+    NEEDS_REVIEW,
+    PRICE,
+    QUANTITY,
+    WAITING,
+    Item,
+)
 from simulator.world import World, with_line
 
 
@@ -78,3 +87,23 @@ def test_overpayment_follows_the_design_formulas(datasets):
             if auditor.check(entry.invoice) & {PRICE, QUANTITY}:
                 expected = max(Decimal(0), auditor.overpayment[entry.invoice.entry_number])
                 assert abs(entry.answer.overpayment - expected) <= Decimal("0.05"), entry.story
+
+
+def test_filed_number_agrees_with_gstr2b(datasets):
+    for dataset in datasets:
+        auditor = Auditor(dataset)
+        for entry in dataset.invoices:
+            filing = auditor.filing_for(entry.invoice)
+            is_copy = DUPLICATE in entry.answer.exceptions
+            assert entry.filed_number == (filing.number if filing and not is_copy else None)
+
+
+def test_twin_trap_has_a_lookalike_filing(datasets):
+    for dataset in datasets:
+        for entry in dataset.invoices:
+            if entry.story == "twin_invoice_filed_instead":
+                same_day = [f for f in dataset.filings if f.issued_on == entry.invoice.issued_on]
+                assert [
+                    f for f in same_day if f.total == entry.invoice.total and f.number != entry.invoice.number
+                ]
+                assert entry.filed_number is None

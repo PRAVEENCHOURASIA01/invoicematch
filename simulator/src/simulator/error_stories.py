@@ -1,10 +1,10 @@
 from dataclasses import replace
-from datetime import timedelta
+from datetime import date, timedelta
 from decimal import ROUND_CEILING, Decimal
 
 from simulator.clean_stories import clean_answer, joined, plain_case
 from simulator.money import ZERO, down_to_paise, invoice_line, percent_of, tax_of, to_paise, total_of
-from simulator.numbers import rewritten
+from simulator.numbers import mistyped, rewritten
 from simulator.records import (
     AMBIGUOUS,
     DUPLICATE,
@@ -22,6 +22,7 @@ from simulator.records import (
     Invoice,
     Order,
     OrderLine,
+    Receipt,
 )
 from simulator.world import World, ordered_quantities, split_quantities, with_line
 
@@ -254,6 +255,40 @@ def not_in_gstr2b(world: World) -> Case:
     return reanswered(case, problem((MISSING_GSTR2B,), case.orders[0].number, ZERO, credit), filings=())
 
 
+def order_for_two_equal_invoices(world: World) -> tuple[Order, list[Decimal], date, tuple[Receipt, ...]]:
+    supplier = world.supplier()
+    item = world.pick_items(supplier, 1, taxed=True)[0]
+    half = [world.quantity(item)]
+    order = world.order_of(supplier, [OrderLine(item, half[0] * 2, world.unit_price(item))])
+    issued_on = world.day(4, 28)
+    return (
+        order,
+        half,
+        issued_on,
+        (
+            world.receipt(order, half, issued_on),
+            world.receipt(order, half, issued_on),
+        ),
+    )
+
+
+def twin_invoice_filed_instead(world: World) -> Case:
+    order, half, issued_on, receipts = order_for_two_equal_invoices(world)
+    booked, never_booked = world.invoice(order, half, issued_on), world.invoice(order, half, issued_on)
+    answer = problem((MISSING_GSTR2B,), order.number, ZERO, tax_of(booked.lines))
+    return Case((order,), receipts, (Booking(booked, answer),), (world.filing(never_booked),))
+
+
+def repeated_invoice_mistyped(world: World) -> Case:
+    order, half, issued_on, receipts = order_for_two_equal_invoices(world)
+    first = world.invoice(order, half, issued_on)
+    later = first.booked_on + timedelta(days=world.rng.randint(5, 15))
+    copy = replace(first, number=mistyped(first.number, world.rng), booked_on=later)
+    answer = problem((DUPLICATE,), order.number, copy.total)
+    bookings = (Booking(first, clean_answer(order)), Booking(copy, answer))
+    return Case((order,), receipts, bookings, (world.filing(first),))
+
+
 def order_left_out(world: World, order: Order, order_number: str | None) -> Case:
     quantities, issued_on = ordered_quantities(order), world.day(4, 28)
     invoice = replace(world.invoice(order, quantities, issued_on), quoted_order="")
@@ -306,11 +341,13 @@ ERROR_STORIES = {
         credit_not_available,
         repeated_invoice,
         repeated_invoice_reformatted,
+        repeated_invoice_mistyped,
         order_unknown,
         order_not_quoted,
         order_of_other_supplier,
         not_received,
         not_in_gstr2b,
+        twin_invoice_filed_instead,
         two_orders_fit,
         one_order_fits,
         price_quantity_and_gstr2b,

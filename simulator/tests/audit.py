@@ -41,7 +41,7 @@ class Auditor:
     def check(self, invoice):
         identity = (
             invoice.supplier.gstin,
-            same_number_key(invoice.number),
+            same_number_key(invoice.official_number),
             financial_year(invoice.issued_on),
         )
         if identity in self.seen:
@@ -105,15 +105,12 @@ class Auditor:
         return any(abs(a - b) > TAX_GAP for a, b in zip(charged, tax_heads(filing), strict=True))
 
     def filing_for(self, invoice):
-        taxable = sum(line.taxable for line in invoice.lines)
         matches = [
             filing
             for filing in self.dataset.filings
             if filing.supplier == invoice.supplier
             and filing.issued_on == invoice.issued_on
-            and (
-                same_number_key(filing.number) == same_number_key(invoice.number) or filing.taxable == taxable
-            )
+            and filing.number == invoice.official_number
         ]
         assert len(matches) <= 1
         return matches[0] if matches else None

@@ -1,8 +1,9 @@
 from dataclasses import replace
+from datetime import date
 
 from simulator.clean_stories import CLEAN_STORIES
 from simulator.error_stories import ERROR_STORIES
-from simulator.records import AnsweredInvoice, Case, Dataset
+from simulator.records import DUPLICATE, AnsweredInvoice, Booking, Case, Dataset
 from simulator.world import World, ordered_quantities
 
 APRIL = 4
@@ -38,9 +39,21 @@ def background(world: World) -> list[Case]:
     return unbooked + [open_order(world) for _ in range(world.scenarios["open_orders"])]
 
 
+def filed_number(booking: Booking, filed: set[tuple[str, str, date]]) -> str | None:
+    invoice = booking.invoice
+    identity = (invoice.supplier.gstin, invoice.official_number, invoice.issued_on)
+    is_copy = DUPLICATE in booking.answer.exceptions
+    return invoice.official_number if identity in filed and not is_copy else None
+
+
 def number_entries(world: World, told: list[tuple[str, Case]]) -> tuple[AnsweredInvoice, ...]:
+    filed = {
+        (filing.supplier.gstin, filing.number, filing.issued_on)
+        for _, case in told
+        for filing in case.filings
+    }
     booked = [
-        AnsweredInvoice(story, booking.invoice, booking.answer)
+        AnsweredInvoice(story, booking.invoice, booking.answer, filed_number(booking, filed))
         for story, case in told
         for booking in case.bookings
     ]

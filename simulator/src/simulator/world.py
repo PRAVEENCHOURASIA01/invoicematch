@@ -112,15 +112,17 @@ class World:
             invoice_line(line.item, quantity, line.unit_price, line.item.rate, same_state)
             for line, quantity in zip(order.lines, quantities, strict=True)
         )
+        official_number = number or self.invoice_number(order.supplier, issued_on)
         return Invoice(
             supplier=order.supplier,
-            number=number or self.invoice_number(order.supplier, issued_on),
+            number=official_number,
             issued_on=issued_on,
             booked_on=issued_on + timedelta(days=self.rng.randint(0, 4)),
             quoted_order=order.number,
             place_of_supply=place,
             lines=lines,
             total=total_of(lines),
+            official_number=official_number,
         )
 
     def filing(self, invoice: Invoice) -> Filing:

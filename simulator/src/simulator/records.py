@@ -99,6 +99,7 @@ class Invoice:
     place_of_supply: str
     lines: tuple[InvoiceLine, ...]
     total: Decimal
+    official_number: str
     entry_number: str = ""
 
 
@@ -147,6 +148,7 @@ class AnsweredInvoice:
     story: str
     invoice: Invoice
     answer: Answer
+    filed_number: str | None
 
 
 @dataclass(frozen=True)

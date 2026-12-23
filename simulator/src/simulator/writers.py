@@ -52,6 +52,7 @@ def answer_entry(entry: AnsweredInvoice) -> dict:
         "outcome": entry.answer.outcome,
         "exceptions": list(entry.answer.exceptions),
         "order_number": entry.answer.order_number,
+        "filed_number": entry.filed_number,
         "invoice_total": str(entry.invoice.total),
         "overpayment": str(entry.answer.overpayment),
         "credit_at_risk": str(entry.answer.credit_at_risk),
