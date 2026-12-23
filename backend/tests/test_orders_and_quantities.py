@@ -1,3 +1,4 @@
+from dataclasses import replace
 from datetime import timedelta
 
 import pytest
@@ -200,3 +201,22 @@ def test_equal_invoices_for_different_orders_are_not_copies():
     orders, receipts = [order_line(), order_line("PO-2")], [receipt_line(), receipt_line("PO-2")]
     results = run([first, second], orders=orders, receipts=receipts, filings=[filing_of(first)])
     assert types_of(results["V-2"]) == ["missing_from_gstr2b"]
+
+
+def test_item_on_two_lines_uses_up_both_quantities():
+    first = invoice("V-1", "INV/001", [invoice_line(quantity=60), invoice_line(quantity=40)])
+    second = invoice("V-2", "INV/002", [invoice_line(quantity=60)])
+    results = run([first, second])
+    assert results["V-1"].outcome == Outcome.CLEARED
+    assert results["V-2"].findings[0].facts["extra_quantity"] == 60
+
+
+def test_rejected_invoice_does_not_use_up_quantity():
+    rejected = replace(invoice("V-1", "INV/001"), rejected=True)
+    corrected = invoice("V-2", "INV/002")
+    assert run([rejected, corrected])["V-2"].outcome == Outcome.CLEARED
+    assert run([invoice("V-1", "INV/001"), corrected])["V-2"].outcome == Outcome.NEEDS_REVIEW
+
+
+def test_receipt_rows_are_part_of_the_evidence_of_a_cleared_invoice():
+    assert "receipt:1:PO-1:A" in run_one().row_ids

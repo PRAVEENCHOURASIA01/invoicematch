@@ -60,7 +60,8 @@ def reconcile(documents: Documents, rules: Rules) -> tuple[Result, ...]:
             results.append(repeat_result(invoice, link, repeats[invoice.entry_number]))
             continue
         lines, unmatched = settle(invoice, link, received, billed)
-        billed.update({line.agreed.row_id: line.payable for line in lines})
+        if not invoice.rejected:
+            billed.update(quantities_used(lines))
         filing = filings[invoice.entry_number]
         supported = supported_tax(invoice, lines)
         findings = [
@@ -74,7 +75,7 @@ def reconcile(documents: Documents, rules: Rules) -> tuple[Result, ...]:
             *check_filing(invoice, filing, documents.gstr2b_covers_until, supported, rules),
         ]
         waiting = filing.filing is None and is_not_due(invoice, documents.gstr2b_covers_until)
-        results.append(build_result(invoice, link, filing, findings, waiting, supported))
+        results.append(build_result(invoice, link, filing, findings, waiting, supported, lines))
     return tuple(results)
 
 
@@ -111,6 +112,13 @@ def settle(
     return lines, []
 
 
+def quantities_used(lines: Sequence[SettledLine]) -> Counter[str]:
+    used: Counter[str] = Counter()
+    for line in lines:
+        used[line.agreed.row_id] += line.payable
+    return used
+
+
 def unmatched_items(invoice: Invoice, order: Order, problems: list[tuple[str, list[OrderLine]]]) -> Finding:
     absent = tuple(code for code, agreed in problems if not agreed)
     repeated = tuple(code for code, agreed in problems if agreed)
@@ -144,12 +152,14 @@ def build_result(
     findings: list[Finding],
     waiting: bool,
     supported: Decimal,
+    lines: Sequence[SettledLine] = (),
 ) -> Result:
     overpayment, credit = amounts_at_risk(invoice, findings, supported)
     rows = (
         *invoice_rows(invoice),
         *(row for finding in findings for row in finding.row_ids),
         *(line.row_id for line in (link.order.lines if link.order else ())),
+        *(row for line in lines for row in line.receipt_rows),
         *((filing.filing.row_id,) if filing.filing else ()),
     )
     return Result(

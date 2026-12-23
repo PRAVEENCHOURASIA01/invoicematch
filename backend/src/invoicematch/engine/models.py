@@ -96,6 +96,7 @@ class Invoice:
     place_of_supply: str
     total: Decimal
     lines: tuple[InvoiceLine, ...]
+    rejected: bool = False
 
 
 @dataclass(frozen=True)
