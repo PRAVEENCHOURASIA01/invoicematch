@@ -74,3 +74,28 @@ def test_saved_result_is_the_same_every_time(scored, tmp_path):
         assert path.read_bytes() == (tmp_path / "second" / path.name).read_bytes()
     saved = json.loads((tmp_path / "first" / "report.json").read_text(), parse_float=Decimal)
     assert saved["totals"]["engine"]["invoices"] == len(scored["engine"])
+
+
+@pytest.mark.parametrize(
+    "check",
+    [
+        "check_order_link",
+        "check_receipts",
+        "check_prices",
+        "check_quantities",
+        "check_rates_against_order",
+        "check_invoice_itself",
+        "check_filing",
+    ],
+)
+def test_switching_off_any_check_lets_bad_invoices_through(check, monkeypatch, tmp_path):
+    monkeypatch.setattr(f"invoicematch.engine.reconcile.{check}", lambda *arguments: [])
+    result = score(run_dataset(1, "zoho_style", tmp_path, RULE_VALUES)["engine"])
+    assert result["wrongly_cleared"]["count"] + result["wrongly_left_waiting"]["count"] > 0
+
+
+@pytest.mark.parametrize("finder", ["repeats_by_number", "repeats_by_content"])
+def test_both_duplicate_rules_are_needed(finder, monkeypatch, tmp_path):
+    monkeypatch.setattr(f"invoicematch.engine.reconcile.{finder}", lambda *arguments: {})
+    result = score(run_dataset(1, "zoho_style", tmp_path, RULE_VALUES)["engine"])
+    assert Decimal(result["exceptions"]["duplicate_invoice"]["recall"]) < 1
