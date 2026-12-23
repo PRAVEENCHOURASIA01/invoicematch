@@ -79,7 +79,7 @@ seed-1-sap_style,VCH-000531,number_format_differs,114962.19,cleared,cleared,,,PO
 seed-1-sap_style,VCH-000532,repeated_invoice,183680.62,cleared,cleared,,,PO-1303,PO-1303,True,INV/137,INV/137,0.00,0.00,0.00,0.00
 seed-1-sap_style,VCH-000533,exact_match,20901.58,cleared,cleared,,,PO-1347,PO-1347,True,SP-26-27-0120,SP-26-27-0120,0.00,0.00,0.00,0.00
 seed-1-sap_style,VCH-000534,exact_match,109535.17,cleared,cleared,,,PO-1288,PO-1288,True,INV/125,INV/125,0.00,0.00,0.00,0.00
-seed-1-sap_style,VCH-000535,repeated_invoice_mistyped,35501.45,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1260,PO-1260,True,,,35501.45,0.00,0.00,10143.27
+seed-1-sap_style,VCH-000535,repeated_invoice_mistyped,35501.45,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1260,PO-1260,True,,,35501.45,35501.45,0.00,0.00
 seed-1-sap_style,VCH-000536,exact_match,195914.95,cleared,cleared,,,PO-1230,PO-1230,True,OV0146,OV0146,0.00,0.00,0.00,0.00
 seed-1-sap_style,VCH-000537,billed_less_than_received,171985.84,cleared,cleared,,,PO-1132,PO-1132,True,SVT/26-27/147,SVT/26-27/147,0.00,0.00,0.00,0.00
 seed-1-sap_style,VCH-000538,number_mistyped_by_clerk,100439.32,cleared,needs_review,,missing_from_gstr2b,PO-1336,PO-1336,True,00149,,0.00,0.00,0.00,11532.60
@@ -102,7 +102,7 @@ seed-1-sap_style,VCH-000554,similar_invoice_numbers,202068.52,cleared,cleared,,,
 seed-1-sap_style,VCH-000555,number_format_differs,44208.41,cleared,cleared,,,PO-1259,PO-1259,True,KP/26-27/0132,KP/26-27/0132,0.00,0.00,0.00,0.00
 seed-1-sap_style,VCH-000556,exact_match,31959.66,cleared,cleared,,,PO-1375,PO-1375,True,INV/124,INV/124,0.00,0.00,0.00,0.00
 seed-1-sap_style,VCH-000557,two_orders_fit,55624.54,needs_review,needs_review,ambiguous_match,ambiguous_match,,,False,YF00127,YF00127,55624.54,55624.54,0.00,0.00
-seed-1-sap_style,VCH-000558,repeated_invoice_mistyped,42580.96,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1247,PO-1247,True,,,42580.96,0.00,0.00,6495.40
+seed-1-sap_style,VCH-000558,repeated_invoice_mistyped,42580.96,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1247,PO-1247,True,,,42580.96,42580.96,0.00,0.00
 seed-1-sap_style,VCH-000559,two_invoices_one_delivery,19104.12,cleared,cleared,,,PO-1269,PO-1269,True,KE-0123,KE-0123,0.00,0.00,0.00,0.00
 seed-1-sap_style,VCH-000560,partial_deliveries,29459.08,cleared,cleared,,,PO-1381,PO-1381,True,SP-26-27-0128,SP-26-27-0128,0.00,0.00,0.00,0.00
 seed-1-sap_style,VCH-000561,rounding_difference,22210.00,cleared,cleared,,,PO-1003,PO-1003,True,YF00118,YF00118,0.00,0.00,0.00,0.00
@@ -227,7 +227,7 @@ seed-1-sap_style,VCH-000679,exact_match,53921.80,cleared,cleared,,,PO-1352,PO-13
 seed-1-sap_style,VCH-000680,price_within_limit,17897.86,cleared,cleared,,,PO-1328,PO-1328,True,CC/26-27/0133,CC/26-27/0133,0.00,0.00,0.00,0.00
 seed-1-sap_style,VCH-000681,partial_deliveries,51324.77,cleared,cleared,,,PO-1121,PO-1121,True,000125,000125,0.00,0.00,0.00,0.00
 seed-1-sap_style,VCH-000682,not_due_in_gstr2b,65403.73,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1256,PO-1256,True,,,0.00,0.00,0.00,0.00
-seed-1-sap_style,VCH-000683,repeated_invoice_mistyped,28572.05,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1028,PO-1028,True,,,28572.05,0.00,0.00,4358.45
+seed-1-sap_style,VCH-000683,repeated_invoice_mistyped,28572.05,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1028,PO-1028,True,,,28572.05,28572.05,0.00,0.00
 seed-1-sap_style,VCH-000684,repeated_invoice_reformatted,36215.63,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1007,PO-1007,True,,,36215.63,36215.63,0.00,0.00
 seed-1-sap_style,VCH-000685,not_due_in_gstr2b,67794.86,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1312,PO-1312,True,,,0.00,0.00,0.00,0.00
 seed-1-sap_style,VCH-000686,repeated_invoice_reformatted,222304.24,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1146,PO-1146,True,,,222304.24,222304.24,0.00,0.00
@@ -286,7 +286,7 @@ seed-2-tally_style,VCH-000758,exact_match,56097.03,cleared,cleared,,,PO-1035,PO-
 seed-2-tally_style,VCH-000759,partial_deliveries,19404.75,cleared,cleared,,,PO-1063,PO-1063,True,000147,000147,0.00,0.00,0.00,0.00
 seed-2-tally_style,VCH-000760,second_invoice_overbills,23417.94,cleared,cleared,,,PO-1275,PO-1275,True,CC/26-27/0148,CC/26-27/0148,0.00,0.00,0.00,0.00
 seed-2-tally_style,VCH-000761,exact_match,194069.01,cleared,cleared,,,PO-1347,PO-1347,True,000140,000140,0.00,0.00,0.00,0.00
-seed-2-tally_style,VCH-000762,repeated_invoice_mistyped,20125.12,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1218,PO-1218,True,,,20125.12,0.00,0.00,3069.93
+seed-2-tally_style,VCH-000762,repeated_invoice_mistyped,20125.12,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1218,PO-1218,True,,,20125.12,20125.12,0.00,0.00
 seed-2-tally_style,VCH-000763,number_format_differs,26398.26,cleared,cleared,,,PO-1277,PO-1277,True,INV/131,INV/131,0.00,0.00,0.00,0.00
 seed-2-tally_style,VCH-000764,exact_match,14281.63,cleared,cleared,,,PO-1351,PO-1351,True,CC/26-27/0135,CC/26-27/0135,0.00,0.00,0.00,0.00
 seed-2-tally_style,VCH-000765,exact_match,109046.53,cleared,cleared,,,PO-1384,PO-1384,True,YF00111,YF00111,0.00,0.00,0.00,0.00
@@ -467,13 +467,13 @@ seed-2-tally_style,VCH-000939,billed_less_than_received,93229.15,cleared,cleared
 seed-2-tally_style,VCH-000940,two_invoices_one_delivery,80883.89,cleared,cleared,,,PO-1207,PO-1207,True,YF00118,YF00118,0.00,0.00,0.00,0.00
 seed-2-tally_style,VCH-000941,not_due_in_gstr2b,233632.60,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1386,PO-1386,True,,,0.00,0.00,0.00,0.00
 seed-2-tally_style,VCH-000942,repeated_invoice,57761.89,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1213,PO-1213,True,,,57761.89,57761.89,0.00,0.00
-seed-2-tally_style,VCH-000943,repeated_invoice_mistyped,41813.01,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1304,PO-1304,True,,,41813.01,0.00,0.00,6378.26
+seed-2-tally_style,VCH-000943,repeated_invoice_mistyped,41813.01,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1304,PO-1304,True,,,41813.01,41813.01,0.00,0.00
 seed-2-tally_style,VCH-000944,repeated_invoice_reformatted,63990.05,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1322,PO-1322,True,,,63990.05,63990.05,0.00,0.00
 seed-2-tally_style,VCH-000945,not_due_in_gstr2b,289304.59,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1220,PO-1220,True,,,0.00,0.00,0.00,0.00
 seed-2-tally_style,VCH-000946,not_due_in_gstr2b,46972.76,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1357,PO-1357,True,,,0.00,0.00,0.00,0.00
 seed-2-tally_style,VCH-000947,not_due_in_gstr2b,58837.92,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1129,PO-1129,True,,,0.00,0.00,0.00,0.00
 seed-2-tally_style,VCH-000948,not_due_in_gstr2b,159561.61,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1279,PO-1279,True,,,0.00,0.00,0.00,0.00
-seed-2-tally_style,VCH-000949,repeated_invoice_mistyped,58954.10,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1017,PO-1017,True,,,58954.10,0.00,0.00,8993.00
+seed-2-tally_style,VCH-000949,repeated_invoice_mistyped,58954.10,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1017,PO-1017,True,,,58954.10,58954.10,0.00,0.00
 seed-2-tally_style,VCH-000950,not_due_in_gstr2b,47929.28,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1318,PO-1318,True,,,0.00,0.00,0.00,0.00
 seed-2-tally_style,VCH-000951,not_due_in_gstr2b,36538.34,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1226,PO-1226,True,,,0.00,0.00,0.00,0.00
 seed-2-tally_style,VCH-000952,not_due_in_gstr2b,47423.74,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1031,PO-1031,True,,,0.00,0.00,0.00,0.00
@@ -612,7 +612,7 @@ seed-3-zoho_style,VCH-000423,number_format_differs,98313.26,cleared,cleared,,,PO
 seed-3-zoho_style,VCH-000424,partial_deliveries,52912.79,cleared,cleared,,,PO-1225,PO-1225,True,CC/26-27/0148,CC/26-27/0148,0.00,0.00,0.00,0.00
 seed-3-zoho_style,VCH-000425,partial_deliveries,49197.98,cleared,cleared,,,PO-1216,PO-1216,True,KP/26-27/0146,KP/26-27/0146,0.00,0.00,0.00,0.00
 seed-3-zoho_style,VCH-000426,repeated_invoice,25440.53,cleared,cleared,,,PO-1026,PO-1026,True,00147,00147,0.00,0.00,0.00,0.00
-seed-3-zoho_style,VCH-000427,repeated_invoice_mistyped,106384.20,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1142,PO-1142,True,,,106384.20,0.00,0.00,16228.10
+seed-3-zoho_style,VCH-000427,repeated_invoice_mistyped,106384.20,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1142,PO-1142,True,,,106384.20,106384.20,0.00,0.00
 seed-3-zoho_style,VCH-000428,exact_match,175845.17,cleared,cleared,,,PO-1329,PO-1329,True,OV0126,OV0126,0.00,0.00,0.00,0.00
 seed-3-zoho_style,VCH-000429,number_format_differs,162846.04,cleared,cleared,,,PO-1045,PO-1045,True,OV0127,OV0127,0.00,0.00,0.00,0.00
 seed-3-zoho_style,VCH-000430,exact_match,134373.60,cleared,cleared,,,PO-1056,PO-1056,True,OV0123,OV0123,0.00,0.00,0.00,0.00
@@ -706,7 +706,7 @@ seed-3-zoho_style,VCH-000517,two_invoices_one_delivery,91078.29,cleared,cleared,
 seed-3-zoho_style,VCH-000518,similar_invoice_numbers,47469.87,cleared,cleared,,,PO-1395,PO-1395,True,A1-1,A1-1,0.00,0.00,0.00,0.00
 seed-3-zoho_style,VCH-000519,repeated_invoice_reformatted,43174.12,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1140,PO-1140,True,,,43174.12,43174.12,0.00,0.00
 seed-3-zoho_style,VCH-000520,repeated_invoice,54205.32,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1092,PO-1092,True,,,54205.32,54205.32,0.00,0.00
-seed-3-zoho_style,VCH-000521,repeated_invoice_mistyped,68781.02,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1229,PO-1229,True,,,68781.02,0.00,0.00,10492.02
+seed-3-zoho_style,VCH-000521,repeated_invoice_mistyped,68781.02,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1229,PO-1229,True,,,68781.02,68781.02,0.00,0.00
 seed-3-zoho_style,VCH-000522,not_due_in_gstr2b,113085.02,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1336,PO-1336,True,,,0.00,0.00,0.00,0.00
 seed-3-zoho_style,VCH-000523,not_due_in_gstr2b,245371.36,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1033,PO-1033,True,,,0.00,0.00,0.00,0.00
 seed-3-zoho_style,VCH-000524,not_due_in_gstr2b,96733.00,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1243,PO-1243,True,,,0.00,0.00,0.00,0.00
@@ -715,7 +715,7 @@ seed-3-zoho_style,VCH-000526,not_due_in_gstr2b,245313.69,waiting_for_gstr2b,wait
 seed-3-zoho_style,VCH-000527,not_due_in_gstr2b,156705.58,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1278,PO-1278,True,,,0.00,0.00,0.00,0.00
 seed-3-zoho_style,VCH-000528,not_due_in_gstr2b,14931.84,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1223,PO-1223,True,,,0.00,0.00,0.00,0.00
 seed-3-zoho_style,VCH-000529,not_due_in_gstr2b,30309.26,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1242,PO-1242,True,,,0.00,0.00,0.00,0.00
-seed-3-zoho_style,VCH-000530,repeated_invoice_mistyped,22220.22,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1318,PO-1318,True,,,22220.22,0.00,0.00,1058.10
+seed-3-zoho_style,VCH-000530,repeated_invoice_mistyped,22220.22,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1318,PO-1318,True,,,22220.22,22220.22,0.00,0.00
 seed-4-oracle_style,VCH-000656,filed_late,163104.75,cleared,cleared,,,PO-1136,PO-1136,True,CC/26-27/0131,CC/26-27/0131,0.00,0.00,0.00,0.00
 seed-4-oracle_style,VCH-000657,filed_late,124549.63,cleared,cleared,,,PO-1334,PO-1334,True,KE-0149,KE-0149,0.00,0.00,0.00,0.00
 seed-4-oracle_style,VCH-000658,filed_late,257096.72,cleared,cleared,,,PO-1326,PO-1326,True,SP-26-27-0137,SP-26-27-0137,0.00,0.00,0.00,0.00
@@ -890,7 +890,7 @@ seed-4-oracle_style,VCH-000826,partial_deliveries,146364.00,cleared,cleared,,,PO
 seed-4-oracle_style,VCH-000827,exact_match,191516.01,cleared,cleared,,,PO-1138,PO-1138,True,KE-0140,KE-0140,0.00,0.00,0.00,0.00
 seed-4-oracle_style,VCH-000828,exact_match,62877.57,cleared,cleared,,,PO-1378,PO-1378,True,000140,000140,0.00,0.00,0.00,0.00
 seed-4-oracle_style,VCH-000829,exact_match,188660.47,cleared,cleared,,,PO-1263,PO-1263,True,SP-26-27-0131,SP-26-27-0131,0.00,0.00,0.00,0.00
-seed-4-oracle_style,VCH-000830,repeated_invoice_mistyped,29508.12,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1146,PO-1146,True,,,29508.12,0.00,0.00,1405.14
+seed-4-oracle_style,VCH-000830,repeated_invoice_mistyped,29508.12,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1146,PO-1146,True,,,29508.12,29508.12,0.00,0.00
 seed-4-oracle_style,VCH-000831,exact_match,44219.44,cleared,cleared,,,PO-1246,PO-1246,True,000137,000137,0.00,0.00,0.00,0.00
 seed-4-oracle_style,VCH-000832,billed_less_than_received,43686.87,cleared,cleared,,,PO-1359,PO-1359,True,000148,000148,0.00,0.00,0.00,0.00
 seed-4-oracle_style,VCH-000833,repeated_invoice_reformatted,114741.44,cleared,cleared,,,PO-1250,PO-1250,True,TSW-00138,TSW-00138,0.00,0.00,0.00,0.00
@@ -941,13 +941,13 @@ seed-4-oracle_style,VCH-000877,similar_invoice_numbers,179731.56,cleared,cleared
 seed-4-oracle_style,VCH-000878,not_received,159148.75,needs_review,needs_review,missing_goods_receipt,missing_goods_receipt,PO-1340,PO-1340,True,TSW-00140,TSW-00140,159148.75,159148.75,0.00,0.00
 seed-4-oracle_style,VCH-000879,number_format_differs,11262.47,cleared,cleared,,,PO-1107,PO-1107,True,00116,00116,0.00,0.00,0.00,0.00
 seed-4-oracle_style,VCH-000880,second_invoice_overbills,23248.79,needs_review,needs_review,quantity_mismatch,quantity_mismatch,PO-1335,PO-1335,True,OV0144,OV0144,964.36,964.34,0.00,0.00
-seed-4-oracle_style,VCH-000881,repeated_invoice_mistyped,15030.73,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1117,PO-1117,True,,,15030.73,0.00,0.00,715.75
+seed-4-oracle_style,VCH-000881,repeated_invoice_mistyped,15030.73,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1117,PO-1117,True,,,15030.73,15030.73,0.00,0.00
 seed-4-oracle_style,VCH-000882,wrong_tax_head,70408.20,needs_review,needs_review,tax_mismatch,tax_mismatch,PO-1046,PO-1046,True,DSG/00129,DSG/00129,0.00,0.00,10740.24,10740.23
 seed-4-oracle_style,VCH-000883,second_invoice_overbills,31092.26,needs_review,needs_review,quantity_mismatch,quantity_mismatch,PO-1152,PO-1152,True,OV0146,OV0146,1496.45,1496.46,0.00,0.00
 seed-4-oracle_style,VCH-000884,billed_more_than_received,67586.76,needs_review,needs_review,quantity_mismatch,quantity_mismatch,PO-1377,PO-1377,True,00119,00119,4524.00,4524.00,0.00,0.00
 seed-4-oracle_style,VCH-000885,not_due_in_gstr2b,172228.75,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1101,PO-1101,True,,,0.00,0.00,0.00,0.00
 seed-4-oracle_style,VCH-000886,not_due_in_gstr2b,421334.52,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1344,PO-1344,True,,,0.00,0.00,0.00,0.00
-seed-4-oracle_style,VCH-000887,repeated_invoice_mistyped,26050.60,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1053,PO-1053,True,,,26050.60,0.00,0.00,1240.50
+seed-4-oracle_style,VCH-000887,repeated_invoice_mistyped,26050.60,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1053,PO-1053,True,,,26050.60,26050.60,0.00,0.00
 seed-4-oracle_style,VCH-000888,repeated_invoice_reformatted,49276.96,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1251,PO-1251,True,,,49276.96,49276.96,0.00,0.00
 seed-4-oracle_style,VCH-000889,not_due_in_gstr2b,108388.33,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1145,PO-1145,True,,,0.00,0.00,0.00,0.00
 seed-4-oracle_style,VCH-000890,not_due_in_gstr2b,81152.90,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1254,PO-1254,True,,,0.00,0.00,0.00,0.00
@@ -1125,7 +1125,7 @@ seed-5-dynamics_style,VCH-000899,exact_match,22118.81,cleared,cleared,,,PO-1309,
 seed-5-dynamics_style,VCH-000900,order_of_other_supplier,59511.60,cleared,cleared,,,PO-1211,PO-1211,True,INV/155,INV/155,0.00,0.00,0.00,0.00
 seed-5-dynamics_style,VCH-000901,exact_match,119968.81,cleared,cleared,,,PO-1164,PO-1164,True,YF00137,YF00137,0.00,0.00,0.00,0.00
 seed-5-dynamics_style,VCH-000902,partial_deliveries,46388.49,cleared,cleared,,,PO-1015,PO-1015,True,CC/26-27/0126,CC/26-27/0126,0.00,0.00,0.00,0.00
-seed-5-dynamics_style,VCH-000903,repeated_invoice_mistyped,42075.23,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1169,PO-1169,True,,,42075.23,0.00,0.00,2003.58
+seed-5-dynamics_style,VCH-000903,repeated_invoice_mistyped,42075.23,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1169,PO-1169,True,,,42075.23,42075.23,0.00,0.00
 seed-5-dynamics_style,VCH-000904,partial_deliveries,80108.25,cleared,cleared,,,PO-1345,PO-1345,True,DSG/00124,DSG/00124,0.00,0.00,0.00,0.00
 seed-5-dynamics_style,VCH-000905,number_format_differs,123484.33,cleared,cleared,,,PO-1353,PO-1353,True,000142,000142,0.00,0.00,0.00,0.00
 seed-5-dynamics_style,VCH-000906,number_format_differs,98466.62,cleared,cleared,,,PO-1374,PO-1374,True,KE-0133,KE-0133,0.00,0.00,0.00,0.00
@@ -1184,8 +1184,8 @@ seed-5-dynamics_style,VCH-000958,billed_more_than_received,153451.02,needs_revie
 seed-5-dynamics_style,VCH-000959,exact_match,62839.29,cleared,cleared,,,PO-1038,PO-1038,True,OV0141,OV0141,0.00,0.00,0.00,0.00
 seed-5-dynamics_style,VCH-000960,exact_match,52296.92,cleared,cleared,,,PO-1065,PO-1065,True,TSW-00129,TSW-00129,0.00,0.00,0.00,0.00
 seed-5-dynamics_style,VCH-000961,repeated_invoice_reformatted,251345.81,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1351,PO-1351,True,,,251345.81,251345.81,0.00,0.00
-seed-5-dynamics_style,VCH-000962,repeated_invoice_mistyped,85258.07,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1230,PO-1230,True,,,85258.07,0.00,0.00,13005.47
-seed-5-dynamics_style,VCH-000963,repeated_invoice_mistyped,40181.48,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1021,PO-1021,True,,,40181.48,0.00,0.00,6129.38
+seed-5-dynamics_style,VCH-000962,repeated_invoice_mistyped,85258.07,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1230,PO-1230,True,,,85258.07,85258.07,0.00,0.00
+seed-5-dynamics_style,VCH-000963,repeated_invoice_mistyped,40181.48,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1021,PO-1021,True,,,40181.48,40181.48,0.00,0.00
 seed-5-dynamics_style,VCH-000964,not_due_in_gstr2b,30574.91,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1138,PO-1138,True,,,0.00,0.00,0.00,0.00
 seed-5-dynamics_style,VCH-000965,not_due_in_gstr2b,55165.98,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1369,PO-1369,True,,,0.00,0.00,0.00,0.00
 seed-5-dynamics_style,VCH-000966,not_due_in_gstr2b,10320.94,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1128,PO-1128,True,,,0.00,0.00,0.00,0.00
@@ -1247,7 +1247,7 @@ seed-6-sap_style,VCH-000363,not_in_gstr2b,72845.14,needs_review,needs_review,mis
 seed-6-sap_style,VCH-000364,partial_deliveries,14338.55,cleared,cleared,,,PO-1345,PO-1345,True,SVT/26-27/132,SVT/26-27/132,0.00,0.00,0.00,0.00
 seed-6-sap_style,VCH-000365,number_mistyped_by_clerk,60661.66,cleared,needs_review,,missing_from_gstr2b,PO-1233,PO-1233,True,SP-26-27-0133,,0.00,0.00,0.00,5204.16
 seed-6-sap_style,VCH-000366,number_format_differs,65692.45,cleared,cleared,,,PO-1087,PO-1087,True,CC/26-27/0125,CC/26-27/0125,0.00,0.00,0.00,0.00
-seed-6-sap_style,VCH-000367,repeated_invoice_mistyped,54129.96,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1093,PO-1093,True,,,54129.96,0.00,0.00,8257.11
+seed-6-sap_style,VCH-000367,repeated_invoice_mistyped,54129.96,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1093,PO-1093,True,,,54129.96,54129.96,0.00,0.00
 seed-6-sap_style,VCH-000368,exact_match,149685.60,cleared,cleared,,,PO-1265,PO-1265,True,TSW-00122,TSW-00122,0.00,0.00,0.00,0.00
 seed-6-sap_style,VCH-000369,billed_again_with_new_number,126547.74,cleared,cleared,,,PO-1275,PO-1275,True,KP/26-27/0144,KP/26-27/0144,0.00,0.00,0.00,0.00
 seed-6-sap_style,VCH-000370,two_invoices_one_delivery,100834.86,cleared,cleared,,,PO-1307,PO-1307,True,00120,00120,0.00,0.00,0.00,0.00
@@ -1278,7 +1278,7 @@ seed-6-sap_style,VCH-000394,partial_deliveries,121085.08,cleared,cleared,,,PO-11
 seed-6-sap_style,VCH-000395,number_format_differs,50211.52,cleared,cleared,,,PO-1041,PO-1041,True,AH/0123,AH/0123,0.00,0.00,0.00,0.00
 seed-6-sap_style,VCH-000396,exact_match,56497.38,cleared,cleared,,,PO-1012,PO-1012,True,CC/26-27/0124,CC/26-27/0124,0.00,0.00,0.00,0.00
 seed-6-sap_style,VCH-000397,not_in_gstr2b,194131.57,needs_review,needs_review,missing_from_gstr2b,missing_from_gstr2b,PO-1014,PO-1014,True,,,0.00,0.00,29613.30,29613.29
-seed-6-sap_style,VCH-000398,repeated_invoice_mistyped,28625.12,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1110,PO-1110,True,,,28625.12,0.00,0.00,4366.54
+seed-6-sap_style,VCH-000398,repeated_invoice_mistyped,28625.12,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1110,PO-1110,True,,,28625.12,28625.12,0.00,0.00
 seed-6-sap_style,VCH-000399,exact_match,186821.86,cleared,cleared,,,PO-1271,PO-1271,True,DSG/00139,DSG/00139,0.00,0.00,0.00,0.00
 seed-6-sap_style,VCH-000400,exact_match,104387.18,cleared,cleared,,,PO-1084,PO-1084,True,AH/0122,AH/0122,0.00,0.00,0.00,0.00
 seed-6-sap_style,VCH-000401,twin_invoice_filed_instead,137766.72,needs_review,needs_review,missing_from_gstr2b,missing_from_gstr2b,PO-1321,PO-1321,True,,,0.00,0.00,21015.26,21015.26
@@ -1431,7 +1431,7 @@ seed-6-sap_style,VCH-000547,not_due_in_gstr2b,108879.87,waiting_for_gstr2b,waiti
 seed-6-sap_style,VCH-000548,not_due_in_gstr2b,112141.22,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1149,PO-1149,True,,,0.00,0.00,0.00,0.00
 seed-6-sap_style,VCH-000549,not_due_in_gstr2b,132000.47,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1132,PO-1132,True,,,0.00,0.00,0.00,0.00
 seed-6-sap_style,VCH-000550,not_due_in_gstr2b,88504.02,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1244,PO-1244,True,,,0.00,0.00,0.00,0.00
-seed-6-sap_style,VCH-000551,repeated_invoice_mistyped,121371.85,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1077,PO-1077,True,,,121371.85,0.00,0.00,18514.35
+seed-6-sap_style,VCH-000551,repeated_invoice_mistyped,121371.85,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1077,PO-1077,True,,,121371.85,121371.85,0.00,0.00
 seed-6-sap_style,VCH-000552,not_due_in_gstr2b,217476.76,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1268,PO-1268,True,,,0.00,0.00,0.00,0.00
 seed-7-tally_style,VCH-000558,filed_late,76791.31,cleared,cleared,,,PO-1395,PO-1395,True,DSG/00143,DSG/00143,0.00,0.00,0.00,0.00
 seed-7-tally_style,VCH-000559,filed_late,161056.71,cleared,cleared,,,PO-1398,PO-1398,True,SVT/26-27/132,SVT/26-27/132,0.00,0.00,0.00,0.00
@@ -1593,7 +1593,7 @@ seed-7-tally_style,VCH-000714,number_format_differs,58360.94,cleared,cleared,,,P
 seed-7-tally_style,VCH-000715,billed_again_with_new_number,31668.00,needs_review,needs_review,quantity_mismatch,quantity_mismatch,PO-1274,PO-1274,True,TSW-00139,TSW-00139,31668.00,31668.00,0.00,0.00
 seed-7-tally_style,VCH-000716,price_undercharge,127012.86,needs_review,needs_review,price_mismatch,price_mismatch,PO-1205,PO-1205,True,DSG/00144,DSG/00144,0.00,0.00,0.00,0.00
 seed-7-tally_style,VCH-000717,exact_match,28778.15,cleared,cleared,,,PO-1291,PO-1291,True,INV/121,INV/121,0.00,0.00,0.00,0.00
-seed-7-tally_style,VCH-000718,repeated_invoice_mistyped,81257.60,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1117,PO-1117,True,,,81257.60,0.00,0.00,12395.23
+seed-7-tally_style,VCH-000718,repeated_invoice_mistyped,81257.60,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1117,PO-1117,True,,,81257.60,81257.60,0.00,0.00
 seed-7-tally_style,VCH-000719,order_not_quoted,146365.08,needs_review,needs_review,missing_purchase_order,missing_purchase_order,,,False,AH/0137,AH/0137,146365.08,146365.08,0.00,0.00
 seed-7-tally_style,VCH-000720,exact_match,260219.68,cleared,cleared,,,PO-1071,PO-1071,True,000117,000117,0.00,0.00,0.00,0.00
 seed-7-tally_style,VCH-000721,repeated_invoice,54154.62,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1349,PO-1349,True,,,54154.62,54154.62,0.00,0.00
@@ -1656,7 +1656,7 @@ seed-7-tally_style,VCH-000777,exact_match,50068.18,cleared,cleared,,,PO-1032,PO-
 seed-7-tally_style,VCH-000778,not_in_gstr2b,78424.58,needs_review,needs_review,missing_from_gstr2b,missing_from_gstr2b,PO-1243,PO-1243,True,,,0.00,0.00,11963.07,11963.07
 seed-7-tally_style,VCH-000779,price_quantity_and_gstr2b,134218.81,needs_review,needs_review,missing_from_gstr2b price_mismatch quantity_mismatch,missing_from_gstr2b price_mismatch quantity_mismatch,PO-1036,PO-1036,True,,,11122.53,11122.53,15377.14,15377.14
 seed-7-tally_style,VCH-000780,two_invoices_one_delivery,110247.83,cleared,cleared,,,PO-1064,PO-1064,True,TSW-00132,TSW-00132,0.00,0.00,0.00,0.00
-seed-7-tally_style,VCH-000781,repeated_invoice_mistyped,36692.47,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1068,PO-1068,True,,,36692.47,0.00,0.00,5597.16
+seed-7-tally_style,VCH-000781,repeated_invoice_mistyped,36692.47,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1068,PO-1068,True,,,36692.47,36692.47,0.00,0.00
 seed-7-tally_style,VCH-000782,exact_match,53369.51,cleared,cleared,,,PO-1194,PO-1194,True,CC/26-27/0125,CC/26-27/0125,0.00,0.00,0.00,0.00
 seed-7-tally_style,VCH-000783,exact_match,81257.74,cleared,cleared,,,PO-1225,PO-1225,True,DSG/00133,DSG/00133,0.00,0.00,0.00,0.00
 seed-7-tally_style,VCH-000784,credit_not_available,17380.99,needs_review,needs_review,tax_mismatch,tax_mismatch,PO-1122,PO-1122,True,MF-138,MF-138,0.00,0.00,2651.34,2651.34
@@ -1668,7 +1668,7 @@ seed-7-tally_style,VCH-000789,not_due_in_gstr2b,85631.44,waiting_for_gstr2b,wait
 seed-7-tally_style,VCH-000790,not_due_in_gstr2b,118918.55,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1075,PO-1075,True,,,0.00,0.00,0.00,0.00
 seed-7-tally_style,VCH-000791,not_due_in_gstr2b,398028.95,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1179,PO-1179,True,,,0.00,0.00,0.00,0.00
 seed-7-tally_style,VCH-000792,not_due_in_gstr2b,112702.51,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1120,PO-1120,True,,,0.00,0.00,0.00,0.00
-seed-7-tally_style,VCH-000793,repeated_invoice_mistyped,46602.78,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1267,PO-1267,True,,,46602.78,0.00,0.00,2219.18
+seed-7-tally_style,VCH-000793,repeated_invoice_mistyped,46602.78,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1267,PO-1267,True,,,46602.78,46602.78,0.00,0.00
 seed-7-tally_style,VCH-000794,not_due_in_gstr2b,244671.15,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1338,PO-1338,True,,,0.00,0.00,0.00,0.00
 seed-7-tally_style,VCH-000795,not_due_in_gstr2b,63745.67,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1119,PO-1119,True,,,0.00,0.00,0.00,0.00
 seed-7-tally_style,VCH-000796,not_due_in_gstr2b,167524.83,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1156,PO-1156,True,,,0.00,0.00,0.00,0.00
@@ -1796,7 +1796,7 @@ seed-8-zoho_style,VCH-000264,partial_deliveries,91447.87,cleared,cleared,,,PO-13
 seed-8-zoho_style,VCH-000265,price_creep,118524.68,needs_review,needs_review,price_mismatch,price_mismatch,PO-1014,PO-1014,True,KP/26-27/0147,KP/26-27/0147,471.97,471.96,0.00,0.00
 seed-8-zoho_style,VCH-000266,exact_match,61197.22,cleared,cleared,,,PO-1313,PO-1313,True,SVT/26-27/110,SVT/26-27/110,0.00,0.00,0.00,0.00
 seed-8-zoho_style,VCH-000267,billed_less_than_received,65983.88,cleared,cleared,,,PO-1131,PO-1131,True,SVT/26-27/114,SVT/26-27/114,0.00,0.00,0.00,0.00
-seed-8-zoho_style,VCH-000268,repeated_invoice_mistyped,13724.00,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1195,PO-1195,True,,,13724.00,0.00,0.00,653.52
+seed-8-zoho_style,VCH-000268,repeated_invoice_mistyped,13724.00,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1195,PO-1195,True,,,13724.00,13724.00,0.00,0.00
 seed-8-zoho_style,VCH-000269,exact_match,110290.34,cleared,cleared,,,PO-1011,PO-1011,True,00136,00136,0.00,0.00,0.00,0.00
 seed-8-zoho_style,VCH-000270,rounding_difference,135344.00,cleared,cleared,,,PO-1095,PO-1095,True,YF00146,YF00146,0.00,0.00,0.00,0.00
 seed-8-zoho_style,VCH-000271,number_format_differs,76011.33,cleared,cleared,,,PO-1140,PO-1140,True,CC/26-27/0121,CC/26-27/0121,0.00,0.00,0.00,0.00
@@ -1889,7 +1889,7 @@ seed-8-zoho_style,VCH-000357,number_mistyped_by_clerk,36580.84,cleared,needs_rev
 seed-8-zoho_style,VCH-000358,rounding_difference,78709.00,cleared,cleared,,,PO-1269,PO-1269,True,SVT/26-27/116,SVT/26-27/116,0.00,0.00,0.00,0.00
 seed-8-zoho_style,VCH-000359,order_unknown,19672.58,needs_review,needs_review,missing_purchase_order,missing_purchase_order,,,False,KE-0142,KE-0142,19672.58,19672.58,0.00,0.00
 seed-8-zoho_style,VCH-000360,billed_more_than_ordered,18169.20,needs_review,needs_review,quantity_mismatch,quantity_mismatch,PO-1082,PO-1082,True,INV/143,INV/143,1362.68,1362.69,0.00,0.00
-seed-8-zoho_style,VCH-000361,repeated_invoice_mistyped,10788.74,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1061,PO-1061,True,,,10788.74,0.00,0.00,1645.74
+seed-8-zoho_style,VCH-000361,repeated_invoice_mistyped,10788.74,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1061,PO-1061,True,,,10788.74,10788.74,0.00,0.00
 seed-8-zoho_style,VCH-000362,exact_match,29476.06,cleared,cleared,,,PO-1100,PO-1100,True,MF-115,MF-115,0.00,0.00,0.00,0.00
 seed-8-zoho_style,VCH-000363,exact_match,16430.93,cleared,cleared,,,PO-1363,PO-1363,True,YF00134,YF00134,0.00,0.00,0.00,0.00
 seed-8-zoho_style,VCH-000364,rounding_difference,63991.00,cleared,cleared,,,PO-1368,PO-1368,True,CC/26-27/0126,CC/26-27/0126,0.00,0.00,0.00,0.00
@@ -1901,7 +1901,7 @@ seed-8-zoho_style,VCH-000369,wrong_tax_rate,214696.88,needs_review,needs_review,
 seed-8-zoho_style,VCH-000370,price_quantity_and_gstr2b,115574.24,needs_review,needs_review,missing_from_gstr2b price_mismatch quantity_mismatch,missing_from_gstr2b price_mismatch quantity_mismatch,PO-1094,PO-1094,True,,,14569.43,14569.42,15407.51,15407.51
 seed-8-zoho_style,VCH-000371,two_invoices_one_delivery,55496.38,cleared,cleared,,,PO-1263,PO-1263,True,AH/0123,AH/0123,0.00,0.00,0.00,0.00
 seed-8-zoho_style,VCH-000372,partial_deliveries,12480.30,cleared,cleared,,,PO-1295,PO-1295,True,00144,00144,0.00,0.00,0.00,0.00
-seed-8-zoho_style,VCH-000373,repeated_invoice_mistyped,47000.73,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1311,PO-1311,True,,,47000.73,0.00,0.00,7169.60
+seed-8-zoho_style,VCH-000373,repeated_invoice_mistyped,47000.73,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1311,PO-1311,True,,,47000.73,47000.73,0.00,0.00
 seed-8-zoho_style,VCH-000374,similar_invoice_numbers,169603.11,cleared,cleared,,,PO-1307,PO-1307,True,B-18,B-18,0.00,0.00,0.00,0.00
 seed-8-zoho_style,VCH-000375,one_order_fits,29716.88,needs_review,needs_review,ambiguous_match,ambiguous_match,PO-1036,PO-1036,False,DSG/00127,DSG/00127,29716.88,29716.88,0.00,0.00
 seed-8-zoho_style,VCH-000376,price_within_limit,34135.50,cleared,cleared,,,PO-1330,PO-1330,True,000131,000131,0.00,0.00,0.00,0.00
@@ -2022,7 +2022,7 @@ seed-9-oracle_style,VCH-000607,number_format_differs,126859.49,cleared,cleared,,
 seed-9-oracle_style,VCH-000608,exact_match,45449.78,cleared,cleared,,,PO-1138,PO-1138,True,INV/113,INV/113,0.00,0.00,0.00,0.00
 seed-9-oracle_style,VCH-000609,exact_match,25987.39,cleared,cleared,,,PO-1173,PO-1173,True,KP/26-27/0120,KP/26-27/0120,0.00,0.00,0.00,0.00
 seed-9-oracle_style,VCH-000610,number_format_differs,148685.26,cleared,cleared,,,PO-1043,PO-1043,True,TSW-00143,TSW-00143,0.00,0.00,0.00,0.00
-seed-9-oracle_style,VCH-000611,repeated_invoice_mistyped,20556.00,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1315,PO-1315,True,,,20556.00,0.00,0.00,978.86
+seed-9-oracle_style,VCH-000611,repeated_invoice_mistyped,20556.00,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1315,PO-1315,True,,,20556.00,20556.00,0.00,0.00
 seed-9-oracle_style,VCH-000612,exact_match,42890.72,cleared,cleared,,,PO-1392,PO-1392,True,CC/26-27/0116,CC/26-27/0116,0.00,0.00,0.00,0.00
 seed-9-oracle_style,VCH-000613,exact_match,132753.34,cleared,cleared,,,PO-1187,PO-1187,True,OV0127,OV0127,0.00,0.00,0.00,0.00
 seed-9-oracle_style,VCH-000614,similar_invoice_numbers,102343.08,cleared,cleared,,,PO-1284,PO-1284,True,B-18,B-18,0.00,0.00,0.00,0.00
@@ -2069,7 +2069,7 @@ seed-9-oracle_style,VCH-000654,two_invoices_one_delivery,9103.84,cleared,cleared
 seed-9-oracle_style,VCH-000655,number_format_differs,215739.36,cleared,cleared,,,PO-1378,PO-1378,True,INV/119,INV/119,0.00,0.00,0.00,0.00
 seed-9-oracle_style,VCH-000656,two_invoices_one_delivery,38229.80,cleared,cleared,,,PO-1289,PO-1289,True,TSW-00151,TSW-00151,0.00,0.00,0.00,0.00
 seed-9-oracle_style,VCH-000657,exact_match,84286.90,cleared,cleared,,,PO-1030,PO-1030,True,00122,00122,0.00,0.00,0.00,0.00
-seed-9-oracle_style,VCH-000658,repeated_invoice_mistyped,32389.44,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1218,PO-1218,True,,,32389.44,0.00,0.00,4940.76
+seed-9-oracle_style,VCH-000658,repeated_invoice_mistyped,32389.44,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1218,PO-1218,True,,,32389.44,32389.44,0.00,0.00
 seed-9-oracle_style,VCH-000659,exact_match,33455.55,cleared,cleared,,,PO-1320,PO-1320,True,AH/0113,AH/0113,0.00,0.00,0.00,0.00
 seed-9-oracle_style,VCH-000660,number_format_differs,126754.84,cleared,cleared,,,PO-1135,PO-1135,True,SP-26-27-0125,SP-26-27-0125,0.00,0.00,0.00,0.00
 seed-9-oracle_style,VCH-000661,billed_more_than_received,63825.82,needs_review,needs_review,quantity_mismatch,quantity_mismatch,PO-1171,PO-1171,True,OV0134,OV0134,9935.14,9935.15,0.00,0.00
@@ -2097,7 +2097,7 @@ seed-9-oracle_style,VCH-000682,partial_deliveries,22672.05,cleared,cleared,,,PO-
 seed-9-oracle_style,VCH-000683,rounding_difference,166883.00,cleared,cleared,,,PO-1337,PO-1337,True,00136,00136,0.00,0.00,0.00,0.00
 seed-9-oracle_style,VCH-000684,exact_match,32029.35,cleared,cleared,,,PO-1152,PO-1152,True,00120,00120,0.00,0.00,0.00,0.00
 seed-9-oracle_style,VCH-000685,exact_match,194326.55,cleared,cleared,,,PO-1310,PO-1310,True,INV/116,INV/116,0.00,0.00,0.00,0.00
-seed-9-oracle_style,VCH-000686,repeated_invoice_mistyped,14340.56,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1352,PO-1352,True,,,14340.56,0.00,0.00,2187.54
+seed-9-oracle_style,VCH-000686,repeated_invoice_mistyped,14340.56,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1352,PO-1352,True,,,14340.56,14340.56,0.00,0.00
 seed-9-oracle_style,VCH-000687,billed_more_than_received,79779.78,needs_review,needs_review,quantity_mismatch,quantity_mismatch,PO-1150,PO-1150,True,00139,00139,13547.51,13547.51,0.00,0.00
 seed-9-oracle_style,VCH-000688,number_shortened_by_clerk,18498.69,cleared,cleared,,,PO-1345,PO-1345,True,OV0133,OV0133,0.00,0.00,0.00,0.00
 seed-9-oracle_style,VCH-000689,number_format_differs,234223.91,cleared,cleared,,,PO-1045,PO-1045,True,AH/0116,AH/0116,0.00,0.00,0.00,0.00
@@ -2298,7 +2298,7 @@ seed-10-dynamics_style,VCH-000294,number_format_differs,195707.72,cleared,cleare
 seed-10-dynamics_style,VCH-000295,not_received,30035.30,needs_review,needs_review,missing_goods_receipt,missing_goods_receipt,PO-1171,PO-1171,True,SVT/26-27/136,SVT/26-27/136,30035.30,30035.3,0.00,0.00
 seed-10-dynamics_style,VCH-000296,not_in_gstr2b,108800.53,needs_review,needs_review,missing_from_gstr2b,missing_from_gstr2b,PO-1378,PO-1378,True,,,0.00,0.00,16596.70,16596.68
 seed-10-dynamics_style,VCH-000297,billed_again_with_new_number,97650.07,needs_review,needs_review,quantity_mismatch,quantity_mismatch,PO-1243,PO-1243,True,KE-0146,KE-0146,97650.07,97650.07,0.00,0.00
-seed-10-dynamics_style,VCH-000298,repeated_invoice_mistyped,12696.14,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1125,PO-1125,True,,,12696.14,0.00,0.00,604.58
+seed-10-dynamics_style,VCH-000298,repeated_invoice_mistyped,12696.14,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1125,PO-1125,True,,,12696.14,12696.14,0.00,0.00
 seed-10-dynamics_style,VCH-000299,repeated_invoice,64587.68,cleared,cleared,,,PO-1304,PO-1304,True,INV/142,INV/142,0.00,0.00,0.00,0.00
 seed-10-dynamics_style,VCH-000300,exact_match,83418.52,cleared,cleared,,,PO-1173,PO-1173,True,MF-116,MF-116,0.00,0.00,0.00,0.00
 seed-10-dynamics_style,VCH-000301,repeated_invoice_reformatted,134904.28,cleared,cleared,,,PO-1107,PO-1107,True,KP/26-27/0132,KP/26-27/0132,0.00,0.00,0.00,0.00
@@ -2324,7 +2324,7 @@ seed-10-dynamics_style,VCH-000320,one_order_fits,17444.76,needs_review,needs_rev
 seed-10-dynamics_style,VCH-000321,number_format_differs,47597.00,cleared,cleared,,,PO-1155,PO-1155,True,000116,000116,0.00,0.00,0.00,0.00
 seed-10-dynamics_style,VCH-000322,exact_match,83771.81,cleared,cleared,,,PO-1069,PO-1069,True,00124,00124,0.00,0.00,0.00,0.00
 seed-10-dynamics_style,VCH-000323,repeated_invoice_reformatted,154821.02,cleared,cleared,,,PO-1388,PO-1388,True,SVT/26-27/135,SVT/26-27/135,0.00,0.00,0.00,0.00
-seed-10-dynamics_style,VCH-000324,repeated_invoice_mistyped,43048.32,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1394,PO-1394,True,,,43048.32,0.00,0.00,2049.92
+seed-10-dynamics_style,VCH-000324,repeated_invoice_mistyped,43048.32,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1394,PO-1394,True,,,43048.32,43048.32,0.00,0.00
 seed-10-dynamics_style,VCH-000325,number_shortened_by_clerk,69446.84,cleared,cleared,,,PO-1043,PO-1043,True,DSG/00143,DSG/00143,0.00,0.00,0.00,0.00
 seed-10-dynamics_style,VCH-000326,second_invoice_overbills,35167.31,needs_review,needs_review,quantity_mismatch,quantity_mismatch,PO-1119,PO-1119,True,YF00138,YF00138,5422.50,5422.50,0.00,0.00
 seed-10-dynamics_style,VCH-000327,second_invoice_overbills,30036.61,needs_review,needs_review,quantity_mismatch,quantity_mismatch,PO-1284,PO-1284,True,CC/26-27/0145,CC/26-27/0145,1811.97,1811.97,0.00,0.00
@@ -2387,7 +2387,7 @@ seed-10-dynamics_style,VCH-000383,not_due_in_gstr2b,103166.98,waiting_for_gstr2b
 seed-10-dynamics_style,VCH-000384,repeated_invoice_reformatted,134904.28,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1107,PO-1107,True,,,134904.28,134904.28,0.00,0.00
 seed-10-dynamics_style,VCH-000385,not_due_in_gstr2b,140114.62,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1114,PO-1114,True,,,0.00,0.00,0.00,0.00
 seed-10-dynamics_style,VCH-000386,not_due_in_gstr2b,46995.79,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1252,PO-1252,True,,,0.00,0.00,0.00,0.00
-seed-10-dynamics_style,VCH-000387,repeated_invoice_mistyped,33374.41,needs_review,needs_review,duplicate_invoice,missing_from_gstr2b,PO-1203,PO-1203,True,,,33374.41,0.00,0.00,5091.01
+seed-10-dynamics_style,VCH-000387,repeated_invoice_mistyped,33374.41,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1203,PO-1203,True,,,33374.41,33374.41,0.00,0.00
 seed-10-dynamics_style,VCH-000388,not_due_in_gstr2b,88249.74,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1256,PO-1256,True,,,0.00,0.00,0.00,0.00
 seed-10-dynamics_style,VCH-000389,repeated_invoice_reformatted,73266.61,needs_review,needs_review,duplicate_invoice,duplicate_invoice,PO-1286,PO-1286,True,,,73266.61,73266.61,0.00,0.00
 seed-10-dynamics_style,VCH-000390,not_due_in_gstr2b,28657.67,waiting_for_gstr2b,waiting_for_gstr2b,,,PO-1144,PO-1144,True,,,0.00,0.00,0.00,0.00
