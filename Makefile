@@ -1,4 +1,4 @@
-.PHONY: check check-simulator check-backend check-evaluation evaluate evaluate-llm serve
+.PHONY: check check-simulator check-backend check-evaluation evaluate evaluate-llm serve web
 
 check: check-simulator check-backend check-evaluation
 
@@ -16,3 +16,6 @@ serve:
 	mkdir -p data
 	cd backend && uv run alembic upgrade head
 	cd backend && COOKIE_SECURE=false uv run uvicorn --factory invoicematch.api.app:create_app
+
+web:
+	cd frontend && npm run dev

@@ -1,0 +1,72 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-*: initial;
+  --color-paper: light-dark(#f6f7f5, #14181a);
+  --color-surface: light-dark(#ffffff, #1b2022);
+  --color-sunken: light-dark(#edf0ec, #101315);
+  --color-line: light-dark(#d8ddd7, #30383b);
+  --color-strong: light-dark(#7d8a85, #75837f);
+  --color-ink: light-dark(#182124, #e7ebe9);
+  --color-muted: light-dark(#53605c, #a0ada9);
+  --color-accent: light-dark(#0f5c63, #74c8cc);
+  --color-on-accent: light-dark(#ffffff, #0c1b1d);
+  --color-accent-soft: light-dark(#dfeeee, #1a3437);
+  --color-good: light-dark(#1d6638, #85d19f);
+  --color-good-soft: light-dark(#e1f1e6, #17301f);
+  --color-warn: light-dark(#7d4b00, #e9b861);
+  --color-warn-soft: light-dark(#fbefd6, #33280f);
+  --color-bad: light-dark(#9c2820, #f29a91);
+  --color-bad-soft: light-dark(#fbe6e3, #3b1d1a);
+  --color-calm: light-dark(#34537a, #a2bfe2);
+  --color-calm-soft: light-dark(#e4ecf6, #1b2938);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+
+@layer base {
+  :root {
+    color-scheme: light dark;
+  }
+
+  body {
+    @apply bg-paper font-sans text-sm text-ink antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  th {
+    text-align: left;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+
+  dialog::backdrop {
+    background: rgb(0 0 0 / 0.4);
+  }
+}
+
+@utility amount {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+@utility field {
+  border: 1px solid var(--color-strong);
+  border-radius: 0.25rem;
+  background: var(--color-surface);
+  padding: 0.25rem 0.5rem;
+}

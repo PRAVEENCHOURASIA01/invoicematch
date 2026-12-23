@@ -5,3 +5,7 @@ __pycache__/
 .env
 .DS_Store
 data/
+node_modules/
+dist/
+test-results/
+playwright-report/
