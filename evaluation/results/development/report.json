@@ -44,10 +44,10 @@
         "layout": "dynamics_style"
       }
     ],
-    "commit": "bdedb1863cddf4ca1d38045722550cf548accc29",
+    "commit": "51869b523861a2ef9d58c6451be071b07b4868ef",
     "uncommitted_code_changes": false,
     "model": null,
-    "column_mapping": "true mapping from the layout, so this measures matching only"
+    "column_mapping": "true mapping from the layout, so this measures reading and matching only"
   },
   "rules": {
     "allowed_rates": [
