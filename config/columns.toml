@@ -1,0 +1,81 @@
+ignored_words = ["of", "the", "s", "in", "for", "is", "on"]
+
+[words]
+amt = "amount"
+desc = "description"
+doc = "document"
+inv = "invoice"
+no = "number"
+nos = "number"
+num = "number"
+party = "supplier"
+pct = "percent"
+percentage = "percent"
+"%" = "percent"
+po = "purchase order"
+qty = "quantity"
+regn = "registration"
+sl = "serial"
+vendor = "supplier"
+
+[purchase_order]
+po_number = ["purchase order number", "purchase order", "order number", "purchasing document"]
+po_date = ["purchase order date", "order date", "document date", "dated", "purchase order creation date", "accounting date"]
+supplier_gstin = ["supplier gstin", "gstin", "gstin uin", "gst identification number gstin", "supplier tax registration number"]
+supplier_name = ["supplier name", "supplier"]
+line_number = ["line number", "line item", "item", "serial number", "purchase order line number"]
+item_code = ["item code", "item number", "material", "material code", "part number", "product code", "sku"]
+description = ["description", "item description", "item name", "short text", "product name", "product description", "material description"]
+hsn = ["hsn", "hsn code", "hsn sac"]
+quantity = ["quantity", "order quantity", "ordered quantity"]
+unit_price = ["unit price", "price", "net price", "item price", "rate"]
+gst_rate = ["gst rate", "gst percent", "tax rate", "tax percent", "tax rate percent", "item tax percent"]
+
+[goods_receipt]
+grn_number = ["grn number", "goods receipt number", "receipt number", "receipt note number", "material document", "product receipt", "purchase receive number"]
+received_on = ["receipt date", "received date", "receive date", "grn date", "date", "dated", "posting date", "transaction date"]
+po_number = ["purchase order number", "purchase order", "order number", "purchasing document"]
+supplier_name = ["supplier name", "supplier"]
+item_code = ["item code", "item number", "material", "material code", "part number", "product code", "sku"]
+description = ["description", "item description", "item name", "short text", "product name", "product description", "material description"]
+quantity = ["quantity", "received quantity", "received", "quantity unit entry"]
+
+[invoice]
+entry_number = ["entry number", "booking number", "voucher number", "voucher", "invoice document number", "bill id"]
+supplier_gstin = ["supplier gstin", "gstin", "gstin uin", "gst identification number gstin", "supplier tax registration number"]
+supplier_name = ["supplier name", "supplier"]
+invoice_number = ["invoice number", "invoice", "supplier invoice number", "bill number", "reference"]
+invoice_date = ["invoice date", "supplier invoice date", "bill date", "document date"]
+po_number = ["purchase order number", "purchase order", "order number", "purchasing document"]
+place_of_supply = ["place supply", "destination supply", "pos"]
+item_code = ["item code", "item number", "material", "material code", "part number", "product code", "sku"]
+description = ["description", "item description", "item name", "short text", "product name", "product description", "material description"]
+hsn = ["hsn", "hsn code", "hsn sac"]
+quantity = ["quantity", "billed quantity", "invoiced quantity", "quantity invoiced"]
+unit_price = ["unit price", "price", "net price", "item price", "rate"]
+taxable_value = ["taxable value", "taxable amount", "tax base amount", "assessable value", "item total", "line amount", "net amount"]
+gst_rate = ["gst rate", "gst percent", "tax rate", "tax percent", "tax rate percent", "item tax percent"]
+igst = ["igst", "igst amount", "integrated gst", "integrated tax"]
+cgst = ["cgst", "cgst amount", "central gst", "central tax"]
+sgst = ["sgst", "sgst amount", "sgst utgst", "state gst", "state tax", "state ut tax"]
+cess = ["cess", "cess amount"]
+invoice_total = ["invoice total", "invoice amount", "invoice value", "gross invoice amount", "gross total", "total"]
+
+[gstr2b]
+return_period = ["return period", "tax period", "period"]
+supplier_gstin = ["supplier gstin", "gstin", "gstin uin", "supplier gstin uin", "supplier registration number"]
+supplier_name = ["supplier name", "supplier"]
+document_type = ["document type", "transaction type", "invoice type"]
+invoice_number = ["invoice number", "document number", "transaction number", "reference"]
+invoice_date = ["invoice date", "document date", "transaction date"]
+place_of_supply = ["place supply", "destination supply", "pos"]
+reverse_charge = ["reverse charge", "rcm flag"]
+taxable_value = ["taxable value", "taxable amount", "tax base amount"]
+igst = ["igst", "igst amount", "integrated gst", "integrated tax"]
+cgst = ["cgst", "cgst amount", "central gst", "central tax"]
+sgst = ["sgst", "sgst amount", "sgst utgst", "state gst", "state tax", "state ut tax"]
+cess = ["cess", "cess amount"]
+invoice_total = ["invoice total", "invoice amount", "invoice value", "gross invoice amount", "document amount", "document value", "transaction value"]
+filed_on = ["filing date", "date filing", "supplier filed", "supplier filing date"]
+itc_available = ["itc available", "itc availability", "itc available flag", "itc eligible"]
+itc_reason = ["itc reason", "reason", "unavailability reason"]
