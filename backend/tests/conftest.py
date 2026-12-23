@@ -51,7 +51,7 @@ def context(engine):
     visitor = replace(load_visitor_limits(limits), per_workspace=1000, new_workspaces_per_address=1000)
     states = load_states(ROOT / "config" / "states.toml")
     assistant = replace(load_assistant(ROOT / "config", states), provider=None)
-    return Context(engine, RULES, states, load_file_limits(limits), visitor, True, assistant)
+    return Context(engine, RULES, states, load_file_limits(limits), visitor, True, assistant, ROOT / "sample")
 
 
 @pytest.fixture

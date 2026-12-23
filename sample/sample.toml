@@ -1,0 +1,25 @@
+seed = 500
+
+[[file]]
+kind = "purchase_order"
+source_name = "SAP-style system"
+layout = "sap_style"
+name = "purchasing_documents.csv"
+
+[[file]]
+kind = "goods_receipt"
+source_name = "SAP-style system"
+layout = "sap_style"
+name = "material_documents.csv"
+
+[[file]]
+kind = "invoice"
+source_name = "Tally-style books"
+layout = "tally_style"
+name = "Purchase Register.xlsx"
+
+[[file]]
+kind = "gstr2b"
+source_name = "Zoho-style GST export"
+layout = "zoho_style"
+name = "GSTR2B_Transactions.csv"

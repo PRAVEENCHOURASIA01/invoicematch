@@ -11,7 +11,13 @@ from invoicematch.ingest.values import load_states
 from invoicematch.llm.providers import load_llm_limits, provider_from
 from invoicematch.problems import Problem
 from invoicematch.rules_file import load_rules
-from invoicematch.settings import config_folder, cookie_must_be_secure, database_url, llm_environment
+from invoicematch.settings import (
+    config_folder,
+    cookie_must_be_secure,
+    database_url,
+    llm_environment,
+    sample_folder,
+)
 from invoicematch.store.database import connect
 from invoicematch.store.workspaces import load_visitor_limits
 from invoicematch.wording.templates import load_wording
@@ -41,6 +47,7 @@ def load_context() -> Context:
         visitor_limits=load_visitor_limits(config / "limits.toml"),
         secure_cookie=cookie_must_be_secure(),
         assistant=load_assistant(config, states),
+        sample_folder=sample_folder(),
     )
 
 

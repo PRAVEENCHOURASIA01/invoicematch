@@ -51,7 +51,7 @@ def test_every_dashboard_number_can_be_opened(client):
     board = client.get("/api/dashboard").json()
     for outcome, count in board["outcomes"].items():
         assert len(client.get(f"/api/results?outcome={outcome}").json()) == count
-    for name, found in board["exceptions"].items():
+    for name, found in board["open_exceptions"].items():
         assert len(client.get(f"/api/results?exception_type={name}").json()) == found["invoices"]
 
 
@@ -132,7 +132,7 @@ def test_every_route_with_data_needs_a_workspace(new_client):
                 }
             assert visitor.request(method, url, **sends).status_code == 401, (method, path)
             tried += 1
-    assert tried == 19
+    assert tried == 20
 
 
 def test_cookie_is_protected(new_client):

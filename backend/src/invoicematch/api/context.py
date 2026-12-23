@@ -1,6 +1,7 @@
 from collections.abc import Iterator
 from contextlib import contextmanager
 from dataclasses import dataclass
+from pathlib import Path
 
 from fastapi import Request
 from sqlalchemy import Engine
@@ -24,6 +25,7 @@ class Context:
     visitor_limits: VisitorLimits
     secure_cookie: bool
     assistant: Assistant
+    sample_folder: Path
 
 
 def context_of(request: Request) -> Context:

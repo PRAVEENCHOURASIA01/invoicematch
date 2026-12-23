@@ -24,6 +24,7 @@ from invoicematch.workflow import reports
 from invoicematch.workflow.drafts import current_drafts
 from invoicematch.workflow.reviews import review
 from invoicematch.workflow.runs import check_invoices
+from invoicematch.workflow.sample import load_sample
 
 router = APIRouter(prefix="/api", tags=["results"])
 Limit = Annotated[int, Query(ge=1, le=200)]
@@ -61,6 +62,17 @@ def detail(scope: Scope, result: MatchResult, wording: Wording) -> ResultDetail:
 def run(request: Request) -> RunOut:
     with scoped(request) as scope:
         return RunOut.model_validate(check_invoices(scope, context_of(request).rules))
+
+
+@router.post("/sample", status_code=201)
+def sample(request: Request) -> RunOut:
+    context = context_of(request)
+    book = context.assistant.header_book
+    with scoped(request) as scope:
+        run = load_sample(
+            scope, context.sample_folder, book, context.states, context.rules, context.file_limits
+        )
+        return RunOut.model_validate(run)
 
 
 @router.get("/dashboard")

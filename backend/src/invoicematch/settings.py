@@ -9,6 +9,10 @@ def config_folder() -> Path:
     return Path(os.environ.get("CONFIG_FOLDER") or ROOT / "config")
 
 
+def sample_folder() -> Path:
+    return Path(os.environ.get("SAMPLE_FOLDER") or ROOT / "sample")
+
+
 def database_url(for_migrations: bool = False) -> str:
     direct = os.environ.get("DATABASE_URL_UNPOOLED") if for_migrations else None
     return direct or os.environ.get("DATABASE_URL") or LOCAL_DATABASE

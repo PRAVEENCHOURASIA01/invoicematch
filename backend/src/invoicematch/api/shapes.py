@@ -79,6 +79,7 @@ class SourceRowOut(Shape):
     file_name: str
     row_number: int
     values: dict[str, str]
+    fields: dict[str, str]
     issues: list[IssueOut]
     set_aside: bool
 
@@ -169,7 +170,8 @@ class ReviewIn(Shape):
 
 class ExceptionTotal(Shape):
     invoices: int
-    invoice_value: Decimal
+    overpayment: Decimal
+    credit: Decimal
 
 
 class DashboardOut(Shape):
@@ -179,7 +181,7 @@ class DashboardOut(Shape):
     invoices: int
     outcomes: dict[str, int]
     review_status: dict[str, int]
-    exceptions: dict[str, ExceptionTotal]
+    open_exceptions: dict[str, ExceptionTotal]
     open_overpayment_at_risk: Decimal
     open_credit_at_risk: Decimal
     rows_set_aside: dict[str, int]

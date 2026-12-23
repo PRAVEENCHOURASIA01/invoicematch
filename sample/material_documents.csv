@@ -1,0 +1,454 @@
+Material Document;Posting Date;Movement Type;Purchase Order;Name of Vendor;Material;Material Description;Qty in Unit of Entry;Unit of Entry
+GRN-5001;10.08.2026;101;PO-1115;Sabarmix Plastics;TISSUE-M;Tissue roll pack of 10;64,000;PKT
+GRN-5001;10.08.2026;101;PO-1115;Sabarmix Plastics;TOWEL-C;Cotton towel;194,000;NOS
+GRN-5002;04.08.2026;101;PO-1400;Sundarvel Tools;ENV-C4;Envelope C4 pack of 50;45,000;PKT
+GRN-5006;10.08.2026;101;PO-1144;Rannkutch Textiles;KBD-USB;Keyboard USB;26,000;NOS
+GRN-5006;10.08.2026;101;PO-1144;Rannkutch Textiles;SOLV-20;Cleaning solvent 20 L;9,000;CAN
+GRN-5009;08.08.2026;101;PO-1284;Orvela Office Systems;STL-SHEET;Steel sheet 2 mm;724,000;KG
+GRN-5010;20.08.2026;101;PO-1371;Deccanor Safety Gear;SHOE-S1;Safety shoes pair;50,000;PRS
+GRN-5010;20.08.2026;101;PO-1371;Deccanor Safety Gear;PAP-A3;Copy paper A3 ream;102,000;PKT
+GRN-5012;08.08.2026;101;PO-1343;Orvela Office Systems;SODA-CAN;Aerated drink can case of 24;28,000;CSE
+GRN-5012;08.08.2026;101;PO-1343;Orvela Office Systems;STL-ANGLE;Steel angle 40 mm;351,500;KG
+GRN-5013;20.08.2026;101;PO-1394;Aravint Hardware;SWT-6A;Switch 6 A;213,000;NOS
+GRN-5013;20.08.2026;101;PO-1394;Aravint Hardware;SOLV-20;Cleaning solvent 20 L;29,000;CAN
+GRN-5013;20.08.2026;101;PO-1394;Aravint Hardware;TEA-1K;Tea leaves 1 kg;65,000;PKT
+GRN-5014;25.08.2026;101;PO-1219;Coromandix Cleaning;PAP-A4;Copy paper A4 ream;138,000;PKT
+GRN-5016;17.08.2026;101;PO-1220;Deccanor Safety Gear;BOLT-M12;Hex bolt M12 box of 50;217,000;BOX
+GRN-5018;07.08.2026;101;PO-1187;Deccanor Safety Gear;CHR-ERG;Office chair;23,000;NOS
+GRN-5018;07.08.2026;101;PO-1187;Deccanor Safety Gear;MASK-N;Dust mask pack of 20;168,000;PKT
+GRN-5018;07.08.2026;101;PO-1187;Deccanor Safety Gear;PAP-A3;Copy paper A3 ream;89,000;PKT
+GRN-5020;12.08.2026;101;PO-1309;Deccanor Safety Gear;CHR-ERG;Office chair;11,000;NOS
+GRN-5020;12.08.2026;101;PO-1309;Deccanor Safety Gear;GRIND-4;Grinding disc 4 inch;246,000;NOS
+GRN-5020;12.08.2026;101;PO-1309;Deccanor Safety Gear;PAP-A3;Copy paper A3 ream;65,000;PKT
+GRN-5020;12.08.2026;101;PO-1309;Deccanor Safety Gear;STL-SHEET;Steel sheet 2 mm;575,000;KG
+GRN-5022;04.08.2026;101;PO-1230;Sabarmix Plastics;GLV-NIT;Nitrile gloves box of 100;50,000;BOX
+GRN-5022;04.08.2026;101;PO-1230;Sabarmix Plastics;STL-10;Steel rod 10 mm;1.685,000;KG
+GRN-5025;24.07.2026;101;PO-1333;Yamunor Furnishings;PAP-A4;Copy paper A4 ream;118,000;PKT
+GRN-5026;10.08.2026;101;PO-1328;Kaverisol Electricals;GRN-PP;Polypropylene granules;719,000;KG
+GRN-5026;10.08.2026;101;PO-1328;Kaverisol Electricals;CBL-2.5;Copper cable 2.5 sq mm coil;28,000;ROL
+GRN-5027;04.08.2026;101;PO-1397;Orvela Office Systems;DSK-120;Office desk 120 cm;13,000;NOS
+GRN-5027;04.08.2026;101;PO-1397;Orvela Office Systems;SWT-6A;Switch 6 A;240,000;NOS
+GRN-5031;18.08.2026;101;PO-1359;Rannkutch Textiles;PAP-A3;Copy paper A3 ream;100,000;PKT
+GRN-5031;18.08.2026;101;PO-1359;Rannkutch Textiles;TISSUE-M;Tissue roll pack of 10;90,000;PKT
+GRN-5032;09.08.2026;101;PO-1007;Nimbora Chemicals;TAPE-48;Packing tape 48 mm;403,000;ROL
+GRN-5032;09.08.2026;101;PO-1007;Nimbora Chemicals;ENV-C4;Envelope C4 pack of 50;109,000;PKT
+GRN-5032;09.08.2026;101;PO-1007;Nimbora Chemicals;MASK-N;Dust mask pack of 20;172,000;PKT
+GRN-5032;09.08.2026;101;PO-1007;Nimbora Chemicals;CBL-1.5;Copper cable 1.5 sq mm coil;24,000;ROL
+GRN-5033;03.08.2026;101;PO-1342;Nimbora Chemicals;BOLT-M12;Hex bolt M12 box of 50;98,000;BOX
+GRN-5034;24.08.2026;101;PO-1223;Kavrani Paper Supplies;BOLT-M12;Hex bolt M12 box of 50;64,000;BOX
+GRN-5034;24.08.2026;101;PO-1223;Kavrani Paper Supplies;GRIND-4;Grinding disc 4 inch;297,000;NOS
+GRN-5035;24.08.2026;101;PO-1299;Coromandix Cleaning;SODA-CAN;Aerated drink can case of 24;28,000;CSE
+GRN-5035;24.08.2026;101;PO-1299;Coromandix Cleaning;SHOE-S1;Safety shoes pair;44,000;PRS
+GRN-5035;24.08.2026;101;PO-1299;Coromandix Cleaning;WRAP-500;Stretch wrap 500 mm;83,000;ROL
+GRN-5035;24.08.2026;101;PO-1299;Coromandix Cleaning;BIN-60;Waste bin 60 L;20,000;NOS
+GRN-5036;25.08.2026;101;PO-1382;Coromandix Cleaning;PAP-A3;Copy paper A3 ream;100,000;PKT
+GRN-5036;25.08.2026;101;PO-1382;Coromandix Cleaning;MASK-N;Dust mask pack of 20;126,000;PKT
+GRN-5039;16.08.2026;101;PO-1300;Rannkutch Textiles;MCB-32;Circuit breaker 32 A;33,000;NOS
+GRN-5040;11.08.2026;101;PO-1129;Sabarmix Plastics;TISSUE-M;Tissue roll pack of 10;139,000;PKT
+GRN-5040;11.08.2026;101;PO-1129;Sabarmix Plastics;CAB-3D;Filing cabinet 3 drawer;16,000;NOS
+GRN-5041;04.08.2026;101;PO-1193;Yamunor Furnishings;PAP-A4;Copy paper A4 ream;109,000;PKT
+GRN-5043;23.08.2026;101;PO-1106;Bhandrik Packaging;BOX-L;Corrugated box large;450,000;NOS
+GRN-5043;23.08.2026;101;PO-1106;Bhandrik Packaging;FLR-5L;Floor cleaner 5 L;72,000;CAN
+GRN-5043;23.08.2026;101;PO-1106;Bhandrik Packaging;SOLV-20;Cleaning solvent 20 L;18,000;CAN
+GRN-5044;15.08.2026;101;PO-1227;Rannkutch Textiles;MCB-32;Circuit breaker 32 A;92,000;NOS
+GRN-5044;15.08.2026;101;PO-1227;Rannkutch Textiles;FLR-5L;Floor cleaner 5 L;98,000;CAN
+GRN-5044;15.08.2026;101;PO-1227;Rannkutch Textiles;TISSUE-M;Tissue roll pack of 10;136,000;PKT
+GRN-5048;02.08.2026;101;PO-1105;Sabarmix Plastics;GRN-PP;Polypropylene granules;432,000;KG
+GRN-5048;02.08.2026;101;PO-1105;Sabarmix Plastics;STL-SHEET;Steel sheet 2 mm;440,500;KG
+GRN-5050;18.08.2026;101;PO-1164;Orvela Office Systems;MASK-N;Dust mask pack of 20;72,000;PKT
+GRN-5055;15.08.2026;101;PO-1083;Sabarmix Plastics;ENV-C4;Envelope C4 pack of 50;151,000;PKT
+GRN-5057;02.08.2026;101;PO-1084;Deccanor Safety Gear;HLM-STD;Safety helmet;37,000;NOS
+GRN-5062;09.08.2026;101;PO-1225;Deccanor Safety Gear;CHR-ERG;Office chair;14,000;NOS
+GRN-5062;09.08.2026;101;PO-1225;Deccanor Safety Gear;MASK-N;Dust mask pack of 20;76,000;PKT
+GRN-5063;09.08.2026;101;PO-1124;Yamunor Furnishings;HLM-STD;Safety helmet;111,000;NOS
+GRN-5063;09.08.2026;101;PO-1124;Yamunor Furnishings;TISSUE-M;Tissue roll pack of 10;102,000;PKT
+GRN-5065;11.08.2026;101;PO-1206;Malnadu Food Service;LED-20;LED tube 20 W;86,000;NOS
+GRN-5065;11.08.2026;101;PO-1206;Malnadu Food Service;KBD-USB;Keyboard USB;32,000;NOS
+GRN-5067;18.08.2026;101;PO-1042;Malnadu Food Service;GRIND-4;Grinding disc 4 inch;373,000;NOS
+GRN-5069;17.08.2026;101;PO-1211;Orvela Office Systems;BOLT-M8;Hex bolt M8 box of 100;37,000;BOX
+GRN-5072;22.08.2026;101;PO-1054;Nimbora Chemicals;ENV-C4;Envelope C4 pack of 50;156,000;PKT
+GRN-5072;22.08.2026;101;PO-1054;Nimbora Chemicals;WRENCH-A;Adjustable wrench;59,000;NOS
+GRN-5072;22.08.2026;101;PO-1054;Nimbora Chemicals;PAP-A3;Copy paper A3 ream;93,000;PKT
+GRN-5072;22.08.2026;101;PO-1054;Nimbora Chemicals;MASK-N;Dust mask pack of 20;78,000;PKT
+GRN-5077;05.08.2026;101;PO-1192;Aravint Hardware;TEA-1K;Tea leaves 1 kg;79,000;PKT
+GRN-5079;11.08.2026;101;PO-1040;Coromandix Cleaning;MASK-N;Dust mask pack of 20;45,000;PKT
+GRN-5079;11.08.2026;101;PO-1040;Coromandix Cleaning;ENV-C4;Envelope C4 pack of 50;90,000;PKT
+GRN-5079;11.08.2026;101;PO-1040;Coromandix Cleaning;PIPE-1;PVC pipe 1 inch;374,000;MTR
+GRN-5079;11.08.2026;101;PO-1040;Coromandix Cleaning;WRAP-500;Stretch wrap 500 mm;40,000;ROL
+GRN-5084;07.08.2026;101;PO-1381;Orvela Office Systems;BIN-60;Waste bin 60 L;17,000;NOS
+GRN-5090;20.08.2026;101;PO-1111;Kavrani Paper Supplies;SHOE-S1;Safety shoes pair;48,000;PRS
+GRN-5090;20.08.2026;101;PO-1111;Kavrani Paper Supplies;BOX-M;Corrugated box medium;532,000;NOS
+GRN-5090;20.08.2026;101;PO-1111;Kavrani Paper Supplies;FLR-5L;Floor cleaner 5 L;64,000;CAN
+GRN-5090;20.08.2026;101;PO-1111;Kavrani Paper Supplies;PAP-A3;Copy paper A3 ream;33,000;PKT
+GRN-5092;23.08.2026;101;PO-1159;Sabarmix Plastics;DSK-120;Office desk 120 cm;18,000;NOS
+GRN-5104;05.08.2026;101;PO-1050;Rannkutch Textiles;TEA-1K;Tea leaves 1 kg;40,000;PKT
+GRN-5106;25.08.2026;101;PO-1265;Sundarvel Tools;HLM-STD;Safety helmet;85,000;NOS
+GRN-5106;25.08.2026;101;PO-1265;Sundarvel Tools;STL-SHEET;Steel sheet 2 mm;997,000;KG
+GRN-5107;03.08.2026;101;PO-1180;Kaverisol Electricals;GRN-PP;Polypropylene granules;1.200,500;KG
+GRN-5107;03.08.2026;101;PO-1180;Kaverisol Electricals;SOAP-5L;Liquid hand soap 5 L;59,000;CAN
+GRN-5108;19.08.2026;101;PO-1002;Malnadu Food Service;CAB-3D;Filing cabinet 3 drawer;10,000;NOS
+GRN-5108;19.08.2026;101;PO-1002;Malnadu Food Service;STL-SHEET;Steel sheet 2 mm;1.106,000;KG
+GRN-5109;19.08.2026;101;PO-1229;Nimbora Chemicals;WRENCH-A;Adjustable wrench;25,000;NOS
+GRN-5109;19.08.2026;101;PO-1229;Nimbora Chemicals;ENV-C4;Envelope C4 pack of 50;83,000;PKT
+GRN-5109;19.08.2026;101;PO-1229;Nimbora Chemicals;TON-BLK;Toner cartridge black;15,000;NOS
+GRN-5109;19.08.2026;101;PO-1229;Nimbora Chemicals;MASK-N;Dust mask pack of 20;97,000;PKT
+GRN-5111;24.08.2026;101;PO-1332;Malnadu Food Service;STL-SHEET;Steel sheet 2 mm;1.391,500;KG
+GRN-5112;25.08.2026;101;PO-1347;Rannkutch Textiles;KBD-USB;Keyboard USB;18,000;NOS
+GRN-5112;25.08.2026;101;PO-1347;Rannkutch Textiles;STL-10;Steel rod 10 mm;304,500;KG
+GRN-5118;10.08.2026;101;PO-1186;Kavrani Paper Supplies;GRIND-4;Grinding disc 4 inch;259,000;NOS
+GRN-5118;10.08.2026;101;PO-1186;Kavrani Paper Supplies;FLR-5L;Floor cleaner 5 L;32,000;CAN
+GRN-5118;10.08.2026;101;PO-1186;Kavrani Paper Supplies;PAP-A3;Copy paper A3 ream;61,000;PKT
+GRN-5119;28.08.2026;101;PO-1144;Rannkutch Textiles;KBD-USB;Keyboard USB;16,000;NOS
+GRN-5119;28.08.2026;101;PO-1144;Rannkutch Textiles;SOLV-20;Cleaning solvent 20 L;9,000;CAN
+GRN-5130;22.08.2026;101;PO-1045;Kavrani Paper Supplies;BOX-M;Corrugated box medium;459,000;NOS
+GRN-5130;22.08.2026;101;PO-1045;Kavrani Paper Supplies;MILK-UHT;UHT milk 1 L;214,000;PKT
+GRN-5132;03.08.2026;101;PO-1074;Coromandix Cleaning;SOAP-5L;Liquid hand soap 5 L;62,000;CAN
+GRN-5132;03.08.2026;101;PO-1074;Coromandix Cleaning;PIPE-1;PVC pipe 1 inch;317,000;MTR
+GRN-5133;23.08.2026;101;PO-1112;Yamunor Furnishings;HLM-STD;Safety helmet;57,000;NOS
+GRN-5133;23.08.2026;101;PO-1112;Yamunor Furnishings;ENV-C4;Envelope C4 pack of 50;154,000;PKT
+GRN-5133;23.08.2026;101;PO-1112;Yamunor Furnishings;CBL-2.5;Copper cable 2.5 sq mm coil;11,000;ROL
+GRN-5133;23.08.2026;101;PO-1112;Yamunor Furnishings;CAB-3D;Filing cabinet 3 drawer;8,000;NOS
+GRN-5136;21.08.2026;101;PO-1346;Rannkutch Textiles;KBD-USB;Keyboard USB;52,000;NOS
+GRN-5136;21.08.2026;101;PO-1346;Rannkutch Textiles;SOLV-20;Cleaning solvent 20 L;24,000;CAN
+GRN-5136;21.08.2026;101;PO-1346;Rannkutch Textiles;MASK-N;Dust mask pack of 20;54,000;PKT
+GRN-5138;27.08.2026;101;PO-1032;Aravint Hardware;FLR-5L;Floor cleaner 5 L;236,000;CAN
+GRN-5139;22.08.2026;101;PO-1039;Deccanor Safety Gear;SWT-6A;Switch 6 A;361,000;NOS
+GRN-5139;22.08.2026;101;PO-1039;Deccanor Safety Gear;BOLT-M12;Hex bolt M12 box of 50;65,000;BOX
+GRN-5144;16.08.2026;101;PO-1182;Kavrani Paper Supplies;BOLT-M12;Hex bolt M12 box of 50;91,000;BOX
+GRN-5144;16.08.2026;101;PO-1182;Kavrani Paper Supplies;CBL-1.5;Copper cable 1.5 sq mm coil;21,000;ROL
+GRN-5147;12.08.2026;101;PO-1134;Coromandix Cleaning;SHOE-S1;Safety shoes pair;38,000;PRS
+GRN-5152;09.08.2026;101;PO-1336;Sundarvel Tools;CBL-1.5;Copper cable 1.5 sq mm coil;15,000;ROL
+GRN-5152;09.08.2026;101;PO-1336;Sundarvel Tools;FLR-5L;Floor cleaner 5 L;88,000;CAN
+GRN-5153;09.08.2026;101;PO-1067;Nimbora Chemicals;CBL-1.5;Copper cable 1.5 sq mm coil;49,000;ROL
+GRN-5153;09.08.2026;101;PO-1067;Nimbora Chemicals;MASK-N;Dust mask pack of 20;131,000;PKT
+GRN-5153;09.08.2026;101;PO-1067;Nimbora Chemicals;GRIND-4;Grinding disc 4 inch;500,000;NOS
+GRN-5153;09.08.2026;101;PO-1067;Nimbora Chemicals;SOLV-20;Cleaning solvent 20 L;43,000;CAN
+GRN-5161;11.08.2026;101;PO-1399;Kaverisol Electricals;SODA-CAN;Aerated drink can case of 24;17,000;CSE
+GRN-5163;20.08.2026;101;PO-1275;Deccanor Safety Gear;PAP-A3;Copy paper A3 ream;62,000;PKT
+GRN-5163;20.08.2026;101;PO-1275;Deccanor Safety Gear;STL-SHEET;Steel sheet 2 mm;1.354,000;KG
+GRN-5168;25.08.2026;101;PO-1352;Rannkutch Textiles;FLR-5L;Floor cleaner 5 L;50,000;CAN
+GRN-5168;25.08.2026;101;PO-1352;Rannkutch Textiles;CBL-1.5;Copper cable 1.5 sq mm coil;13,000;ROL
+GRN-5168;25.08.2026;101;PO-1352;Rannkutch Textiles;STL-10;Steel rod 10 mm;867,000;KG
+GRN-5168;25.08.2026;101;PO-1352;Rannkutch Textiles;TEA-1K;Tea leaves 1 kg;34,000;PKT
+GRN-5171;05.08.2026;101;PO-1152;Aravint Hardware;GRIND-4;Grinding disc 4 inch;142,000;NOS
+GRN-5172;05.08.2026;101;PO-1050;Rannkutch Textiles;TEA-1K;Tea leaves 1 kg;40,000;PKT
+GRN-5175;11.08.2026;101;PO-1236;Rannkutch Textiles;ENV-C4;Envelope C4 pack of 50;33,000;PKT
+GRN-5175;11.08.2026;101;PO-1236;Rannkutch Textiles;KBD-USB;Keyboard USB;42,000;NOS
+GRN-5182;17.08.2026;101;PO-1361;Kavrani Paper Supplies;BOX-M;Corrugated box medium;512,000;NOS
+GRN-5182;17.08.2026;101;PO-1361;Kavrani Paper Supplies;SODA-CAN;Aerated drink can case of 24;47,000;CSE
+GRN-5183;15.08.2026;101;PO-1303;Tolmura Steel Works;TAPE-48;Packing tape 48 mm;509,000;ROL
+GRN-5189;25.07.2026;101;PO-1327;Nimbora Chemicals;GRIND-4;Grinding disc 4 inch;212,000;NOS
+GRN-5191;28.08.2026;101;PO-1236;Rannkutch Textiles;ENV-C4;Envelope C4 pack of 50;43,000;PKT
+GRN-5191;28.08.2026;101;PO-1236;Rannkutch Textiles;KBD-USB;Keyboard USB;21,000;NOS
+GRN-5192;25.08.2026;101;PO-1206;Malnadu Food Service;LED-20;LED tube 20 W;53,000;NOS
+GRN-5192;25.08.2026;101;PO-1206;Malnadu Food Service;KBD-USB;Keyboard USB;23,000;NOS
+GRN-5194;03.08.2026;101;PO-1380;Deccanor Safety Gear;PAP-A3;Copy paper A3 ream;96,000;PKT
+GRN-5198;22.08.2026;101;PO-1381;Orvela Office Systems;BIN-60;Waste bin 60 L;13,000;NOS
+GRN-5199;03.09.2026;101;PO-1095;Coromandix Cleaning;PIPE-1;PVC pipe 1 inch;367,000;MTR
+GRN-5200;20.08.2026;101;PO-1364;Deccanor Safety Gear;SWT-6A;Switch 6 A;336,000;NOS
+GRN-5203;02.08.2026;101;PO-1392;Orvela Office Systems;DSK-120;Office desk 120 cm;10,000;NOS
+GRN-5203;02.08.2026;101;PO-1392;Orvela Office Systems;MASK-N;Dust mask pack of 20;59,000;PKT
+GRN-5203;02.08.2026;101;PO-1392;Orvela Office Systems;SODA-CAN;Aerated drink can case of 24;13,000;CSE
+GRN-5207;15.08.2026;101;PO-1090;Malnadu Food Service;CBL-2.5;Copper cable 2.5 sq mm coil;24,000;ROL
+GRN-5207;15.08.2026;101;PO-1090;Malnadu Food Service;LED-20;LED tube 20 W;98,000;NOS
+GRN-5207;15.08.2026;101;PO-1090;Malnadu Food Service;BOLT-M12;Hex bolt M12 box of 50;63,000;BOX
+GRN-5207;15.08.2026;101;PO-1090;Malnadu Food Service;GRIND-4;Grinding disc 4 inch;235,000;NOS
+GRN-5212;22.08.2026;101;PO-1395;Sundarvel Tools;CHR-ERG;Office chair;20,000;NOS
+GRN-5212;22.08.2026;101;PO-1395;Sundarvel Tools;TEA-1K;Tea leaves 1 kg;46,000;PKT
+GRN-5212;22.08.2026;101;PO-1395;Sundarvel Tools;SOAP-5L;Liquid hand soap 5 L;69,000;CAN
+GRN-5216;15.08.2026;101;PO-1349;Aravint Hardware;CBL-2.5;Copper cable 2.5 sq mm coil;40,000;ROL
+GRN-5220;21.08.2026;101;PO-1296;Deccanor Safety Gear;SHOE-S1;Safety shoes pair;32,000;PRS
+GRN-5223;26.08.2026;101;PO-1107;Rannkutch Textiles;TISSUE-M;Tissue roll pack of 10;136,000;PKT
+GRN-5223;26.08.2026;101;PO-1107;Rannkutch Textiles;MASK-N;Dust mask pack of 20;56,000;PKT
+GRN-5223;26.08.2026;101;PO-1107;Rannkutch Textiles;ENV-C4;Envelope C4 pack of 50;88,000;PKT
+GRN-5231;26.08.2026;101;PO-1334;Rannkutch Textiles;KBD-USB;Keyboard USB;19,000;NOS
+GRN-5232;20.08.2026;101;PO-1319;Coromandix Cleaning;MASK-N;Dust mask pack of 20;152,000;PKT
+GRN-5232;20.08.2026;101;PO-1319;Coromandix Cleaning;SHOE-S1;Safety shoes pair;18,000;PRS
+GRN-5233;18.08.2026;101;PO-1221;Coromandix Cleaning;SHOE-S1;Safety shoes pair;54,000;PRS
+GRN-5233;18.08.2026;101;PO-1221;Coromandix Cleaning;PIPE-1;PVC pipe 1 inch;932,000;MTR
+GRN-5233;18.08.2026;101;PO-1221;Coromandix Cleaning;PAP-A3;Copy paper A3 ream;107,000;PKT
+GRN-5233;18.08.2026;101;PO-1221;Coromandix Cleaning;WRAP-500;Stretch wrap 500 mm;98,000;ROL
+GRN-5244;20.08.2026;101;PO-1183;Yamunor Furnishings;ENV-C4;Envelope C4 pack of 50;142,000;PKT
+GRN-5244;20.08.2026;101;PO-1183;Yamunor Furnishings;MCB-32;Circuit breaker 32 A;119,000;NOS
+GRN-5244;20.08.2026;101;PO-1183;Yamunor Furnishings;DRL-SET;Drill bit set;28,000;SET
+GRN-5245;12.08.2026;101;PO-1239;Orvela Office Systems;STL-SHEET;Steel sheet 2 mm;447,500;KG
+GRN-5247;19.08.2026;101;PO-1314;Deccanor Safety Gear;MILK-UHT;UHT milk 1 L;426,000;PKT
+GRN-5247;19.08.2026;101;PO-1314;Deccanor Safety Gear;STL-SHEET;Steel sheet 2 mm;575,500;KG
+GRN-5248;11.08.2026;101;PO-1232;Coromandix Cleaning;PAP-A3;Copy paper A3 ream;90,000;PKT
+GRN-5248;11.08.2026;101;PO-1232;Coromandix Cleaning;PIPE-1;PVC pipe 1 inch;552,000;MTR
+GRN-5251;18.08.2026;101;PO-1191;Sabarmix Plastics;MILK-UHT;UHT milk 1 L;525,000;PKT
+GRN-5255;23.08.2026;101;PO-1358;Kaverisol Electricals;GRN-PP;Polypropylene granules;1.052,000;KG
+GRN-5256;06.09.2026;101;PO-1132;Deccanor Safety Gear;MASK-N;Dust mask pack of 20;107,000;PKT
+GRN-5256;06.09.2026;101;PO-1132;Deccanor Safety Gear;CBL-1.5;Copper cable 1.5 sq mm coil;48,000;ROL
+GRN-5256;06.09.2026;101;PO-1132;Deccanor Safety Gear;BOLT-M12;Hex bolt M12 box of 50;34,000;BOX
+GRN-5258;10.08.2026;101;PO-1179;Kavrani Paper Supplies;BOX-M;Corrugated box medium;618,000;NOS
+GRN-5259;09.08.2026;101;PO-1366;Tolmura Steel Works;SOAP-5L;Liquid hand soap 5 L;37,000;CAN
+GRN-5259;09.08.2026;101;PO-1366;Tolmura Steel Works;ENV-C4;Envelope C4 pack of 50;52,000;PKT
+GRN-5259;09.08.2026;101;PO-1366;Tolmura Steel Works;TAPE-48;Packing tape 48 mm;185,000;ROL
+GRN-5264;12.08.2026;101;PO-1257;Sabarmix Plastics;GRN-PP;Polypropylene granules;1.086,500;KG
+GRN-5264;12.08.2026;101;PO-1257;Sabarmix Plastics;BOLT-M8;Hex bolt M8 box of 100;83,000;BOX
+GRN-5264;12.08.2026;101;PO-1257;Sabarmix Plastics;GLV-NIT;Nitrile gloves box of 100;116,000;BOX
+GRN-5266;22.08.2026;101;PO-1173;Sabarmix Plastics;STL-SHEET;Steel sheet 2 mm;1.056,500;KG
+GRN-5271;26.08.2026;101;PO-1030;Malnadu Food Service;LED-20;LED tube 20 W;82,000;NOS
+GRN-5272;05.08.2026;101;PO-1192;Aravint Hardware;TEA-1K;Tea leaves 1 kg;79,000;PKT
+GRN-5274;22.08.2026;101;PO-1324;Nimbora Chemicals;WRENCH-A;Adjustable wrench;59,000;NOS
+GRN-5276;21.08.2026;101;PO-1062;Sundarvel Tools;TAPE-48;Packing tape 48 mm;414,000;ROL
+GRN-5281;26.08.2026;101;PO-1128;Sabarmix Plastics;BOLT-M8;Hex bolt M8 box of 100;58,000;BOX
+GRN-5282;05.08.2026;101;PO-1152;Aravint Hardware;GRIND-4;Grinding disc 4 inch;142,000;NOS
+GRN-5283;21.08.2026;101;PO-1064;Rannkutch Textiles;MCB-32;Circuit breaker 32 A;102,000;NOS
+GRN-5287;01.09.2026;101;PO-1168;Malnadu Food Service;LED-20;LED tube 20 W;94,000;NOS
+GRN-5287;01.09.2026;101;PO-1168;Malnadu Food Service;STL-SHEET;Steel sheet 2 mm;743,500;KG
+GRN-5287;01.09.2026;101;PO-1168;Malnadu Food Service;GRIND-4;Grinding disc 4 inch;247,000;NOS
+GRN-5287;01.09.2026;101;PO-1168;Malnadu Food Service;SODA-CAN;Aerated drink can case of 24;14,000;CSE
+GRN-5288;14.08.2026;101;PO-1291;Rannkutch Textiles;MASK-N;Dust mask pack of 20;179,000;PKT
+GRN-5289;12.08.2026;101;PO-1317;Kaverisol Electricals;GRN-PP;Polypropylene granules;278,000;KG
+GRN-5289;12.08.2026;101;PO-1317;Kaverisol Electricals;MASK-N;Dust mask pack of 20;56,000;PKT
+GRN-5289;12.08.2026;101;PO-1317;Kaverisol Electricals;KBD-USB;Keyboard USB;13,000;NOS
+GRN-5289;12.08.2026;101;PO-1317;Kaverisol Electricals;HLM-STD;Safety helmet;33,000;NOS
+GRN-5290;24.08.2026;101;PO-1130;Kavrani Paper Supplies;MILK-UHT;UHT milk 1 L;383,000;PKT
+GRN-5290;24.08.2026;101;PO-1130;Kavrani Paper Supplies;SODA-CAN;Aerated drink can case of 24;46,000;CSE
+GRN-5290;24.08.2026;101;PO-1130;Kavrani Paper Supplies;TAPE-48;Packing tape 48 mm;456,000;ROL
+GRN-5293;01.08.2026;101;PO-1116;Yamunor Furnishings;CAB-3D;Filing cabinet 3 drawer;11,000;NOS
+GRN-5293;01.08.2026;101;PO-1116;Yamunor Furnishings;HLM-STD;Safety helmet;86,000;NOS
+GRN-5295;20.08.2026;101;PO-1306;Orvela Office Systems;TAPE-48;Packing tape 48 mm;527,000;ROL
+GRN-5295;20.08.2026;101;PO-1306;Orvela Office Systems;SWT-6A;Switch 6 A;397,000;NOS
+GRN-5296;16.08.2026;101;PO-1161;Nimbora Chemicals;ENV-C4;Envelope C4 pack of 50;78,000;PKT
+GRN-5296;16.08.2026;101;PO-1161;Nimbora Chemicals;PAP-A3;Copy paper A3 ream;61,000;PKT
+GRN-5300;10.08.2026;101;PO-1087;Deccanor Safety Gear;BOLT-M12;Hex bolt M12 box of 50;70,000;BOX
+GRN-5301;06.08.2026;101;PO-1011;Kaverisol Electricals;ENV-C4;Envelope C4 pack of 50;94,000;PKT
+GRN-5302;06.08.2026;101;PO-1218;Bhandrik Packaging;STL-SHEET;Steel sheet 2 mm;906,000;KG
+GRN-5302;06.08.2026;101;PO-1218;Bhandrik Packaging;BOX-L;Corrugated box large;526,000;NOS
+GRN-5304;01.08.2026;101;PO-1387;Nimbora Chemicals;GRIND-4;Grinding disc 4 inch;421,000;NOS
+GRN-5305;14.08.2026;101;PO-1322;Nimbora Chemicals;DRL-SET;Drill bit set;12,000;SET
+GRN-5305;14.08.2026;101;PO-1322;Nimbora Chemicals;TON-BLK;Toner cartridge black;9,000;NOS
+GRN-5305;14.08.2026;101;PO-1322;Nimbora Chemicals;WRENCH-A;Adjustable wrench;22,000;NOS
+GRN-5305;14.08.2026;101;PO-1322;Nimbora Chemicals;CBL-1.5;Copper cable 1.5 sq mm coil;46,000;ROL
+GRN-5306;16.08.2026;101;PO-1044;Aravint Hardware;CBL-2.5;Copper cable 2.5 sq mm coil;26,000;ROL
+GRN-5306;16.08.2026;101;PO-1044;Aravint Hardware;GRIND-4;Grinding disc 4 inch;343,000;NOS
+GRN-5308;05.08.2026;101;PO-1268;Malnadu Food Service;STL-SHEET;Steel sheet 2 mm;393,000;KG
+GRN-5308;05.08.2026;101;PO-1268;Malnadu Food Service;SODA-CAN;Aerated drink can case of 24;14,000;CSE
+GRN-5308;05.08.2026;101;PO-1268;Malnadu Food Service;BOLT-M12;Hex bolt M12 box of 50;29,000;BOX
+GRN-5308;05.08.2026;101;PO-1268;Malnadu Food Service;SHOE-S1;Safety shoes pair;20,000;PRS
+GRN-5309;10.08.2026;101;PO-1012;Sundarvel Tools;CHR-ERG;Office chair;12,000;NOS
+GRN-5313;19.08.2026;101;PO-1253;Coromandix Cleaning;STL-ANGLE;Steel angle 40 mm;550,000;KG
+GRN-5313;19.08.2026;101;PO-1253;Coromandix Cleaning;PIPE-1;PVC pipe 1 inch;670,000;MTR
+GRN-5313;19.08.2026;101;PO-1253;Coromandix Cleaning;MASK-N;Dust mask pack of 20;121,000;PKT
+GRN-5318;11.08.2026;101;PO-1141;Sabarmix Plastics;GRN-PP;Polypropylene granules;630,500;KG
+GRN-5319;26.08.2026;101;PO-1051;Kaverisol Electricals;MASK-N;Dust mask pack of 20;128,000;PKT
+GRN-5324;15.08.2026;101;PO-1330;Coromandix Cleaning;HLM-STD;Safety helmet;59,000;NOS
+GRN-5324;15.08.2026;101;PO-1330;Coromandix Cleaning;PAP-A3;Copy paper A3 ream;71,000;PKT
+GRN-5334;27.08.2026;101;PO-1400;Sundarvel Tools;ENV-C4;Envelope C4 pack of 50;70,000;PKT
+GRN-5338;01.08.2026;101;PO-1170;Kaverisol Electricals;HLM-STD;Safety helmet;40,000;NOS
+GRN-5338;01.08.2026;101;PO-1170;Kaverisol Electricals;GLV-NIT;Nitrile gloves box of 100;86,000;BOX
+GRN-5339;20.08.2026;101;PO-1123;Yamunor Furnishings;DRL-SET;Drill bit set;14,000;SET
+GRN-5347;25.08.2026;101;PO-1228;Orvela Office Systems;DSK-120;Office desk 120 cm;13,000;NOS
+GRN-5348;03.08.2026;101;PO-1323;Kaverisol Electricals;ENV-C4;Envelope C4 pack of 50;64,000;PKT
+GRN-5348;03.08.2026;101;PO-1323;Kaverisol Electricals;HLM-STD;Safety helmet;84,000;NOS
+GRN-5348;03.08.2026;101;PO-1323;Kaverisol Electricals;KBD-USB;Keyboard USB;54,000;NOS
+GRN-5348;03.08.2026;101;PO-1323;Kaverisol Electricals;MILK-UHT;UHT milk 1 L;224,000;PKT
+GRN-5350;18.08.2026;101;PO-1169;Nimbora Chemicals;BOLT-M12;Hex bolt M12 box of 50;98,000;BOX
+GRN-5354;19.08.2026;101;PO-1317;Kaverisol Electricals;GRN-PP;Polypropylene granules;257,500;KG
+GRN-5354;19.08.2026;101;PO-1317;Kaverisol Electricals;MASK-N;Dust mask pack of 20;60,000;PKT
+GRN-5354;19.08.2026;101;PO-1317;Kaverisol Electricals;KBD-USB;Keyboard USB;15,000;NOS
+GRN-5354;19.08.2026;101;PO-1317;Kaverisol Electricals;HLM-STD;Safety helmet;22,000;NOS
+GRN-5356;09.08.2026;101;PO-1076;Tolmura Steel Works;SOAP-5L;Liquid hand soap 5 L;28,000;CAN
+GRN-5357;20.08.2026;101;PO-1023;Malnadu Food Service;SODA-CAN;Aerated drink can case of 24;25,000;CSE
+GRN-5357;20.08.2026;101;PO-1023;Malnadu Food Service;SHOE-S1;Safety shoes pair;38,000;PRS
+GRN-5360;02.08.2026;101;PO-1351;Orvela Office Systems;STL-ANGLE;Steel angle 40 mm;679,000;KG
+GRN-5363;05.08.2026;101;PO-1363;Deccanor Safety Gear;CBL-1.5;Copper cable 1.5 sq mm coil;44,000;ROL
+GRN-5364;11.08.2026;101;PO-1377;Malnadu Food Service;BOX-L;Corrugated box large;524,000;NOS
+GRN-5364;11.08.2026;101;PO-1377;Malnadu Food Service;CBL-2.5;Copper cable 2.5 sq mm coil;35,000;ROL
+GRN-5367;11.08.2026;101;PO-1243;Orvela Office Systems;SOAP-5L;Liquid hand soap 5 L;35,000;CAN
+GRN-5369;06.08.2026;101;PO-1079;Aravint Hardware;STL-ANGLE;Steel angle 40 mm;1.183,000;KG
+GRN-5371;11.08.2026;101;PO-1145;Nimbora Chemicals;SOLV-20;Cleaning solvent 20 L;39,000;CAN
+GRN-5371;11.08.2026;101;PO-1145;Nimbora Chemicals;WRENCH-A;Adjustable wrench;54,000;NOS
+GRN-5374;25.08.2026;101;PO-1350;Kaverisol Electricals;KBD-USB;Keyboard USB;34,000;NOS
+GRN-5375;03.08.2026;101;PO-1072;Kaverisol Electricals;CAB-3D;Filing cabinet 3 drawer;16,000;NOS
+GRN-5377;12.08.2026;101;PO-1021;Aravint Hardware;SHOE-S1;Safety shoes pair;19,000;PRS
+GRN-5381;05.08.2026;101;PO-1147;Yamunor Furnishings;DRL-SET;Drill bit set;13,000;SET
+GRN-5381;05.08.2026;101;PO-1147;Yamunor Furnishings;PAP-A4;Copy paper A4 ream;87,000;PKT
+GRN-5381;05.08.2026;101;PO-1147;Yamunor Furnishings;SOAP-5L;Liquid hand soap 5 L;23,000;CAN
+GRN-5381;05.08.2026;101;PO-1147;Yamunor Furnishings;HLM-STD;Safety helmet;60,000;NOS
+GRN-5384;12.08.2026;101;PO-1158;Sundarvel Tools;DRL-SET;Drill bit set;15,000;SET
+GRN-5387;08.08.2026;101;PO-1004;Sabarmix Plastics;HLM-STD;Safety helmet;63,000;NOS
+GRN-5388;10.09.2026;101;PO-1398;Deccanor Safety Gear;DSK-120;Office desk 120 cm;15,000;NOS
+GRN-5388;10.09.2026;101;PO-1398;Deccanor Safety Gear;GRIND-4;Grinding disc 4 inch;352,000;NOS
+GRN-5388;10.09.2026;101;PO-1398;Deccanor Safety Gear;SWT-6A;Switch 6 A;208,000;NOS
+GRN-5388;10.09.2026;101;PO-1398;Deccanor Safety Gear;CBL-1.5;Copper cable 1.5 sq mm coil;38,000;ROL
+GRN-5391;20.08.2026;101;PO-1259;Kavrani Paper Supplies;LED-20;LED tube 20 W;209,000;NOS
+GRN-5391;20.08.2026;101;PO-1259;Kavrani Paper Supplies;GRN-PP;Polypropylene granules;749,500;KG
+GRN-5393;09.08.2026;101;PO-1326;Deccanor Safety Gear;BOLT-M12;Hex bolt M12 box of 50;51,000;BOX
+GRN-5393;09.08.2026;101;PO-1326;Deccanor Safety Gear;SHOE-S1;Safety shoes pair;28,000;PRS
+GRN-5393;09.08.2026;101;PO-1326;Deccanor Safety Gear;SWT-6A;Switch 6 A;314,000;NOS
+GRN-5398;06.08.2026;101;PO-1273;Orvela Office Systems;BIN-60;Waste bin 60 L;29,000;NOS
+GRN-5398;06.08.2026;101;PO-1273;Orvela Office Systems;CHR-ERG;Office chair;12,000;NOS
+GRN-5399;08.08.2026;101;PO-1348;Orvela Office Systems;GLV-NIT;Nitrile gloves box of 100;127,000;BOX
+GRN-5399;08.08.2026;101;PO-1348;Orvela Office Systems;DSK-120;Office desk 120 cm;20,000;NOS
+GRN-5399;08.08.2026;101;PO-1348;Orvela Office Systems;SODA-CAN;Aerated drink can case of 24;34,000;CSE
+GRN-5399;08.08.2026;101;PO-1348;Orvela Office Systems;SOAP-5L;Liquid hand soap 5 L;73,000;CAN
+GRN-5401;17.08.2026;101;PO-1197;Tolmura Steel Works;STL-SHEET;Steel sheet 2 mm;575,000;KG
+GRN-5401;17.08.2026;101;PO-1197;Tolmura Steel Works;SHOE-S1;Safety shoes pair;30,000;PRS
+GRN-5401;17.08.2026;101;PO-1197;Tolmura Steel Works;CBL-1.5;Copper cable 1.5 sq mm coil;27,000;ROL
+GRN-5402;23.08.2026;101;PO-1285;Rannkutch Textiles;TEA-1K;Tea leaves 1 kg;26,000;PKT
+GRN-5402;23.08.2026;101;PO-1285;Rannkutch Textiles;PAP-A3;Copy paper A3 ream;82,000;PKT
+GRN-5404;07.08.2026;101;PO-1347;Rannkutch Textiles;KBD-USB;Keyboard USB;9,000;NOS
+GRN-5404;07.08.2026;101;PO-1347;Rannkutch Textiles;STL-10;Steel rod 10 mm;444,000;KG
+GRN-5405;03.08.2026;101;PO-1384;Kavrani Paper Supplies;SODA-CAN;Aerated drink can case of 24;49,000;CSE
+GRN-5407;04.08.2026;101;PO-1009;Bhandrik Packaging;SHOE-S1;Safety shoes pair;40,000;PRS
+GRN-5407;04.08.2026;101;PO-1009;Bhandrik Packaging;CBL-1.5;Copper cable 1.5 sq mm coil;37,000;ROL
+GRN-5418;12.08.2026;101;PO-1331;Sabarmix Plastics;TISSUE-M;Tissue roll pack of 10;48,000;PKT
+GRN-5418;12.08.2026;101;PO-1331;Sabarmix Plastics;BOLT-M8;Hex bolt M8 box of 100;61,000;BOX
+GRN-5418;12.08.2026;101;PO-1331;Sabarmix Plastics;CAB-3D;Filing cabinet 3 drawer;9,000;NOS
+GRN-5418;12.08.2026;101;PO-1331;Sabarmix Plastics;HLM-STD;Safety helmet;131,000;NOS
+GRN-5419;08.08.2026;101;PO-1127;Sundarvel Tools;CBL-2.5;Copper cable 2.5 sq mm coil;24,000;ROL
+GRN-5420;04.08.2026;101;PO-1172;Rannkutch Textiles;PAP-A3;Copy paper A3 ream;40,000;PKT
+GRN-5420;04.08.2026;101;PO-1172;Rannkutch Textiles;TISSUE-M;Tissue roll pack of 10;112,000;PKT
+GRN-5420;04.08.2026;101;PO-1172;Rannkutch Textiles;CBL-1.5;Copper cable 1.5 sq mm coil;21,000;ROL
+GRN-5420;04.08.2026;101;PO-1172;Rannkutch Textiles;KBD-USB;Keyboard USB;65,000;NOS
+GRN-5422;26.08.2026;101;PO-1131;Sabarmix Plastics;CAB-3D;Filing cabinet 3 drawer;8,000;NOS
+GRN-5422;26.08.2026;101;PO-1131;Sabarmix Plastics;STL-10;Steel rod 10 mm;1.348,500;KG
+GRN-5425;08.08.2026;101;PO-1114;Aravint Hardware;GRIND-4;Grinding disc 4 inch;434,000;NOS
+GRN-5429;19.08.2026;101;PO-1194;Bhandrik Packaging;LED-20;LED tube 20 W;227,000;NOS
+GRN-5429;19.08.2026;101;PO-1194;Bhandrik Packaging;BOX-L;Corrugated box large;712,000;NOS
+GRN-5430;16.08.2026;101;PO-1148;Yamunor Furnishings;PAP-A4;Copy paper A4 ream;101,000;PKT
+GRN-5436;17.08.2026;101;PO-1199;Coromandix Cleaning;SHOE-S1;Safety shoes pair;22,000;PRS
+GRN-5436;17.08.2026;101;PO-1199;Coromandix Cleaning;HLM-STD;Safety helmet;79,000;NOS
+GRN-5441;18.08.2026;101;PO-1277;Kavrani Paper Supplies;BOLT-M12;Hex bolt M12 box of 50;37,000;BOX
+GRN-5441;18.08.2026;101;PO-1277;Kavrani Paper Supplies;LED-20;LED tube 20 W;98,000;NOS
+GRN-5441;18.08.2026;101;PO-1277;Kavrani Paper Supplies;FLR-5L;Floor cleaner 5 L;26,000;CAN
+GRN-5441;18.08.2026;101;PO-1277;Kavrani Paper Supplies;SODA-CAN;Aerated drink can case of 24;14,000;CSE
+GRN-5442;07.08.2026;101;PO-1335;Nimbora Chemicals;ENV-C4;Envelope C4 pack of 50;151,000;PKT
+GRN-5442;07.08.2026;101;PO-1335;Nimbora Chemicals;SOLV-20;Cleaning solvent 20 L;23,000;CAN
+GRN-5443;21.08.2026;101;PO-1062;Sundarvel Tools;TAPE-48;Packing tape 48 mm;414,000;ROL
+GRN-5445;22.08.2026;101;PO-1269;Nimbora Chemicals;SOLV-20;Cleaning solvent 20 L;44,000;CAN
+GRN-5445;22.08.2026;101;PO-1269;Nimbora Chemicals;DRL-SET;Drill bit set;33,000;SET
+GRN-5445;22.08.2026;101;PO-1269;Nimbora Chemicals;TON-BLK;Toner cartridge black;32,000;NOS
+GRN-5445;22.08.2026;101;PO-1269;Nimbora Chemicals;TAPE-48;Packing tape 48 mm;525,000;ROL
+GRN-5447;10.08.2026;101;PO-1113;Aravint Hardware;SWT-6A;Switch 6 A;183,000;NOS
+GRN-5447;10.08.2026;101;PO-1113;Aravint Hardware;DSK-120;Office desk 120 cm;7,000;NOS
+GRN-5448;25.08.2026;101;PO-1226;Coromandix Cleaning;BIN-60;Waste bin 60 L;26,000;NOS
+GRN-5450;13.08.2026;101;PO-1080;Kaverisol Electricals;SODA-CAN;Aerated drink can case of 24;30,000;CSE
+GRN-5450;13.08.2026;101;PO-1080;Kaverisol Electricals;ENV-C4;Envelope C4 pack of 50;41,000;PKT
+GRN-5453;19.08.2026;101;PO-1224;Deccanor Safety Gear;GRIND-4;Grinding disc 4 inch;261,000;NOS
+GRN-5453;19.08.2026;101;PO-1224;Deccanor Safety Gear;CHR-ERG;Office chair;14,000;NOS
+GRN-5457;20.08.2026;101;PO-1295;Deccanor Safety Gear;MASK-N;Dust mask pack of 20;100,000;PKT
+GRN-5459;17.08.2026;101;PO-1048;Orvela Office Systems;CHR-ERG;Office chair;17,000;NOS
+GRN-5459;17.08.2026;101;PO-1048;Orvela Office Systems;STL-ANGLE;Steel angle 40 mm;810,500;KG
+GRN-5464;24.08.2026;101;PO-1276;Coromandix Cleaning;STL-ANGLE;Steel angle 40 mm;319,000;KG
+GRN-5464;24.08.2026;101;PO-1276;Coromandix Cleaning;SHOE-S1;Safety shoes pair;10,000;PRS
+GRN-5464;24.08.2026;101;PO-1276;Coromandix Cleaning;SOAP-5L;Liquid hand soap 5 L;14,000;CAN
+GRN-5464;24.08.2026;101;PO-1276;Coromandix Cleaning;PAP-A4;Copy paper A4 ream;55,000;PKT
+GRN-5469;13.08.2026;101;PO-1122;Aravint Hardware;CAB-3D;Filing cabinet 3 drawer;5,000;NOS
+GRN-5469;13.08.2026;101;PO-1122;Aravint Hardware;MASK-N;Dust mask pack of 20;84,000;PKT
+GRN-5474;22.08.2026;101;PO-1104;Kaverisol Electricals;SOLV-20;Cleaning solvent 20 L;39,000;CAN
+GRN-5474;22.08.2026;101;PO-1104;Kaverisol Electricals;BOLT-M12;Hex bolt M12 box of 50;57,000;BOX
+GRN-5476;13.08.2026;101;PO-1142;Yamunor Furnishings;TISSUE-M;Tissue roll pack of 10;126,000;PKT
+GRN-5477;16.08.2026;101;PO-1026;Malnadu Food Service;GLV-NIT;Nitrile gloves box of 100;89,000;BOX
+GRN-5477;16.08.2026;101;PO-1026;Malnadu Food Service;SODA-CAN;Aerated drink can case of 24;42,000;CSE
+GRN-5477;16.08.2026;101;PO-1026;Malnadu Food Service;CAB-3D;Filing cabinet 3 drawer;14,000;NOS
+GRN-5477;16.08.2026;101;PO-1026;Malnadu Food Service;STL-SHEET;Steel sheet 2 mm;1.323,500;KG
+GRN-5480;26.08.2026;101;PO-1292;Sundarvel Tools;DRL-SET;Drill bit set;13,000;SET
+GRN-5480;26.08.2026;101;PO-1292;Sundarvel Tools;ENV-C4;Envelope C4 pack of 50;144,000;PKT
+GRN-5480;26.08.2026;101;PO-1292;Sundarvel Tools;CHR-ERG;Office chair;23,000;NOS
+GRN-5482;12.08.2026;101;PO-1213;Sundarvel Tools;TISSUE-M;Tissue roll pack of 10;55,000;PKT
+GRN-5482;12.08.2026;101;PO-1213;Sundarvel Tools;BOX-M;Corrugated box medium;362,000;NOS
+GRN-5485;03.08.2026;101;PO-1143;Sundarvel Tools;DRL-SET;Drill bit set;11,000;SET
+GRN-5485;03.08.2026;101;PO-1143;Sundarvel Tools;ENV-C4;Envelope C4 pack of 50;121,000;PKT
+GRN-5486;07.08.2026;101;PO-1030;Malnadu Food Service;LED-20;LED tube 20 W;42,000;NOS
+GRN-5487;11.08.2026;101;PO-1367;Tolmura Steel Works;SOAP-5L;Liquid hand soap 5 L;64,000;CAN
+GRN-5492;10.08.2026;101;PO-1045;Kavrani Paper Supplies;BOX-M;Corrugated box medium;380,000;NOS
+GRN-5492;10.08.2026;101;PO-1045;Kavrani Paper Supplies;MILK-UHT;UHT milk 1 L;345,000;PKT
+GRN-5495;02.09.2026;101;PO-1005;Sabarmix Plastics;STL-SHEET;Steel sheet 2 mm;1.007,000;KG
+GRN-5497;09.08.2026;101;PO-1362;Rannkutch Textiles;TEA-1K;Tea leaves 1 kg;42,000;PKT
+GRN-5498;07.09.2026;101;PO-1345;Kaverisol Electricals;MILK-UHT;UHT milk 1 L;454,000;PKT
+GRN-5498;07.09.2026;101;PO-1345;Kaverisol Electricals;GRN-PP;Polypropylene granules;1.262,500;KG
+GRN-5498;07.09.2026;101;PO-1345;Kaverisol Electricals;ENV-C4;Envelope C4 pack of 50;117,000;PKT
+GRN-5504;02.08.2026;101;PO-1231;Kavrani Paper Supplies;LED-20;LED tube 20 W;105,000;NOS
+GRN-5504;02.08.2026;101;PO-1231;Kavrani Paper Supplies;BOX-M;Corrugated box medium;1.089,000;NOS
+GRN-5506;03.08.2026;101;PO-1278;Sabarmix Plastics;TISSUE-M;Tissue roll pack of 10;91,000;PKT
+GRN-5507;10.08.2026;101;PO-1298;Sundarvel Tools;FLR-5L;Floor cleaner 5 L;37,000;CAN
+GRN-5507;10.08.2026;101;PO-1298;Sundarvel Tools;HLM-STD;Safety helmet;98,000;NOS
+GRN-5507;10.08.2026;101;PO-1298;Sundarvel Tools;CHR-ERG;Office chair;6,000;NOS
+GRN-5511;17.08.2026;101;PO-1301;Yamunor Furnishings;GRIND-4;Grinding disc 4 inch;454,000;NOS
+GRN-5511;17.08.2026;101;PO-1301;Yamunor Furnishings;HLM-STD;Safety helmet;123,000;NOS
+GRN-5512;17.08.2026;101;PO-1195;Bhandrik Packaging;MILK-UHT;UHT milk 1 L;528,000;PKT
+GRN-5513;26.08.2026;101;PO-1008;Rannkutch Textiles;FLR-5L;Floor cleaner 5 L;67,000;CAN
+GRN-5518;03.08.2026;101;PO-1185;Orvela Office Systems;SOAP-5L;Liquid hand soap 5 L;35,000;CAN
+GRN-5519;17.08.2026;101;PO-1246;Sundarvel Tools;HLM-STD;Safety helmet;43,000;NOS
+GRN-5521;04.08.2026;101;PO-1370;Sundarvel Tools;TISSUE-M;Tissue roll pack of 10;131,000;PKT
+GRN-5521;04.08.2026;101;PO-1370;Sundarvel Tools;DRL-SET;Drill bit set;37,000;SET
+GRN-5521;04.08.2026;101;PO-1370;Sundarvel Tools;STL-SHEET;Steel sheet 2 mm;820,000;KG
+GRN-5522;02.08.2026;101;PO-1166;Yamunor Furnishings;DRL-SET;Drill bit set;19,000;SET
+GRN-5522;02.08.2026;101;PO-1166;Yamunor Furnishings;PAP-A4;Copy paper A4 ream;186,000;PKT
+GRN-5523;22.08.2026;101;PO-1078;Bhandrik Packaging;LED-20;LED tube 20 W;150,000;NOS
+GRN-5523;22.08.2026;101;PO-1078;Bhandrik Packaging;MASK-N;Dust mask pack of 20;170,000;PKT
+GRN-5524;14.08.2026;101;PO-1109;Sabarmix Plastics;CAB-3D;Filing cabinet 3 drawer;16,000;NOS
+GRN-5524;14.08.2026;101;PO-1109;Sabarmix Plastics;HLM-STD;Safety helmet;138,000;NOS
+GRN-5524;14.08.2026;101;PO-1109;Sabarmix Plastics;ENV-C4;Envelope C4 pack of 50;57,000;PKT
+GRN-5527;04.08.2026;101;PO-1189;Aravint Hardware;GRIND-4;Grinding disc 4 inch;301,000;NOS
+GRN-5528;05.09.2026;101;PO-1043;Orvela Office Systems;SWT-6A;Switch 6 A;129,000;NOS
+GRN-5529;19.08.2026;101;PO-1133;Kaverisol Electricals;CAB-3D;Filing cabinet 3 drawer;16,000;NOS
+GRN-5530;18.08.2026;101;PO-1243;Orvela Office Systems;SOAP-5L;Liquid hand soap 5 L;18,000;CAN
+GRN-5531;12.08.2026;101;PO-1240;Tolmura Steel Works;HLM-STD;Safety helmet;134,000;NOS
+GRN-5531;12.08.2026;101;PO-1240;Tolmura Steel Works;SOAP-5L;Liquid hand soap 5 L;67,000;CAN
+GRN-5531;12.08.2026;101;PO-1240;Tolmura Steel Works;BOLT-M12;Hex bolt M12 box of 50;81,000;BOX
+GRN-5533;04.08.2026;101;PO-1256;Sundarvel Tools;TAPE-48;Packing tape 48 mm;568,000;ROL
+GRN-5533;04.08.2026;101;PO-1256;Sundarvel Tools;HLM-STD;Safety helmet;109,000;NOS
+GRN-5533;04.08.2026;101;PO-1256;Sundarvel Tools;TISSUE-M;Tissue roll pack of 10;85,000;PKT
+GRN-5533;04.08.2026;101;PO-1256;Sundarvel Tools;SOAP-5L;Liquid hand soap 5 L;66,000;CAN
+GRN-5534;06.08.2026;101;PO-1154;Tolmura Steel Works;BOX-M;Corrugated box medium;348,000;NOS
+GRN-5534;06.08.2026;101;PO-1154;Tolmura Steel Works;BOLT-M12;Hex bolt M12 box of 50;83,000;BOX
+GRN-5534;06.08.2026;101;PO-1154;Tolmura Steel Works;HLM-STD;Safety helmet;129,000;NOS
+GRN-5534;06.08.2026;101;PO-1154;Tolmura Steel Works;GRN-PP;Polypropylene granules;1.528,500;KG
+GRN-5535;18.07.2026;101;PO-1140;Deccanor Safety Gear;PAP-A3;Copy paper A3 ream;83,000;PKT
+GRN-5535;18.07.2026;101;PO-1140;Deccanor Safety Gear;MILK-UHT;UHT milk 1 L;454,000;PKT
+GRN-5539;22.08.2026;101;PO-1075;Kaverisol Electricals;MILK-UHT;UHT milk 1 L;309,000;PKT
+GRN-5540;28.08.2026;101;PO-1268;Malnadu Food Service;STL-SHEET;Steel sheet 2 mm;246,000;KG
+GRN-5540;28.08.2026;101;PO-1268;Malnadu Food Service;SODA-CAN;Aerated drink can case of 24;11,000;CSE
+GRN-5540;28.08.2026;101;PO-1268;Malnadu Food Service;BOLT-M12;Hex bolt M12 box of 50;36,000;BOX
+GRN-5540;28.08.2026;101;PO-1268;Malnadu Food Service;SHOE-S1;Safety shoes pair;10,000;PRS
+GRN-5541;13.08.2026;101;PO-1018;Aravint Hardware;MASK-N;Dust mask pack of 20;151,000;PKT
+GRN-5541;13.08.2026;101;PO-1018;Aravint Hardware;SODA-CAN;Aerated drink can case of 24;41,000;CSE
+GRN-5543;19.08.2026;101;PO-1120;Malnadu Food Service;KBD-USB;Keyboard USB;67,000;NOS
+GRN-5543;19.08.2026;101;PO-1120;Malnadu Food Service;BOX-L;Corrugated box large;306,000;NOS
+GRN-5545;01.08.2026;101;PO-1146;Tolmura Steel Works;BOLT-M12;Hex bolt M12 box of 50;49,000;BOX
+GRN-5547;15.07.2026;101;PO-1036;Nimbora Chemicals;GRIND-4;Grinding disc 4 inch;412,000;NOS
+GRN-5547;15.07.2026;101;PO-1036;Nimbora Chemicals;DRL-SET;Drill bit set;12,000;SET
+GRN-5548;26.08.2026;101;PO-1309;Deccanor Safety Gear;CHR-ERG;Office chair;6,000;NOS
+GRN-5548;26.08.2026;101;PO-1309;Deccanor Safety Gear;GRIND-4;Grinding disc 4 inch;192,000;NOS
+GRN-5548;26.08.2026;101;PO-1309;Deccanor Safety Gear;PAP-A3;Copy paper A3 ream;37,000;PKT
+GRN-5548;26.08.2026;101;PO-1309;Deccanor Safety Gear;STL-SHEET;Steel sheet 2 mm;349,000;KG
+GRN-5551;02.09.2026;101;PO-1022;Yamunor Furnishings;ENV-C4;Envelope C4 pack of 50;70,000;PKT
+GRN-5554;19.08.2026;101;PO-1086;Tolmura Steel Works;HLM-STD;Safety helmet;128,000;NOS
+GRN-5554;19.08.2026;101;PO-1086;Tolmura Steel Works;PAP-A4;Copy paper A4 ream;209,000;PKT
+GRN-5559;15.08.2026;101;PO-1136;Sabarmix Plastics;TOWEL-C;Cotton towel;198,000;NOS
+GRN-5561;19.08.2026;101;PO-1355;Tolmura Steel Works;SHOE-S1;Safety shoes pair;27,000;PRS
+GRN-5561;19.08.2026;101;PO-1355;Tolmura Steel Works;GRN-PP;Polypropylene granules;566,000;KG
+GRN-5561;19.08.2026;101;PO-1355;Tolmura Steel Works;TAPE-48;Packing tape 48 mm;572,000;ROL
+GRN-5569;12.08.2026;101;PO-1276;Coromandix Cleaning;STL-ANGLE;Steel angle 40 mm;632,000;KG
+GRN-5569;12.08.2026;101;PO-1276;Coromandix Cleaning;SHOE-S1;Safety shoes pair;6,000;PRS
+GRN-5569;12.08.2026;101;PO-1276;Coromandix Cleaning;SOAP-5L;Liquid hand soap 5 L;10,000;CAN
+GRN-5569;12.08.2026;101;PO-1276;Coromandix Cleaning;PAP-A4;Copy paper A4 ream;102,000;PKT
+GRN-5570;04.08.2026;101;PO-1027;Sundarvel Tools;ENV-C4;Envelope C4 pack of 50;148,000;PKT
+GRN-5570;04.08.2026;101;PO-1027;Sundarvel Tools;TISSUE-M;Tissue roll pack of 10;56,000;PKT
+GRN-5570;04.08.2026;101;PO-1027;Sundarvel Tools;BOX-M;Corrugated box medium;1.176,000;NOS
+GRN-5572;20.08.2026;101;PO-1123;Yamunor Furnishings;DRL-SET;Drill bit set;14,000;SET
+GRN-5574;11.08.2026;101;PO-1277;Kavrani Paper Supplies;BOLT-M12;Hex bolt M12 box of 50;30,000;BOX
+GRN-5574;11.08.2026;101;PO-1277;Kavrani Paper Supplies;LED-20;LED tube 20 W;118,000;NOS
+GRN-5574;11.08.2026;101;PO-1277;Kavrani Paper Supplies;FLR-5L;Floor cleaner 5 L;19,000;CAN
+GRN-5574;11.08.2026;101;PO-1277;Kavrani Paper Supplies;SODA-CAN;Aerated drink can case of 24;17,000;CSE
+GRN-5579;08.08.2026;101;PO-1247;Yamunor Furnishings;CBL-2.5;Copper cable 2.5 sq mm coil;33,000;ROL
+GRN-5579;08.08.2026;101;PO-1247;Yamunor Furnishings;HLM-STD;Safety helmet;70,000;NOS
+GRN-5579;08.08.2026;101;PO-1247;Yamunor Furnishings;SOAP-5L;Liquid hand soap 5 L;70,000;CAN
+GRN-5580;20.08.2026;101;PO-1001;Sabarmix Plastics;GLV-NIT;Nitrile gloves box of 100;61,000;BOX
+GRN-5580;20.08.2026;101;PO-1001;Sabarmix Plastics;HLM-STD;Safety helmet;64,000;NOS
+GRN-5580;20.08.2026;101;PO-1001;Sabarmix Plastics;TISSUE-M;Tissue roll pack of 10;60,000;PKT
+GRN-5580;20.08.2026;101;PO-1001;Sabarmix Plastics;TOWEL-C;Cotton towel;69,000;NOS
+GRN-5584;16.08.2026;101;PO-1053;Rannkutch Textiles;SHOE-S1;Safety shoes pair;14,000;PRS
+GRN-5585;07.08.2026;101;PO-1379;Bhandrik Packaging;MASK-N;Dust mask pack of 20;158,000;PKT
+GRN-5585;07.08.2026;101;PO-1379;Bhandrik Packaging;MILK-UHT;UHT milk 1 L;318,000;PKT
+GRN-5592;07.08.2026;101;PO-1252;Deccanor Safety Gear;HLM-STD;Safety helmet;37,000;NOS
+GRN-5600;21.08.2026;101;PO-1016;Kaverisol Electricals;GRN-PP;Polypropylene granules;465,500;KG
+GRN-5600;21.08.2026;101;PO-1016;Kaverisol Electricals;KBD-USB;Keyboard USB;32,000;NOS
+GRN-5600;21.08.2026;101;PO-1016;Kaverisol Electricals;GLV-NIT;Nitrile gloves box of 100;109,000;BOX
+GRN-5600;21.08.2026;101;PO-1016;Kaverisol Electricals;CBL-2.5;Copper cable 2.5 sq mm coil;20,000;ROL

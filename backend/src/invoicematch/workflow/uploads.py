@@ -42,6 +42,7 @@ def add_upload(
     content: bytes,
     limits: FileLimits,
     max_uploads: int,
+    actor: tuple[str, str] = PERSON,
 ) -> Upload:
     source_name = " ".join(source_name.split())
     if kind not in KINDS:
@@ -79,7 +80,7 @@ def add_upload(
         ),
     )
     details = {"kind": kind, "rows": len(sheet.rows), "source_name": source_name}
-    record(scope, [entry(PERSON, "file_uploaded", subject_of(upload), upload.file_name, details)])
+    record(scope, [entry(actor, "file_uploaded", subject_of(upload), upload.file_name, details)])
     return upload
 
 
@@ -97,7 +98,12 @@ def saved_mapping(scope: Scope, upload: Upload) -> ColumnMapping | None:
 
 
 def approve_mapping(
-    scope: Scope, upload_id: int, mapping: Mapping, states: dict[str, str], rules: Rules
+    scope: Scope,
+    upload_id: int,
+    mapping: Mapping,
+    states: dict[str, str],
+    rules: Rules,
+    actor: tuple[str, str] = PERSON,
 ) -> Upload:
     scope.lock()
     upload = usable_upload(scope, upload_id)
@@ -113,7 +119,7 @@ def approve_mapping(
     upload.rows_set_aside = sum(not row.usable for row in checked)
     scope.workspace.data_version += 1
     remember_mapping(scope, upload, mapping)
-    record(scope, mapping_entries(upload, mapping))
+    record(scope, mapping_entries(upload, mapping, actor))
     return upload
 
 
@@ -212,14 +218,14 @@ def remember_mapping(scope: Scope, upload: Upload, mapping: Mapping) -> None:
     )
 
 
-def mapping_entries(upload: Upload, mapping: Mapping) -> list[dict]:
+def mapping_entries(upload: Upload, mapping: Mapping, actor: tuple[str, str]) -> list[dict]:
     details = {
         "fields": mapping.fields,
         "date_format": mapping.date_format,
         "number_format": mapping.number_format,
     }
     reason = f"Columns of {upload.source_name}"
-    entries = [entry(PERSON, "mapping_approved", subject_of(upload), reason, details)]
+    entries = [entry(actor, "mapping_approved", subject_of(upload), reason, details)]
     if upload.rows_set_aside:
         counts = {"rows_set_aside": upload.rows_set_aside, "rows": upload.row_count}
         message = "Rows with problems were set aside"
