@@ -1,0 +1,86 @@
+file_type = "xlsx"
+native_cells = false
+number_style = "indian"
+date_format = "%d-%b-%y"
+period_format = "%b-%y"
+state_style = "name"
+rate_style = "percent"
+flags = ["Yes", "No"]
+title_rows = ["Meridian Demo Industries", "Simulated export"]
+
+[purchase_order]
+file = "Purchase Order Book"
+columns = [
+  { header = "Order No.", source = "po_number" },
+  { header = "Dated", source = "po_date" },
+  { header = "Party's Name", source = "supplier_name" },
+  { header = "GSTIN/UIN", source = "supplier_gstin" },
+  { header = "Sl No.", source = "line_number" },
+  { header = "Part No.", source = "item_code" },
+  { header = "Name of Item", source = "description" },
+  { header = "HSN/SAC", source = "hsn" },
+  { header = "Ordered Qty", source = "quantity" },
+  { header = "per", source = "unit" },
+  { header = "Rate", source = "unit_price" },
+  { header = "GST Rate", source = "gst_rate" },
+]
+
+[goods_receipt]
+file = "Receipt Note Register"
+columns = [
+  { header = "Receipt Note No.", source = "grn_number" },
+  { header = "Dated", source = "received_on" },
+  { header = "Order No(s).", source = "po_number" },
+  { header = "Party's Name", source = "supplier_name" },
+  { header = "Part No.", source = "item_code" },
+  { header = "Name of Item", source = "description" },
+  { header = "Received Qty", source = "quantity" },
+  { header = "Godown", value = "Main Location" },
+]
+
+[invoice]
+file = "Purchase Register"
+columns = [
+  { header = "Voucher No.", source = "entry_number" },
+  { header = "Voucher Date", source = "booked_on" },
+  { header = "Supplier Invoice No.", source = "invoice_number" },
+  { header = "Supplier Invoice Date", source = "invoice_date" },
+  { header = "Party's Name", source = "supplier_name" },
+  { header = "GSTIN/UIN", source = "supplier_gstin" },
+  { header = "Order No(s).", source = "po_number" },
+  { header = "Place of Supply", source = "place_of_supply" },
+  { header = "Part No.", source = "item_code" },
+  { header = "Name of Item", source = "description" },
+  { header = "HSN/SAC", source = "hsn" },
+  { header = "Billed Qty", source = "quantity" },
+  { header = "per", source = "unit" },
+  { header = "Rate", source = "unit_price" },
+  { header = "Assessable Value", source = "taxable_value" },
+  { header = "GST Rate", source = "gst_rate" },
+  { header = "IGST", source = "igst" },
+  { header = "CGST", source = "cgst" },
+  { header = "SGST/UTGST", source = "sgst" },
+  { header = "Gross Total", source = "invoice_total" },
+]
+
+[gstr2b]
+file = "GSTR-2B Reconciliation"
+columns = [
+  { header = "Return Period", source = "return_period" },
+  { header = "Party GSTIN/UIN", source = "supplier_gstin" },
+  { header = "Party Name", source = "supplier_name" },
+  { header = "Doc Type", source = "document_type" },
+  { header = "Doc No.", source = "invoice_number" },
+  { header = "Doc Date", source = "invoice_date" },
+  { header = "Place of Supply", source = "place_of_supply" },
+  { header = "Reverse Charge", source = "reverse_charge" },
+  { header = "Taxable Amount", source = "taxable_value" },
+  { header = "IGST", source = "igst" },
+  { header = "CGST", source = "cgst" },
+  { header = "SGST/UTGST", source = "sgst" },
+  { header = "Cess", source = "cess" },
+  { header = "Invoice Amount", source = "invoice_total" },
+  { header = "Date of Filing", source = "filed_on" },
+  { header = "ITC Eligible", source = "itc_available" },
+  { header = "Reason", source = "itc_reason" },
+]

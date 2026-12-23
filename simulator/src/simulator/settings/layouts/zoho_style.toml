@@ -1,0 +1,89 @@
+file_type = "csv"
+native_cells = false
+number_style = "plain"
+date_format = "%d/%m/%Y"
+period_format = "%m/%Y"
+state_style = "code_name"
+rate_style = "number"
+flags = ["Yes", "No"]
+encoding = "utf-8-sig"
+delimiter = ","
+
+[purchase_order]
+file = "Purchase_Order"
+columns = [
+  { header = "Purchase Order Date", source = "po_date" },
+  { header = "Purchase Order Number", source = "po_number" },
+  { header = "Purchase Order Status", value = "Issued" },
+  { header = "Vendor Name", source = "supplier_name" },
+  { header = "GST Identification Number (GSTIN)", source = "supplier_gstin" },
+  { header = "Line Item", source = "line_number" },
+  { header = "SKU", source = "item_code" },
+  { header = "Item Name", source = "description" },
+  { header = "HSN/SAC", source = "hsn" },
+  { header = "QuantityOrdered", source = "quantity" },
+  { header = "Usage unit", source = "unit" },
+  { header = "Item Price", source = "unit_price" },
+  { header = "Item Tax %", source = "gst_rate" },
+  { header = "Item Total", source = "line_value" },
+]
+
+[goods_receipt]
+file = "Purchase_Receive"
+columns = [
+  { header = "Purchase Receive Number", source = "grn_number" },
+  { header = "Receive Date", source = "received_on" },
+  { header = "Purchase Order Number", source = "po_number" },
+  { header = "Vendor Name", source = "supplier_name" },
+  { header = "SKU", source = "item_code" },
+  { header = "Item Name", source = "description" },
+  { header = "Quantity Received", source = "quantity" },
+]
+
+[invoice]
+file = "Bill"
+columns = [
+  { header = "Bill ID", source = "entry_number" },
+  { header = "Bill Date", source = "invoice_date" },
+  { header = "Bill Number", source = "invoice_number" },
+  { header = "Created Time", source = "booked_on" },
+  { header = "PurchaseOrder", source = "po_number" },
+  { header = "Vendor Name", source = "supplier_name" },
+  { header = "GST Identification Number (GSTIN)", source = "supplier_gstin" },
+  { header = "Destination of Supply", source = "place_of_supply" },
+  { header = "Currency Code", value = "INR" },
+  { header = "SKU", source = "item_code" },
+  { header = "Item Name", source = "description" },
+  { header = "HSN/SAC", source = "hsn" },
+  { header = "Quantity", source = "quantity" },
+  { header = "Usage unit", source = "unit" },
+  { header = "Rate", source = "unit_price" },
+  { header = "Item Total", source = "taxable_value" },
+  { header = "Tax Percentage", source = "gst_rate" },
+  { header = "IGST Amount", source = "igst" },
+  { header = "CGST Amount", source = "cgst" },
+  { header = "SGST Amount", source = "sgst" },
+  { header = "Total", source = "invoice_total" },
+]
+
+[gstr2b]
+file = "GSTR2B_Transactions"
+columns = [
+  { header = "Period", source = "return_period" },
+  { header = "Supplier GSTIN", source = "supplier_gstin" },
+  { header = "Supplier Name", source = "supplier_name" },
+  { header = "Transaction Type", source = "document_type" },
+  { header = "Transaction Number", source = "invoice_number" },
+  { header = "Transaction Date", source = "invoice_date" },
+  { header = "POS", source = "place_of_supply" },
+  { header = "Is Reverse Charge", source = "reverse_charge" },
+  { header = "Taxable Value", source = "taxable_value" },
+  { header = "IGST Amount", source = "igst" },
+  { header = "CGST Amount", source = "cgst" },
+  { header = "SGST Amount", source = "sgst" },
+  { header = "CESS Amount", source = "cess" },
+  { header = "Transaction Value", source = "invoice_total" },
+  { header = "Supplier Filed On", source = "filed_on" },
+  { header = "ITC Availability", source = "itc_available" },
+  { header = "Unavailability Reason", source = "itc_reason" },
+]

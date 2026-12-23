@@ -1,0 +1,92 @@
+file_type = "csv"
+native_cells = false
+number_style = "european"
+date_format = "%d.%m.%Y"
+period_format = "%m.%Y"
+state_style = "code"
+rate_style = "number"
+flags = ["X", ""]
+encoding = "utf-8"
+delimiter = ";"
+quantity_places = 3
+
+[purchase_order]
+file = "purchasing_documents"
+columns = [
+  { header = "Purchasing Document", source = "po_number" },
+  { header = "Item", source = "line_number" },
+  { header = "Document Date", source = "po_date" },
+  { header = "Plant", value = "1100" },
+  { header = "Vendor GSTIN", source = "supplier_gstin" },
+  { header = "Name of Vendor", source = "supplier_name" },
+  { header = "Material", source = "item_code" },
+  { header = "Short Text", source = "description" },
+  { header = "HSN/SAC", source = "hsn" },
+  { header = "Order Quantity", source = "quantity" },
+  { header = "Order Unit", source = "unit" },
+  { header = "Net Price", source = "unit_price" },
+  { header = "Net Order Value", source = "line_value" },
+  { header = "GST %", source = "gst_rate" },
+]
+
+[goods_receipt]
+file = "material_documents"
+columns = [
+  { header = "Material Document", source = "grn_number" },
+  { header = "Posting Date", source = "received_on" },
+  { header = "Movement Type", value = "101" },
+  { header = "Purchase Order", source = "po_number" },
+  { header = "Name of Vendor", source = "supplier_name" },
+  { header = "Material", source = "item_code" },
+  { header = "Material Description", source = "description" },
+  { header = "Qty in Unit of Entry", source = "quantity" },
+  { header = "Unit of Entry", source = "unit" },
+]
+
+[invoice]
+file = "vendor_invoices"
+columns = [
+  { header = "Company Code", value = "IN01" },
+  { header = "Invoice Document No.", source = "entry_number" },
+  { header = "Reference", source = "invoice_number" },
+  { header = "Document Date", source = "invoice_date" },
+  { header = "Posting Date", source = "booked_on" },
+  { header = "Vendor GSTIN", source = "supplier_gstin" },
+  { header = "Name of Vendor", source = "supplier_name" },
+  { header = "Purchasing Document", source = "po_number" },
+  { header = "Place of Supply", source = "place_of_supply" },
+  { header = "Material", source = "item_code" },
+  { header = "Short Text", source = "description" },
+  { header = "HSN/SAC", source = "hsn" },
+  { header = "Quantity", source = "quantity" },
+  { header = "Net Price", source = "unit_price" },
+  { header = "Tax Base Amount", source = "taxable_value" },
+  { header = "GST %", source = "gst_rate" },
+  { header = "Integrated GST", source = "igst" },
+  { header = "Central GST", source = "cgst" },
+  { header = "State GST", source = "sgst" },
+  { header = "Gross Invoice Amount", source = "invoice_total" },
+  { header = "Currency", value = "INR" },
+]
+
+[gstr2b]
+file = "gstr2b_inbound"
+columns = [
+  { header = "Tax Period", source = "return_period" },
+  { header = "Vendor GSTIN", source = "supplier_gstin" },
+  { header = "Name of Vendor", source = "supplier_name" },
+  { header = "Doc. Type", source = "document_type" },
+  { header = "Reference", source = "invoice_number" },
+  { header = "Document Date", source = "invoice_date" },
+  { header = "Place of Supply", source = "place_of_supply" },
+  { header = "Reverse Charge", source = "reverse_charge" },
+  { header = "Tax Base Amount", source = "taxable_value" },
+  { header = "Integrated GST", source = "igst" },
+  { header = "Central GST", source = "cgst" },
+  { header = "State GST", source = "sgst" },
+  { header = "Cess", source = "cess" },
+  { header = "Gross Invoice Amount", source = "invoice_total" },
+  { header = "Filing Date", source = "filed_on" },
+  { header = "ITC Available", source = "itc_available" },
+  { header = "ITC Reason", source = "itc_reason" },
+]

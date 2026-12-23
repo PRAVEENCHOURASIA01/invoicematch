@@ -1,0 +1,90 @@
+file_type = "csv"
+native_cells = false
+number_style = "plain"
+date_format = "%d-%b-%Y"
+period_format = "%b-%y"
+state_style = "code"
+rate_style = "number"
+flags = ["Y", "N"]
+encoding = "utf-8"
+delimiter = "|"
+date_uppercase = true
+
+[purchase_order]
+file = "po_lines_extract"
+columns = [
+  { header = "ORG_ID", value = "204" },
+  { header = "PO_NUMBER", source = "po_number" },
+  { header = "PO_LINE_NUM", source = "line_number" },
+  { header = "PO_CREATION_DATE", source = "po_date" },
+  { header = "VENDOR_NAME", source = "supplier_name" },
+  { header = "VENDOR_TAX_REGN_NUM", source = "supplier_gstin" },
+  { header = "ITEM_NUMBER", source = "item_code" },
+  { header = "ITEM_DESCRIPTION", source = "description" },
+  { header = "HSN_CODE", source = "hsn" },
+  { header = "QTY_ORDERED", source = "quantity" },
+  { header = "UOM_CODE", source = "unit" },
+  { header = "UNIT_PRICE", source = "unit_price" },
+  { header = "TAX_RATE_PCT", source = "gst_rate" },
+]
+
+[goods_receipt]
+file = "rcv_transactions_extract"
+columns = [
+  { header = "RECEIPT_NUM", source = "grn_number" },
+  { header = "TRANSACTION_DATE", source = "received_on" },
+  { header = "TRANSACTION_TYPE", value = "DELIVER" },
+  { header = "PO_NUMBER", source = "po_number" },
+  { header = "VENDOR_NAME", source = "supplier_name" },
+  { header = "ITEM_NUMBER", source = "item_code" },
+  { header = "ITEM_DESCRIPTION", source = "description" },
+  { header = "QTY_RECEIVED", source = "quantity" },
+  { header = "UOM_CODE", source = "unit" },
+]
+
+[invoice]
+file = "ap_invoice_lines_extract"
+columns = [
+  { header = "ORG_ID", value = "204" },
+  { header = "VOUCHER_NUM", source = "entry_number" },
+  { header = "INVOICE_NUM", source = "invoice_number" },
+  { header = "INVOICE_DATE", source = "invoice_date" },
+  { header = "GL_DATE", source = "booked_on" },
+  { header = "VENDOR_NAME", source = "supplier_name" },
+  { header = "VENDOR_TAX_REGN_NUM", source = "supplier_gstin" },
+  { header = "PO_NUMBER", source = "po_number" },
+  { header = "PLACE_OF_SUPPLY", source = "place_of_supply" },
+  { header = "ITEM_NUMBER", source = "item_code" },
+  { header = "ITEM_DESCRIPTION", source = "description" },
+  { header = "HSN_CODE", source = "hsn" },
+  { header = "QTY_INVOICED", source = "quantity" },
+  { header = "UNIT_PRICE", source = "unit_price" },
+  { header = "LINE_AMOUNT", source = "taxable_value" },
+  { header = "TAX_RATE_PCT", source = "gst_rate" },
+  { header = "IGST_AMT", source = "igst" },
+  { header = "CGST_AMT", source = "cgst" },
+  { header = "SGST_AMT", source = "sgst" },
+  { header = "INVOICE_AMOUNT", source = "invoice_total" },
+]
+
+[gstr2b]
+file = "gstr2b_extract"
+columns = [
+  { header = "RETURN_PERIOD", source = "return_period" },
+  { header = "SUPPLIER_REGN_NUM", source = "supplier_gstin" },
+  { header = "SUPPLIER_NAME", source = "supplier_name" },
+  { header = "DOC_TYPE", source = "document_type" },
+  { header = "DOC_NUM", source = "invoice_number" },
+  { header = "DOC_DATE", source = "invoice_date" },
+  { header = "PLACE_OF_SUPPLY", source = "place_of_supply" },
+  { header = "RCM_FLAG", source = "reverse_charge" },
+  { header = "TAXABLE_AMT", source = "taxable_value" },
+  { header = "IGST_AMT", source = "igst" },
+  { header = "CGST_AMT", source = "cgst" },
+  { header = "SGST_AMT", source = "sgst" },
+  { header = "CESS_AMT", source = "cess" },
+  { header = "DOC_AMOUNT", source = "invoice_total" },
+  { header = "FILING_DATE", source = "filed_on" },
+  { header = "ITC_AVAILABLE_FLAG", source = "itc_available" },
+  { header = "ITC_REASON", source = "itc_reason" },
+]

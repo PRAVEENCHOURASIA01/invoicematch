@@ -1,0 +1,87 @@
+file_type = "xlsx"
+native_cells = false
+number_style = "indian"
+date_format = "%d-%m-%Y"
+period_format = "%m-%Y"
+state_style = "code_name"
+rate_style = "number"
+flags = ["Y", "N"]
+title_rows = ["Simulated export"]
+
+[purchase_order]
+file = "PO List"
+columns = [
+  { header = "Vch/Bill No", source = "po_number" },
+  { header = "Vch Date", source = "po_date" },
+  { header = "Account", source = "supplier_name" },
+  { header = "GST No.", source = "supplier_gstin" },
+  { header = "S.No.", source = "line_number" },
+  { header = "Item Alias", source = "item_code" },
+  { header = "Item Details", source = "description" },
+  { header = "HSN Code", source = "hsn" },
+  { header = "Qty.", source = "quantity" },
+  { header = "Unit", source = "unit" },
+  { header = "List Price", source = "unit_price" },
+  { header = "Tax %", source = "gst_rate" },
+]
+
+[goods_receipt]
+file = "Material Received"
+columns = [
+  { header = "MR No", source = "grn_number" },
+  { header = "MR Date", source = "received_on" },
+  { header = "Against PO", source = "po_number" },
+  { header = "Account", source = "supplier_name" },
+  { header = "Item Alias", source = "item_code" },
+  { header = "Item Details", source = "description" },
+  { header = "Qty. Recd.", source = "quantity" },
+  { header = "Unit", source = "unit" },
+  { header = "MC Name", value = "Main Store" },
+]
+
+[invoice]
+file = "Purchase Vouchers"
+columns = [
+  { header = "Vch No", source = "entry_number" },
+  { header = "Vch Date", source = "booked_on" },
+  { header = "Party Bill No", source = "invoice_number" },
+  { header = "Party Bill Date", source = "invoice_date" },
+  { header = "Account", source = "supplier_name" },
+  { header = "GST No.", source = "supplier_gstin" },
+  { header = "Against PO", source = "po_number" },
+  { header = "POS", source = "place_of_supply" },
+  { header = "Item Alias", source = "item_code" },
+  { header = "Item Details", source = "description" },
+  { header = "HSN Code", source = "hsn" },
+  { header = "Qty.", source = "quantity" },
+  { header = "Unit", source = "unit" },
+  { header = "Price", source = "unit_price" },
+  { header = "Taxable Amt", source = "taxable_value" },
+  { header = "Tax %", source = "gst_rate" },
+  { header = "IGST Amt", source = "igst" },
+  { header = "CGST Amt", source = "cgst" },
+  { header = "SGST Amt", source = "sgst" },
+  { header = "Bill Amt", source = "invoice_total" },
+]
+
+[gstr2b]
+file = "GSTR2B Data"
+columns = [
+  { header = "For Month", source = "return_period" },
+  { header = "Party GST No.", source = "supplier_gstin" },
+  { header = "Party", source = "supplier_name" },
+  { header = "Doc", source = "document_type" },
+  { header = "Party Bill No", source = "invoice_number" },
+  { header = "Party Bill Date", source = "invoice_date" },
+  { header = "POS", source = "place_of_supply" },
+  { header = "RCM", source = "reverse_charge" },
+  { header = "Taxable Amt", source = "taxable_value" },
+  { header = "IGST Amt", source = "igst" },
+  { header = "CGST Amt", source = "cgst" },
+  { header = "SGST Amt", source = "sgst" },
+  { header = "Cess Amt", source = "cess" },
+  { header = "Bill Amt", source = "invoice_total" },
+  { header = "Filed On", source = "filed_on" },
+  { header = "ITC (Y/N)", source = "itc_available" },
+  { header = "Why No ITC", source = "itc_reason" },
+]

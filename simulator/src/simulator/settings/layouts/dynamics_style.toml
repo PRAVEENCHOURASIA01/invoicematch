@@ -1,0 +1,86 @@
+file_type = "xlsx"
+native_cells = true
+number_style = "plain"
+date_format = "%Y-%m-%d"
+period_format = "%Y-%m"
+state_style = "name"
+rate_style = "number"
+flags = ["Yes", "No"]
+
+[purchase_order]
+file = "Purchase order lines"
+columns = [
+  { header = "Purchase order", source = "po_number" },
+  { header = "Line number", source = "line_number" },
+  { header = "Accounting date", source = "po_date" },
+  { header = "Vendor name", source = "supplier_name" },
+  { header = "Vendor GSTIN", source = "supplier_gstin" },
+  { header = "Item number", source = "item_code" },
+  { header = "Product name", source = "description" },
+  { header = "HSN code", source = "hsn" },
+  { header = "Ordered quantity", source = "quantity" },
+  { header = "Unit", source = "unit" },
+  { header = "Unit price", source = "unit_price" },
+  { header = "GST rate", source = "gst_rate" },
+  { header = "Net amount", source = "line_value" },
+]
+
+[goods_receipt]
+file = "Product receipt journal"
+columns = [
+  { header = "Product receipt", source = "grn_number" },
+  { header = "Date", source = "received_on" },
+  { header = "Purchase order", source = "po_number" },
+  { header = "Vendor name", source = "supplier_name" },
+  { header = "Item number", source = "item_code" },
+  { header = "Product name", source = "description" },
+  { header = "Received", source = "quantity" },
+  { header = "Warehouse", value = "WH-01" },
+]
+
+[invoice]
+file = "Vendor invoice journal"
+columns = [
+  { header = "Voucher", source = "entry_number" },
+  { header = "Invoice", source = "invoice_number" },
+  { header = "Invoice date", source = "invoice_date" },
+  { header = "Posting date", source = "booked_on" },
+  { header = "Vendor name", source = "supplier_name" },
+  { header = "Vendor GSTIN", source = "supplier_gstin" },
+  { header = "Purchase order", source = "po_number" },
+  { header = "Place of supply", source = "place_of_supply" },
+  { header = "Item number", source = "item_code" },
+  { header = "Product name", source = "description" },
+  { header = "HSN code", source = "hsn" },
+  { header = "Quantity", source = "quantity" },
+  { header = "Unit", source = "unit" },
+  { header = "Unit price", source = "unit_price" },
+  { header = "Net amount", source = "taxable_value" },
+  { header = "GST rate", source = "gst_rate" },
+  { header = "IGST amount", source = "igst" },
+  { header = "CGST amount", source = "cgst" },
+  { header = "SGST amount", source = "sgst" },
+  { header = "Invoice amount", source = "invoice_total" },
+]
+
+[gstr2b]
+file = "GSTR-2B import"
+columns = [
+  { header = "Tax period", source = "return_period" },
+  { header = "GSTIN of supplier", source = "supplier_gstin" },
+  { header = "Supplier name", source = "supplier_name" },
+  { header = "Document type", source = "document_type" },
+  { header = "Document number", source = "invoice_number" },
+  { header = "Document date", source = "invoice_date" },
+  { header = "Place of supply", source = "place_of_supply" },
+  { header = "Reverse charge", source = "reverse_charge" },
+  { header = "Taxable value", source = "taxable_value" },
+  { header = "Integrated tax", source = "igst" },
+  { header = "Central tax", source = "cgst" },
+  { header = "State/UT tax", source = "sgst" },
+  { header = "Cess", source = "cess" },
+  { header = "Document value", source = "invoice_total" },
+  { header = "Supplier filing date", source = "filed_on" },
+  { header = "ITC availability", source = "itc_available" },
+  { header = "Reason", source = "itc_reason" },
+]

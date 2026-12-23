@@ -1,0 +1,89 @@
+file_type = "csv"
+native_cells = false
+number_style = "western"
+date_format = "%m/%d/%Y"
+period_format = "%b %Y"
+state_style = "name"
+rate_style = "percent"
+flags = ["Yes", "No"]
+encoding = "utf-8"
+delimiter = ","
+
+[purchase_order]
+file = "TransactionPurchaseOrders"
+columns = [
+  { header = "Document Number", source = "po_number" },
+  { header = "Date", source = "po_date" },
+  { header = "Subsidiary", value = "India" },
+  { header = "Vendor", source = "supplier_name" },
+  { header = "Vendor Tax Reg. Number", source = "supplier_gstin" },
+  { header = "Line ID", source = "line_number" },
+  { header = "Item", source = "item_code" },
+  { header = "Memo", source = "description" },
+  { header = "HSN", source = "hsn" },
+  { header = "Quantity", source = "quantity" },
+  { header = "Units", source = "unit" },
+  { header = "Item Rate", source = "unit_price" },
+  { header = "Tax Rate", source = "gst_rate" },
+  { header = "Amount", source = "line_value" },
+]
+
+[goods_receipt]
+file = "TransactionItemReceipts"
+columns = [
+  { header = "Document Number", source = "grn_number" },
+  { header = "Date", source = "received_on" },
+  { header = "Created From", source = "po_number" },
+  { header = "Vendor", source = "supplier_name" },
+  { header = "Item", source = "item_code" },
+  { header = "Memo", source = "description" },
+  { header = "Quantity", source = "quantity" },
+  { header = "Location", value = "Pune" },
+]
+
+[invoice]
+file = "TransactionVendorBills"
+columns = [
+  { header = "Transaction Number", source = "entry_number" },
+  { header = "Reference No.", source = "invoice_number" },
+  { header = "Date", source = "invoice_date" },
+  { header = "Date Created", source = "booked_on" },
+  { header = "Vendor", source = "supplier_name" },
+  { header = "Vendor Tax Reg. Number", source = "supplier_gstin" },
+  { header = "Created From", source = "po_number" },
+  { header = "Place of Supply", source = "place_of_supply" },
+  { header = "Item", source = "item_code" },
+  { header = "Memo", source = "description" },
+  { header = "HSN", source = "hsn" },
+  { header = "Quantity", source = "quantity" },
+  { header = "Item Rate", source = "unit_price" },
+  { header = "Amount (Net)", source = "taxable_value" },
+  { header = "Tax Rate", source = "gst_rate" },
+  { header = "Amount (IGST)", source = "igst" },
+  { header = "Amount (CGST)", source = "cgst" },
+  { header = "Amount (SGST)", source = "sgst" },
+  { header = "Amount (Gross)", source = "invoice_total" },
+  { header = "Approval Status", value = "Pending Approval" },
+]
+
+[gstr2b]
+file = "GSTR2BImportResults"
+columns = [
+  { header = "Posting Period", source = "return_period" },
+  { header = "Counterparty Tax Reg. Number", source = "supplier_gstin" },
+  { header = "Counterparty", source = "supplier_name" },
+  { header = "Type", source = "document_type" },
+  { header = "Counterparty Doc. No.", source = "invoice_number" },
+  { header = "Counterparty Doc. Date", source = "invoice_date" },
+  { header = "Place of Supply", source = "place_of_supply" },
+  { header = "Reverse Charge", source = "reverse_charge" },
+  { header = "Amount (Net)", source = "taxable_value" },
+  { header = "Amount (IGST)", source = "igst" },
+  { header = "Amount (CGST)", source = "cgst" },
+  { header = "Amount (SGST)", source = "sgst" },
+  { header = "Amount (Cess)", source = "cess" },
+  { header = "Amount (Gross)", source = "invoice_total" },
+  { header = "Date Filed", source = "filed_on" },
+  { header = "Claimable", source = "itc_available" },
+  { header = "Not Claimable Because", source = "itc_reason" },
+]
