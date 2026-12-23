@@ -5,10 +5,10 @@ from decimal import Decimal
 
 import pytest
 from invoicematch.engine.reconcile import reconcile
+from invoicematch.ingest.documents import to_documents
 from invoicematch.rules_file import load_rules
 from simulator.writers import write_dataset
 
-from evaluation.documents import to_documents
 from evaluation.files import read_files
 from evaluation.paths import RULES, SEEDS
 from evaluation.report import build_report, save
@@ -29,10 +29,9 @@ def test_every_layout_gives_the_engine_the_same_facts(tmp_path):
     decisions = []
     for layout in LAYOUTS:
         write_dataset(1, layout, tmp_path)
-        files = read_files(tmp_path / f"seed-1-{layout}" / "files", layout)
-        for rows in files.values():
-            for place, row in enumerate(rows):
-                row["row_id"] = f"{row['row_id'].split(':')[0]}:{place}"
+        files = read_files(tmp_path / f"seed-1-{layout}" / "files", layout, RULE_VALUES)
+        for kind, rows in files.items():
+            files[kind] = [(f"{kind}:{place}", record) for place, (_, record) in enumerate(rows)]
         decisions.append(reconcile(to_documents(files), RULE_VALUES))
     assert all(decision == decisions[0] for decision in decisions)
 
@@ -41,7 +40,7 @@ def test_uploaded_files_are_enough_without_the_answers(tmp_path):
     write_dataset(1, "zoho_style", tmp_path / "all")
     alone = tmp_path / "files-only"
     shutil.copytree(tmp_path / "all" / "seed-1-zoho_style" / "files", alone)
-    documents = to_documents(read_files(alone, "zoho_style"))
+    documents = to_documents(read_files(alone, "zoho_style", RULE_VALUES))
     assert len(reconcile(documents, RULE_VALUES)) == len(documents.invoices) > 200
 
 

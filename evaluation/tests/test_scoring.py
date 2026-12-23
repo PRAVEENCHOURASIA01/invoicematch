@@ -70,12 +70,12 @@ def test_wrong_money_at_risk_is_noticed():
 
 
 def test_baseline_uses_only_the_number_and_the_amount():
-    def entry(name: str, number: str, total: int) -> dict:
-        return {"entry_number": name, "invoice_number": number, "invoice_total": Decimal(total)}
+    def entry(name: str, number: str, total: int) -> tuple[str, dict]:
+        return name, {"entry_number": name, "invoice_number": number, "invoice_total": Decimal(total)}
 
     files = {
         "invoice": [entry("V-1", "INV-1", 100), entry("V-2", "INV/1", 100), entry("V-3", "INV-1", 101)],
-        "gstr2b": [{"invoice_number": "INV-1", "invoice_total": Decimal(100)}],
+        "gstr2b": [("G-1", {"invoice_number": "INV-1", "invoice_total": Decimal(100)})],
     }
     outcomes = {name: decision.outcome for name, decision in baseline(files).items()}
     assert outcomes == {"V-1": "cleared", "V-2": "needs_review", "V-3": "needs_review"}

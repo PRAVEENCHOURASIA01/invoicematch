@@ -26,7 +26,7 @@ def describe_run(split: str, pairs: list[tuple[int, str]]) -> dict:
         "commit": git("rev-parse", "HEAD"),
         "uncommitted_code_changes": bool(git("status", "--porcelain", "--", *CODE)),
         "model": None,
-        "column_mapping": "true mapping from the layout, so this measures matching only",
+        "column_mapping": "true mapping from the layout, so this measures reading and matching only",
     }
 
 

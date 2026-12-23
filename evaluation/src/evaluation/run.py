@@ -7,10 +7,10 @@ from pathlib import Path
 
 from invoicematch.engine.models import Rules
 from invoicematch.engine.reconcile import reconcile
+from invoicematch.ingest.documents import to_documents
 from simulator.writers import write_dataset
 
 from evaluation.decisions import Decision, baseline, from_engine
-from evaluation.documents import to_documents
 from evaluation.files import read_files
 from evaluation.scoring import Scored
 
@@ -60,7 +60,7 @@ def run_dataset(seed: int, layout: str, output: Path, rules: Rules) -> dict[str,
     name = f"seed-{seed}-{layout}"
     folder = output / name
     write_dataset(seed, layout, output)
-    files = read_files(folder / "files", layout)
+    files = read_files(folder / "files", layout, rules)
     documents = to_documents(files)
     decided = {"engine": from_engine(reconcile(documents, rules)), "baseline": baseline(files)}
     for choice, changes in GSTR2B_CHOICES.items():

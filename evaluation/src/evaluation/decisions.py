@@ -3,7 +3,7 @@ from decimal import Decimal
 
 from invoicematch.engine.models import ExceptionType, MatchLevel, Outcome, Result
 
-from evaluation.files import Row
+from evaluation.files import Rows
 
 ZERO = Decimal(0)
 SURE = (MatchLevel.EXACT, MatchLevel.NORMALISED)
@@ -35,10 +35,10 @@ def from_engine(results: tuple[Result, ...]) -> dict[str, Decision]:
     }
 
 
-def baseline(files: dict[str, list[Row]]) -> dict[str, Decision]:
-    filed = {(row["invoice_number"], row["invoice_total"]) for row in files["gstr2b"]}
+def baseline(files: dict[str, Rows]) -> dict[str, Decision]:
+    filed = {(row["invoice_number"], row["invoice_total"]) for _, row in files["gstr2b"]}
     invoices = {
-        row["entry_number"]: (row["invoice_number"], row["invoice_total"]) for row in files["invoice"]
+        row["entry_number"]: (row["invoice_number"], row["invoice_total"]) for _, row in files["invoice"]
     }
     return {
         entry: baseline_decision(number, matched=(number, total) in filed)

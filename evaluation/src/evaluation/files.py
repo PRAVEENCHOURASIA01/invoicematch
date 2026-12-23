@@ -1,66 +1,41 @@
-import csv
-from collections.abc import Iterator
-from datetime import date, datetime
-from decimal import Decimal
 from pathlib import Path
 
-from openpyxl import load_workbook
+from invoicematch.engine.models import Rules
+from invoicematch.ingest.files import load_file_limits, read_sheet
+from invoicematch.ingest.mapping import Mapping, check_mapping
+from invoicematch.ingest.schema import SCHEMA
+from invoicematch.ingest.validate import CheckedRow, Record, check_sheet
+from invoicematch.ingest.values import DATE_FORMATS, load_states
 from simulator.layouts import load_layout, true_mapping
-from simulator.rows import SCHEMA
-from simulator.settings import read_settings
 
-Row = dict[str, object]
+from evaluation.paths import LIMITS, STATES
 
-
-def raw_rows(path: Path, layout: dict) -> list[list]:
-    if path.suffix == ".csv":
-        with path.open(newline="", encoding=layout["encoding"]) as file:
-            return list(csv.reader(file, delimiter=layout["delimiter"]))
-    sheet = load_workbook(path, read_only=True).active
-    return [list(row) for row in sheet.iter_rows(values_only=True)]
+Rows = list[tuple[str, Record]]
 
 
-def parse_number(cell: object, layout: dict) -> Decimal:
-    if not isinstance(cell, str):
-        return Decimal(str(cell))
-    if layout["number_style"] == "european":
-        cell = cell.replace(".", "").replace(",", ".")
-    return Decimal(cell.replace(",", "").rstrip("%"))
+def mapping_for(layout: dict, kind: str) -> Mapping:
+    labels = {pattern: label for label, pattern in DATE_FORMATS.items()}
+    fields = {
+        header: field if field in SCHEMA[kind] else None
+        for header, field in true_mapping(layout, kind).items()
+    }
+    return Mapping(fields, labels[layout["date_format"]], layout["number_style"])
 
 
-def parse_date(cell: object, pattern: str) -> date:
-    return cell.date() if isinstance(cell, datetime) else datetime.strptime(cell, pattern).date()
+def check_file(folder: Path, layout: dict, kind: str, rules: Rules) -> list[CheckedRow]:
+    path = folder / f"{layout[kind]['file']}.{layout['file_type']}"
+    sheet = read_sheet(path.name, path.read_bytes(), load_file_limits(LIMITS))
+    mapping = mapping_for(layout, kind)
+    check_mapping(kind, sheet.headers, mapping)
+    return check_sheet(kind, sheet, mapping, load_states(STATES), rules)
 
 
-def parse_state(cell: object) -> str:
-    codes = {name: code for code, name in read_settings("states").items()}
-    return codes.get(cell) or str(cell)[:2]
+def usable_rows(kind: str, checked: list[CheckedRow]) -> Rows:
+    if set_aside := [row for row in checked if not row.usable]:
+        raise ValueError(f"{len(set_aside)} {kind} rows were set aside: {set_aside[0]}")
+    return [(f"{kind}:{row.number}", row.record) for row in checked]
 
 
-def parse_cell(cell: object, kind: str, layout: dict) -> object:
-    if kind in ("money", "quantity", "rate", "integer"):
-        return parse_number(cell, layout)
-    if kind == "date":
-        return parse_date(cell, layout["date_format"])
-    if kind == "period":
-        return parse_date(cell, layout["period_format"])
-    if kind == "state":
-        return parse_state(cell)
-    if kind == "flag":
-        return ("" if cell is None else str(cell)) == layout["flags"][0]
-    return "" if cell is None else str(cell)
-
-
-def read_kind(folder: Path, layout: dict, kind: str) -> Iterator[Row]:
-    rows = raw_rows(folder / f"{layout[kind]['file']}.{layout['file_type']}", layout)
-    start = len(layout.get("title_rows", ()))
-    fields = [true_mapping(layout, kind)[header] for header in rows[start]]
-    for place, row in enumerate(rows[start + 1 :], start=start + 2):
-        cells = zip(fields, row, strict=True)
-        values = {field: parse_cell(cell, SCHEMA[kind][field], layout) for field, cell in cells if field}
-        yield {"row_id": f"{kind}:{place}", **values}
-
-
-def read_files(folder: Path, layout_name: str) -> dict[str, list[Row]]:
+def read_files(folder: Path, layout_name: str, rules: Rules) -> dict[str, Rows]:
     layout = load_layout(layout_name)
-    return {kind: list(read_kind(folder, layout, kind)) for kind in SCHEMA}
+    return {kind: usable_rows(kind, check_file(folder, layout, kind, rules)) for kind in SCHEMA}

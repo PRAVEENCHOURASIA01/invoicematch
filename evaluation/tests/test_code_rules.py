@@ -6,7 +6,9 @@ import pytest
 
 ROOT = Path(__file__).parents[2]
 PROJECTS = ("backend", "simulator", "evaluation")
-FOLDERS = [ROOT / name / part for name in PROJECTS for part in ("src", "tests")]
+FOLDERS = [ROOT / name / part for name in PROJECTS for part in ("src", "tests")] + [
+    ROOT / "backend" / "migrations"
+]
 OWN_SOURCES = [path for folder in FOLDERS for path in sorted(folder.rglob("*.py"))]
 
 
