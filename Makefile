@@ -1,4 +1,4 @@
-.PHONY: check check-simulator check-backend check-evaluation evaluate
+.PHONY: check check-simulator check-backend check-evaluation evaluate serve
 
 check: check-simulator check-backend check-evaluation
 
@@ -7,3 +7,8 @@ check-simulator check-backend check-evaluation: check-%:
 
 evaluate:
 	cd evaluation && uv run python -m evaluation --split development --save
+
+serve:
+	mkdir -p data
+	cd backend && uv run alembic upgrade head
+	cd backend && COOKIE_SECURE=false uv run uvicorn --factory invoicematch.api.app:create_app
