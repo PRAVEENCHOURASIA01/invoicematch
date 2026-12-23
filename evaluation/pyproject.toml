@@ -1,0 +1,33 @@
+[project]
+name = "evaluation"
+version = "0.1.0"
+description = "Scores the matching engine against the answer key"
+requires-python = ">=3.12"
+dependencies = [
+    "invoicematch",
+    "openpyxl==3.1.5",
+    "simulator",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "ERA"]
+
+[tool.uv.sources]
+invoicematch = { path = "../backend", editable = true }
+simulator = { path = "../simulator", editable = true }
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.8",
+]
