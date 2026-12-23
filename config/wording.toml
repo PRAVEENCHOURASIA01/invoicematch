@@ -1,0 +1,106 @@
+[PRICE_OVER_LIMIT]
+explanation = "Item {item_code} was invoiced at {invoiced_price} each. Order {order_number} agreed {agreed_price}, so the invoice price is {comparison}."
+request = "Item {item_code} was invoiced at {invoiced_price} each, but order {order_number} agreed {agreed_price}. Please send a corrected invoice, or proof that the new price was agreed."
+
+[PRICE_TOTAL_OVER_LIMIT]
+explanation = "Item {item_code} was invoiced at {invoiced_price} each instead of the {agreed_price} on order {order_number}. The gap is small, but the small gaps on this invoice add up to more than the limit."
+request = "Item {item_code} was invoiced at {invoiced_price} each, but order {order_number} agreed {agreed_price}. Please send a corrected invoice, or proof that the new price was agreed."
+
+[QUANTITY_OVER_BILLABLE]
+explanation = "The invoice bills {invoiced_quantity} of item {item_code}. Order {order_number} is for {ordered_quantity}, {received_quantity} arrived and {already_invoiced} were billed before, so {extra_quantity} are more than can be billed now."
+request = "The invoice bills {invoiced_quantity} of item {item_code}. We ordered {ordered_quantity} on order {order_number}, received {received_quantity}, and {already_invoiced} were billed before. Please correct the {extra_quantity} extra, or send proof of delivery."
+
+[TAX_RATE_DIFFERS_FROM_ORDER]
+explanation = "Item {item_code} was invoiced with GST at {invoiced_rate}, but order {order_number} agreed {agreed_rate}."
+request = "Item {item_code} was invoiced with GST at {invoiced_rate}, but order {order_number} has {agreed_rate}. Please confirm the rate, and correct the invoice if needed."
+
+[TAX_RATE_NOT_ALLOWED]
+explanation = "Item {item_code} has GST at {invoiced_rate}, which is not one of the rates set in this app."
+request = "Item {item_code} has GST at {invoiced_rate}, which we did not expect. Please check the rate, and correct the invoice if needed."
+
+[TAX_AMOUNT_WRONG]
+explanation = "The tax on item {item_code} is {stated_tax}, but {invoiced_rate} of the taxable value is {calculated_tax}."
+request = "The tax on item {item_code} is {stated_tax}, but {invoiced_rate} of the taxable value is {calculated_tax}. Please correct the invoice."
+
+[TAX_HEAD_WRONG]
+explanation = "The supplier is registered in {supplier_state} and the place of supply is {place_of_supply}, so {expected} was expected. The invoice charges {charged}, with total tax of {tax_charged}."
+request = "The invoice charges {charged}. You are registered in {supplier_state} and the place of supply is {place_of_supply}, so we expected {expected}. Please check and correct the invoice."
+
+[TAX_DIFFERS_IN_GSTR2B]
+explanation = "The tax charged is {tax_charged} and the taxable value is {taxable_invoiced}. In GSTR-2B the supplier reported {tax_filed} of tax on {taxable_filed}."
+request = "The tax charged is {tax_charged} and the taxable value is {taxable_invoiced}, but in our GSTR-2B you reported {tax_filed} of tax on {taxable_filed}. Please check what you reported in GSTR-1 and correct whichever is wrong."
+
+[REVERSE_CHARGE]
+explanation = "GSTR-2B marks invoice {invoice_number} as reverse charge, and the invoice charges tax of {tax_charged}. This app does not handle reverse charge, so a person must check it."
+
+[CREDIT_NOT_AVAILABLE]
+explanation = "GSTR-2B shows that credit is not available for the tax of {tax_charged}. Reason given: {reason}."
+
+[LINE_VALUE_WRONG]
+explanation = "The line for item {item_code} says {stated_value}, but its quantity times its price is {calculated_value}."
+request = "The line for item {item_code} says {stated_value}, but its quantity times its price is {calculated_value}. Please correct the invoice."
+
+[INVOICE_TOTAL_WRONG]
+explanation = "The invoice total is {stated_total}, but its lines and tax add up to {calculated_total}."
+request = "The invoice total is {stated_total}, but its lines and tax add up to {calculated_total}. Please correct the invoice."
+
+[DUPLICATE_NUMBER]
+explanation = "This looks like a second copy of invoice {first_invoice_number}, already booked as entry {first_entry}, dated {first_invoice_date}, for {first_invoice_total}."
+request = "We already have invoice {first_invoice_number} dated {first_invoice_date} for {first_invoice_total}. Please confirm that this is a copy, or send a new invoice with its own number."
+
+[DUPLICATE_CONTENT]
+explanation = "This invoice has the same contents as invoice {first_invoice_number}, booked as entry {first_entry}, dated {first_invoice_date}, for {first_invoice_total}. Only the number is slightly different, so it is probably a copy."
+request = "This invoice has the same contents as your invoice {first_invoice_number} dated {first_invoice_date} for {first_invoice_total}. Please tell us if it is a copy or a separate supply."
+
+[ORDER_NOT_FOUND]
+explanation = "No purchase order matches this invoice for {invoice_total}. Order number on the invoice: {quoted_order}."
+request = "We could not find a purchase order for this invoice of {invoice_total}. The order number on it is: {quoted_order}. Please send the correct order number."
+
+[ORDER_OF_OTHER_SUPPLIER]
+explanation = "The invoice quotes order {quoted_order}, but that order belongs to a different supplier. The invoice is for {invoice_total}."
+request = "The order number on the invoice, {quoted_order}, does not match an order placed with you. Please send the correct order number."
+
+[ITEM_NOT_ON_ORDER]
+explanation = "These items are not on order {order_number}: {items_not_on_order}. The invoice is for {invoice_total}."
+request = "These items are not on order {order_number}: {items_not_on_order}. Please tell us which order they belong to, or correct the invoice."
+
+[ORDER_ONLY_SUGGESTED]
+explanation = "The invoice does not name a known order. Order number on the invoice: {quoted_order}. The contents fit order {possible_orders}, but a person must confirm it."
+request = "We could not match this invoice to an order. The order number on it is: {quoted_order}. Please confirm whether it is for order {possible_orders}."
+
+[ORDER_TIED]
+explanation = "The orders {possible_orders} fit this invoice equally well. Order number on the invoice: {quoted_order}. A person must choose."
+request = "The invoice could belong to more than one order: {possible_orders}. Please confirm the correct order number."
+
+[ORDER_LINE_TIED]
+explanation = "Order {order_number} lists these items on more than one line: {items_on_several_lines}. A person must decide which line this invoice is for."
+
+[RECEIPT_NOT_FOUND]
+explanation = "Nothing shows that these items of order {order_number} arrived: {items_without_receipt}."
+request = "We have no record of receiving these items of order {order_number}: {items_without_receipt}. Please send proof of delivery."
+
+[GSTR2B_NOT_FOUND]
+explanation = "Invoice {invoice_number} dated {invoice_date} is not in GSTR-2B, so credit for the tax of {tax_charged} cannot be claimed yet."
+request = "Invoice {invoice_number} dated {invoice_date}, with tax of {tax_charged}, is not in our GSTR-2B. Please report it in GSTR-1, or tell us when you did."
+
+[GSTR2B_NUMBER_MAY_DIFFER]
+explanation = "Invoice {invoice_number} dated {invoice_date} is not in GSTR-2B, so credit for the tax of {tax_charged} cannot be claimed yet. A similar filing has another number: {possible_numbers}."
+request = "Invoice {invoice_number} dated {invoice_date}, with tax of {tax_charged}, is not in our GSTR-2B. We do see a similar one: {possible_numbers}. Please check the number you reported in GSTR-1."
+
+[GSTR2B_TIED]
+explanation = "Invoice {invoice_number} fits more than one row in GSTR-2B: {filed_numbers}. A person must choose."
+request = "Invoice {invoice_number} could be any of these in our GSTR-2B: {filed_numbers}. Please confirm the number you reported in GSTR-1."
+
+[message]
+subject = "Invoice {invoice_number}: please check before we can process it"
+opening = "Hello {supplier_name},\n\nWe checked invoice {invoice_number} dated {invoice_date} for {invoice_total}."
+closing = "Thank you.\nAccounts payable team"
+
+[llm]
+linking_words = [
+  "a", "about", "additionally", "also", "an", "and", "are", "as", "at", "be", "because", "been", "but", "by", "check",
+  "could", "finally", "for", "from", "furthermore", "has", "have", "however", "in", "is", "issue", "issues", "it",
+  "its", "kindly", "moreover", "need", "needs", "of", "on", "or", "our", "please", "regarding", "since", "so", "that",
+  "the", "their", "then", "there", "these", "they", "this", "those", "to", "us", "was", "we", "were", "which",
+  "while", "with", "would", "you", "your",
+]
