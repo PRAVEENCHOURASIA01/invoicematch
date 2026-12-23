@@ -16,7 +16,7 @@ through a connection pooler. `.env.example` lists every setting.
 
 1. **Read.** CSV or XLSX. The delimiter, text encoding and header row are found automatically, also when title rows
    come first. Every original row is saved unchanged.
-2. **Map.** A person approves which column is which, the date format and the number format. The mapping is remembered
+2. **Map.** The app suggests the columns, with a reason for each. A person approves which column is which, the date format and the number format. The mapping is remembered
    for that source name, kind of file and exact set of headers. It is offered next time but never applied without approval.
 3. **Validate.** Each value is parsed strictly. A row with a problem is set aside, with the reason.
 4. **Store.** Good rows become purchase orders, receipts, invoices or GSTR-2B entries.
@@ -49,12 +49,16 @@ The dashboard always shows how many rows were set aside, because an invoice that
 | `GET /api/schema` | Our fields, and the date and number formats |
 | `POST`, `GET /api/uploads` | Add a file, list files |
 | `GET`, `DELETE /api/uploads/{id}` | One file with sample rows and any saved mapping, or remove it |
+| `POST /api/uploads/{id}/suggestion` | Suggest the columns and formats, with a reason for each |
 | `PUT /api/uploads/{id}/mapping` | Approve the columns. Can be repeated to correct them |
 | `GET /api/uploads/{id}/rows` | Original rows with their problems |
 | `POST /api/runs` | Check all invoices |
 | `GET /api/dashboard` | Totals of the latest check |
 | `GET /api/results`, `GET /api/results/{id}` | The queue, sorted by money at risk, and one invoice with its source rows |
 | `POST /api/results/{id}/review` | Approve or reject, with a reason |
+| `POST /api/results/{id}/drafts` | Write an explanation or a supplier message, with or without the LLM |
+| `PUT /api/results/{id}/drafts/{kind}` | Save a person's own version |
+| `POST /api/results/{id}/drafts/{draft_id}/approval` | Approve a supplier message. Nothing is sent |
 | `GET /api/audit` | The audit log, newest first |
 | `GET /api/exports/approved`, `GET /api/exports/exceptions` | CSV files |
 
@@ -76,6 +80,7 @@ Money is sent as text, such as `"4130.00"`, because JavaScript numbers are float
 - **A decision survives a new check only if nothing changed.** Each result has a fingerprint of the invoice and its
   findings. The same fingerprint keeps the decision. A different one reopens the invoice, and the log says so.
 - **A rejected invoice does not use up the order.** A corrected invoice for the same goods can then clear.
+- **A draft lasts as long as the findings.** After a new check it is shown only if the fingerprint is the same.
 - **Changing rejected to approved makes the check stale**, because the quantity is used again.
 
 ## Separate workspaces
@@ -96,7 +101,7 @@ account or a copy of the log elsewhere, which is beyond version 1. There is also
 
 ## Limits
 
-`config/limits.toml` has them all: 2 MB and 5,000 rows per file, 20 files per workspace, 120 requests a minute and
+`config/limits.toml` has them all. The LLM limits are explained in [llm.md](llm.md). The others are 2 MB and 5,000 rows per file, 20 files per workspace, 120 requests a minute and
 24 hours before a workspace expires.
 
 - The file is checked again after unpacking, because a tiny XLSX can unpack to a huge one.

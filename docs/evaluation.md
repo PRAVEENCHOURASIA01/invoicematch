@@ -21,9 +21,17 @@ scores and rows. Only the commit changes, if the project has moved on.
 | `report.json` | The command, seeds, commit, rules and every score |
 | `engine.csv` | One row per invoice: expected and actual result |
 | `baseline.csv` | The same for the baseline |
+| `mapping.json`, `mapping.csv` | Column mapping, with and without the LLM |
+| `writing.json` | Every text the LLM wrote, and why some were refused |
 
-No LLM is used yet, so `model` is empty. Files are read and validated by the same code as in the app. The columns are
-mapped correctly in advance, so this measures reading and matching, but not column mapping.
+The matching results use no LLM, so `model` is empty there. Files are read and validated by the same code as in the app.
+The columns are mapped correctly in advance, so column mapping is measured separately.
+
+The two LLM measurements need a model. With Ollama running they take about seven minutes:
+
+```bash
+LLM_PROVIDER=ollama LLM_MODEL=qwen2.5-coder:7b make evaluate-llm
+```
 
 ## What is compared
 
@@ -82,6 +90,46 @@ typing mistake in its number, on an order that was still open.
 
 None of these copies had been cleared, because they were missing from GSTR-2B. But the reason shown was wrong and the
 amount at risk was too low.
+
+## Column mapping, with and without the LLM
+
+From `mapping.json`: the 294 columns of the five development layouts, model `qwen2.5-coder:7b`.
+
+| Header names known to the rules | Method | Correct | Left open | Wrong |
+|---|---|---:|---:|---:|
+| All | Rules | 100.00% | 0 | 0 |
+| All | Rules and LLM | 100.00% | 0 | 0 |
+| Names used only by the tested layout are hidden | Rules | 58.50% | 122 | 0 |
+| Names used only by the tested layout are hidden | Rules and LLM | 97.96% | 4 | 2 |
+
+**The 100% means little.** The list of names was written while looking at these five layouts. Hiding a layout's own names
+is a fairer test of a system the rules have not seen. The real test is the two held-out layouts in Phase 6.
+
+The rules leave a column open when unsure. The LLM fills most gaps, but it made two mistakes, and both look
+reasonable:
+
+- SAP style: `Invoice Document No.` was taken as the supplier's invoice number. It is the buyer's own entry number.
+- Tally style: `Voucher Date` was taken as the invoice date. It is the day of booking.
+
+This is why a person must approve every mapping.
+
+## What the LLM writes
+
+From `writing.json`. The 680 development invoices with a finding have 20 different combinations of rules. The LLM never
+sees values, so one text per combination covers them all.
+
+| | Combinations | Accepted | Refused |
+|---|---:|---:|---:|
+| Explanations | 20 | 14 | 6 |
+| Supplier messages | 19 | 19 | 0 |
+
+Five were refused for adding their own words, such as "a check is needed to ensure the payment is accurate". One left out
+three values. In each case the app uses the standard text.
+
+**The LLM adds very little here.** Of the 33 accepted texts, 30 are the same as the standard text, apart from line breaks.
+The other three only join sentences or change a few words. With this small model and this strict check, the standard
+texts are just as good. The LLM is worth using for column mapping, not for writing. A larger model may do better, but that has
+not been measured.
 
 ## Is the scoring itself right?
 
