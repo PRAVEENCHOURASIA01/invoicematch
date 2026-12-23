@@ -13,6 +13,8 @@ export const day = (date: string) => dayOnly.format(new Date(`${date}T00:00:00Z`
 export const time = (when: string) => moment.format(new Date(when))
 export const isZero = (amount: string) => /^-?0*(\.0*)?$/.test(amount)
 
+export const paise = (amount: string) => BigInt(amount.replace('.', ''))
+
 export function share(part: number, whole: number): string {
   return whole === 0 ? '0%' : `${plain.format(Math.round((part * 1000) / whole) / 10)}%`
 }

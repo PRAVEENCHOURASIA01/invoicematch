@@ -1,9 +1,16 @@
-.PHONY: check check-simulator check-backend check-evaluation evaluate evaluate-llm serve web
+.PHONY: check check-simulator check-backend check-evaluation check-frontend test-browser evaluate evaluate-llm serve web
 
-check: check-simulator check-backend check-evaluation
+check: check-simulator check-backend check-evaluation check-frontend
 
 check-simulator check-backend check-evaluation: check-%:
 	cd $* && uv run ruff check -q . && uv run ruff format -q --check . && uv run pytest -q
+
+check-frontend:
+	npm --prefix frontend run lint
+	npm --prefix e2e run lint
+
+test-browser:
+	npm --prefix e2e test
 
 evaluate:
 	cd evaluation && uv run python -m evaluation --split development --save

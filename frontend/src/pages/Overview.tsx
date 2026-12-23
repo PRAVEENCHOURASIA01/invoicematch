@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 import { download } from '../api/client'
 import type { Dashboard, ExceptionType, Kind } from '../api/types'
 import { useAction } from '../lib/action'
-import { count, money, plural, share, time } from '../lib/format'
+import { count, money, paise, plural, share, time } from '../lib/format'
 import { EXCEPTIONS, KINDS } from '../lib/labels'
 import { Link, withQuery } from '../lib/location'
 import { Checked } from '../ui/Checked'
@@ -126,12 +126,13 @@ function SetAside({ rows }: { rows: Dashboard['rows_set_aside'] }) {
 
 function ByType({ board }: { board: Dashboard }) {
   const types = Object.keys(EXCEPTIONS) as ExceptionType[]
-  const width = (type: ExceptionType) => {
+  const total = (type: ExceptionType) => {
     const { overpayment, credit } = board.open_exceptions[type]
-    return Number(overpayment) + Number(credit)
+    return paise(overpayment) + paise(credit)
   }
-  const widest = Math.max(...types.map(width), 1)
-  const sorted = types.toSorted((one, other) => width(other) - width(one))
+  const sorted = types.toSorted((one, other) => (total(one) > total(other) ? -1 : 1))
+  const largest = sorted[0] ? total(sorted[0]) : 0n
+  const width = (type: ExceptionType) => (largest === 0n ? 0 : Number((total(type) * 1000n) / largest) / 10)
   return (
     <section aria-labelledby="types">
       <h2 id="types" className="mb-2 font-semibold">
@@ -166,8 +167,8 @@ function ByType({ board }: { board: Dashboard }) {
                     <Money amount={found.credit} />
                   </td>
                   <td className={CELL}>
-                    <span className="sr-only">{share(width(type), widest)} of the largest</span>
-                    <div className="mt-1.5 h-2 rounded-r bg-accent" style={{ width: `${(width(type) / widest) * 100}%` }} />
+                    <span className="sr-only">{Math.round(width(type))}% of the largest</span>
+                    <div className="mt-1.5 h-2 rounded-r bg-accent" style={{ width: `${width(type)}%` }} />
                   </td>
                 </tr>
               )
