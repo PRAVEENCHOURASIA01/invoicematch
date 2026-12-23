@@ -13,3 +13,9 @@ max_uploads = 20
 window_seconds = 60
 per_workspace = 120
 new_workspaces_per_address = 10
+
+[llm]
+timeout_seconds = 60
+max_output_tokens = 1500
+per_workspace_per_day = 30
+per_day = 90
