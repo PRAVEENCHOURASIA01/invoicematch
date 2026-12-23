@@ -200,6 +200,12 @@ def exception_row(result_id: int, finding: Finding) -> dict:
     }
 
 
+def engine_reason(result: Result) -> str:
+    if result.outcome == Outcome.WAITING:
+        return "GSTR-2B for this period is not loaded yet"
+    return ", ".join(finding.rule for finding in result.findings) or "All checks passed"
+
+
 def run_entries(
     run: MatchRun, results: Sequence[Result], decided: dict[str, MatchResult], kept: set[str]
 ) -> list[dict]:
@@ -209,7 +215,7 @@ def run_entries(
             ENGINE,
             AUDIT_ACTIONS[result.outcome],
             f"invoice {result.entry_number}",
-            ", ".join(finding.rule for finding in result.findings) or "All checks passed",
+            engine_reason(result),
             {
                 "run": run.id,
                 "order_level": result.order_level,

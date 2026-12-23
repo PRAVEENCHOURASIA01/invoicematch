@@ -271,6 +271,9 @@ def test_audit_log_says_who_what_when_and_why(client):
         "PRICE_OVER_LIMIT, TAX_DIFFERS_IN_GSTR2B",
     )
     assert all(found["occurred_at"].endswith("Z") for found in entries)
+    by_people = client.get("/api/audit?limit=200&actor_type=person").json()
+    assert by_people == [found for found in entries if found["actor_type"] == "person"]
+    assert client.get("/api/audit?actor_type=nobody").status_code == 422
 
 
 def exported(client, name) -> list[dict]:

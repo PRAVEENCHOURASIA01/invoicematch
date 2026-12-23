@@ -4,6 +4,7 @@ from fastapi import APIRouter, Query, Request, Response
 
 from invoicematch.api.context import context_of, scoped
 from invoicematch.api.shapes import (
+    Actor,
     AuditOut,
     DashboardOut,
     DraftIn,
@@ -117,9 +118,13 @@ def decide(request: Request, result_id: int, body: ReviewIn) -> ResultDetail:
 
 
 @router.get("/audit")
-def audit(request: Request, before: int | None = None, limit: Limit = 50) -> list[AuditOut]:
+def audit(
+    request: Request, actor_type: Actor | None = None, before: int | None = None, limit: Limit = 50
+) -> list[AuditOut]:
     with scoped(request) as scope:
         where = [AuditEntry.id < before] if before else []
+        if actor_type:
+            where.append(AuditEntry.actor_type == actor_type)
         found = scope.all(AuditEntry, *where, order_by=(AuditEntry.id.desc(),), limit=limit)
         return [AuditOut.model_validate(row) for row in found]
 

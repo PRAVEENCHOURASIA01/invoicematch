@@ -6,6 +6,7 @@ from pydantic import BaseModel, ConfigDict
 
 Outcome = Literal["cleared", "needs_review", "waiting_for_gstr2b"]
 ReviewStatus = Literal["not_needed", "open", "approved", "rejected"]
+Actor = Literal["person", "engine", "system"]
 
 
 class Shape(BaseModel):
