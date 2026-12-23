@@ -51,6 +51,28 @@ class IssueOut(Shape):
     blocks: bool
 
 
+class SuggestedField(Shape):
+    field: str
+    label: str
+    required: bool
+    column: str | None
+    source: Literal["saved", "rules", "llm", "none"]
+    reason: str
+
+
+class SuggestedFormat(Shape):
+    name: str | None
+    reason: str
+
+
+class SuggestionOut(Shape):
+    fields: list[SuggestedField]
+    date_format: SuggestedFormat
+    number_format: SuggestedFormat
+    model: str | None
+    note: str
+
+
 class SourceRowOut(Shape):
     id: int
     kind: str
@@ -69,6 +91,7 @@ class FieldOut(Shape):
 
 
 class SchemaOut(Shape):
+    llm: str | None
     kinds: dict[str, list[FieldOut]]
     date_formats: list[str]
     number_formats: list[str]
@@ -88,6 +111,7 @@ class ExceptionOut(Shape):
     facts: dict
     overpayment: Decimal
     credit: Decimal
+    explanation: str
 
 
 class ResultOut(Shape):
@@ -110,8 +134,32 @@ class ResultOut(Shape):
     exceptions: list[ExceptionOut]
 
 
+class DraftIn(Shape):
+    subject: str
+    body: str
+
+
+class DraftOut(DraftIn):
+    id: int
+    kind: str
+    written_by: str
+    model: str | None
+    status: str
+    created_at: datetime
+
+
+class NewDraftOut(DraftOut):
+    note: str
+
+
+class DraftRequest(Shape):
+    kind: Literal["explanation", "supplier_message"]
+    use_llm: bool = True
+
+
 class ResultDetail(ResultOut):
     rows: list[SourceRowOut]
+    drafts: list[DraftOut]
 
 
 class ReviewIn(Shape):

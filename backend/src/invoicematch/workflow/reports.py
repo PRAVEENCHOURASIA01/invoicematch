@@ -12,6 +12,7 @@ from invoicematch.problems import Problem
 from invoicematch.store.audit import PERSON, entry, record
 from invoicematch.store.scope import Scope
 from invoicematch.store.tables import MatchException, MatchResult, ResultEvidence, SourceRow, Upload
+from invoicematch.wording.templates import Mismatch, Wording, explain
 from invoicematch.workflow.runs import current_run, fresh_run, is_stale
 
 FORMULA_STARTS = ("=", "+", "-", "@", "\t", "\r")
@@ -34,6 +35,7 @@ EXCEPTION_COLUMNS = (
     "invoice_total",
     "exceptions",
     "rules",
+    "explanation",
     "overpayment_at_risk",
     "credit_at_risk",
     "review_status",
@@ -155,7 +157,7 @@ def to_csv(columns: tuple[str, ...], rows: list[dict]) -> str:
     return output.getvalue()
 
 
-def export(scope: Scope, name: str) -> str:
+def export(scope: Scope, name: str, wording: Wording) -> str:
     if name not in ("approved", "exceptions"):
         raise Problem("Choose approved or exceptions.")
     scope.lock()
@@ -164,7 +166,7 @@ def export(scope: Scope, name: str) -> str:
     if name == "approved":
         columns, rows = APPROVED_COLUMNS, approved_rows(results)
     else:
-        columns, rows = EXCEPTION_COLUMNS, exception_rows(results, exceptions_of(scope, results))
+        columns, rows = EXCEPTION_COLUMNS, exception_rows(results, exceptions_of(scope, results), wording)
     record(scope, [entry(PERSON, "exported", f"run {run.id}", name, {"rows": len(rows)})])
     return to_csv(columns, rows)
 
@@ -177,12 +179,17 @@ def approved_rows(results: list[MatchResult]) -> list[dict]:
     ]
 
 
-def exception_rows(results: list[MatchResult], exceptions: dict[int, list[MatchException]]) -> list[dict]:
+def exception_rows(
+    results: list[MatchResult], exceptions: dict[int, list[MatchException]], wording: Wording
+) -> list[dict]:
     return [
         vars(result)
         | {
             "exceptions": " ".join(sorted({found.type for found in exceptions[result.id]})),
             "rules": " ".join(sorted({found.rule_id for found in exceptions[result.id]})),
+            "explanation": " ".join(
+                explain(Mismatch(found.rule_id, found.facts), wording) for found in exceptions[result.id]
+            ),
         }
         for result in results
         if result.outcome == "needs_review"

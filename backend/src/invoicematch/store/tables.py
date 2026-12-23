@@ -240,6 +240,27 @@ class ResultEvidence(Owned, Base):
     source_row_id: Mapped[int] = child_of("source_rows")
 
 
+class Draft(Owned, Base):
+    __tablename__ = "drafts"
+    __table_args__ = (
+        one_of("kind", "explanation", "supplier_message"),
+        one_of("written_by", "template", "llm", "person"),
+        one_of("status", "draft", "approved"),
+        Index("ix_drafts_case", "workspace_id", "entry_number", "kind"),
+    )
+
+    result_id: Mapped[int] = child_of("match_results")
+    entry_number: Mapped[str]
+    fingerprint: Mapped[str]
+    kind: Mapped[str]
+    subject: Mapped[str]
+    body: Mapped[str]
+    written_by: Mapped[str]
+    model: Mapped[str | None]
+    status: Mapped[str]
+    created_at: Mapped[Moment]
+
+
 class AuditEntry(Owned, Base):
     __tablename__ = "audit_log"
     __table_args__ = (one_of("actor_type", "person", "engine", "system"),)

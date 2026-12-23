@@ -15,6 +15,7 @@ from invoicematch.store.scope import Scope
 from invoicematch.store.tables import Base, RequestCounter, Workspace
 
 PURGED_PER_REQUEST = 20
+DAY_IN_SECONDS = 86400
 
 
 @dataclass(frozen=True)
@@ -86,7 +87,7 @@ def purge_expired(session: Session, limits: VisitorLimits) -> int:
         purge(session, workspace)
     session.execute(
         delete(RequestCounter).where(
-            RequestCounter.window_start < now - timedelta(seconds=limits.window_seconds)
+            RequestCounter.window_start < now - timedelta(seconds=max(limits.window_seconds, DAY_IN_SECONDS))
         )
     )
     return len(expired)

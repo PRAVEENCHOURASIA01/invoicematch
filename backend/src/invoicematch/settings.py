@@ -14,5 +14,10 @@ def database_url(for_migrations: bool = False) -> str:
     return direct or os.environ.get("DATABASE_URL") or LOCAL_DATABASE
 
 
+def llm_environment() -> dict[str, str]:
+    names = ("LLM_PROVIDER", "LLM_MODEL", "OLLAMA_URL", "GROQ_API_KEY")
+    return {name: os.environ.get(name, "") for name in names}
+
+
 def cookie_must_be_secure() -> bool:
     return os.environ.get("COOKIE_SECURE", "true").lower() != "false"

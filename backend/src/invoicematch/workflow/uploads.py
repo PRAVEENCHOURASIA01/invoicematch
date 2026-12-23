@@ -22,6 +22,7 @@ from invoicematch.store.tables import (
     SourceRow,
     Upload,
 )
+from invoicematch.workflow.assistant import Suggestion
 
 LINE_TABLES = {
     "purchase_order": PurchaseOrderLine,
@@ -126,6 +127,19 @@ def usable_upload(scope: Scope, upload_id: int) -> Upload:
 def sheet_of(upload: Upload, source_rows: Sequence[SourceRow]) -> Sheet:
     rows = tuple(SheetRow(row.row_number, tuple(map(from_json, row.raw))) for row in source_rows)
     return Sheet(tuple(upload.headers), rows)
+
+
+def stored_sheet(scope: Scope, upload: Upload) -> Sheet:
+    rows = scope.all(SourceRow, SourceRow.upload_id == upload.id, order_by=(SourceRow.row_number,))
+    return sheet_of(upload, rows)
+
+
+def log_suggestion(scope: Scope, upload_id: int, found: Suggestion) -> None:
+    scope.lock()
+    upload = usable_upload(scope, upload_id)
+    sources = {name: choice.source for name, choice in found.choices.items()}
+    details = {"sources": sources, "model": found.model}
+    record(scope, [entry(SYSTEM, "mapping_suggested", subject_of(upload), found.note, details)])
 
 
 def loaded_keys(scope: Scope, kind: str) -> set[tuple]:

@@ -9,24 +9,38 @@ from invoicematch.api.shapes import (
     MappingOut,
     SchemaOut,
     SourceRowOut,
+    SuggestedField,
+    SuggestedFormat,
+    SuggestionOut,
     UploadDetail,
     UploadOut,
 )
 from invoicematch.ingest.cells import from_json
 from invoicematch.ingest.mapping import Mapping
 from invoicematch.ingest.schema import SCHEMA
+from invoicematch.ingest.suggest import Columns
 from invoicematch.ingest.values import DATE_FORMATS, NUMBER_FORMATS
 from invoicematch.store.scope import Scope
 from invoicematch.store.tables import SourceRow, Upload
+from invoicematch.workflow.assistant import Suggestion, from_saved, suggest_mapping
 from invoicematch.workflow.reports import source_row
-from invoicematch.workflow.uploads import add_upload, approve_mapping, remove_upload, saved_mapping
+from invoicematch.workflow.uploads import (
+    add_upload,
+    approve_mapping,
+    log_suggestion,
+    remove_upload,
+    saved_mapping,
+    stored_sheet,
+    usable_upload,
+)
 
 router = APIRouter(prefix="/api", tags=["uploads"])
 SAMPLE_ROWS = 5
 
 
 @router.get("/schema")
-def schema() -> SchemaOut:
+def schema(request: Request) -> SchemaOut:
+    provider = context_of(request).assistant.provider
     kinds = {
         kind: [
             FieldOut(name=name, label=field.label, kind=field.kind, required=field.required)
@@ -34,7 +48,12 @@ def schema() -> SchemaOut:
         ]
         for kind, fields in SCHEMA.items()
     }
-    return SchemaOut(kinds=kinds, date_formats=list(DATE_FORMATS), number_formats=list(NUMBER_FORMATS))
+    return SchemaOut(
+        kinds=kinds,
+        date_formats=list(DATE_FORMATS),
+        number_formats=list(NUMBER_FORMATS),
+        llm=provider.model if provider else None,
+    )
 
 
 def detail(scope: Scope, upload: Upload) -> UploadDetail:
@@ -79,6 +98,46 @@ def uploads(request: Request) -> list[UploadOut]:
 def one_upload(request: Request, upload_id: int) -> UploadDetail:
     with scoped(request) as scope:
         return detail(scope, scope.one(Upload, upload_id))
+
+
+@router.post("/uploads/{upload_id}/suggestion")
+def suggest(request: Request, upload_id: int) -> SuggestionOut:
+    context = context_of(request)
+    with scoped(request) as scope:
+        workspace_id = scope.workspace.id
+        upload = usable_upload(scope, upload_id)
+        kind, source_name = upload.kind, upload.source_name
+        saved = saved_mapping(scope, upload)
+        columns = Columns(stored_sheet(scope, upload), context.states)
+    if saved:
+        mapping = Mapping(saved.fields, saved.date_format, saved.number_format)
+        found = from_saved(kind, mapping, source_name)
+    else:
+        found = suggest_mapping(context.assistant, context.engine, workspace_id, kind, columns)
+    with scoped(request, count=False) as scope:
+        log_suggestion(scope, upload_id, found)
+    return suggestion_out(kind, found)
+
+
+def suggestion_out(kind: str, found: Suggestion) -> SuggestionOut:
+    fields = [
+        SuggestedField(
+            field=name,
+            label=field.label,
+            required=field.required,
+            column=found.choices[name].column,
+            source=found.choices[name].source,
+            reason=found.choices[name].reason,
+        )
+        for name, field in SCHEMA[kind].items()
+    ]
+    return SuggestionOut(
+        fields=fields,
+        date_format=SuggestedFormat.model_validate(found.date_format),
+        number_format=SuggestedFormat.model_validate(found.number_format),
+        model=found.model,
+        note=found.note,
+    )
 
 
 @router.put("/uploads/{upload_id}/mapping")

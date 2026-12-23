@@ -8,7 +8,7 @@ from alembic.config import Config
 from build import ROOT, RULES
 from fastapi.testclient import TestClient
 
-from invoicematch.api.app import create_app
+from invoicematch.api.app import create_app, load_assistant
 from invoicematch.api.context import Context
 from invoicematch.ingest.files import load_file_limits
 from invoicematch.ingest.values import load_states
@@ -49,9 +49,9 @@ def engine(request, empty_database, tmp_path):
 def context(engine):
     limits = ROOT / "config" / "limits.toml"
     visitor = replace(load_visitor_limits(limits), per_workspace=1000, new_workspaces_per_address=1000)
-    return Context(
-        engine, RULES, load_states(ROOT / "config" / "states.toml"), load_file_limits(limits), visitor, True
-    )
+    states = load_states(ROOT / "config" / "states.toml")
+    assistant = replace(load_assistant(ROOT / "config", states), provider=None)
+    return Context(engine, RULES, states, load_file_limits(limits), visitor, True, assistant)
 
 
 @pytest.fixture

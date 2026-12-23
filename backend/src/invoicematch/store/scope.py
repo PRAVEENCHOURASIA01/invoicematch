@@ -43,7 +43,7 @@ class Scope:
     def count(self, model: type[Owned], *where: ColumnElement) -> int:
         return self.session.scalar(select(func.count()).select_from(self.query(model, *where).subquery()))
 
-    def add(self, model: type[Owned], **values):
+    def add(self, model: type[Owned], /, **values):
         row = model(workspace_id=self.workspace.id, **values)
         self.session.add(row)
         self.session.flush()

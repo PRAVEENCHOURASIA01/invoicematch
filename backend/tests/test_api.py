@@ -116,10 +116,14 @@ def test_every_route_with_data_needs_a_workspace(new_client):
     tried = 0
     for path, methods in paths.items():
         for method in set(methods) - {m for p, m in open_routes if p == path}:
-            url = path.format(upload_id=1, result_id=1, name="approved")
+            url = path.format(upload_id=1, result_id=1, draft_id=1, kind="explanation", name="approved")
             body = {"fields": {}, "date_format": "", "number_format": ""}
             if path.endswith("review"):
                 body = {"decision": "approved", "reason": "test"}
+            if path.endswith("drafts"):
+                body = {"kind": "explanation"}
+            if path.endswith("{kind}"):
+                body = {"subject": "", "body": "test"}
             sends = {"json": body} if method in ("put", "post") else {}
             if path == "/api/uploads" and method == "post":
                 sends = {
@@ -128,7 +132,7 @@ def test_every_route_with_data_needs_a_workspace(new_client):
                 }
             assert visitor.request(method, url, **sends).status_code == 401, (method, path)
             tried += 1
-    assert tried == 15
+    assert tried == 19
 
 
 def test_cookie_is_protected(new_client):

@@ -10,6 +10,7 @@ from invoicematch.ingest.files import FileLimits
 from invoicematch.store.database import transaction
 from invoicematch.store.scope import Scope
 from invoicematch.store.workspaces import VisitorLimits, count_request, open_scope
+from invoicematch.workflow.assistant import Assistant
 
 COOKIE = "invoicematch_workspace"
 
@@ -22,6 +23,7 @@ class Context:
     file_limits: FileLimits
     visitor_limits: VisitorLimits
     secure_cookie: bool
+    assistant: Assistant
 
 
 def context_of(request: Request) -> Context:
@@ -29,11 +31,16 @@ def context_of(request: Request) -> Context:
 
 
 @contextmanager
-def scoped(request: Request) -> Iterator[Scope]:
+def scoped(request: Request, count: bool = True) -> Iterator[Scope]:
     context, token = context_of(request), request.cookies.get(COOKIE)
-    limits = context.visitor_limits
-    with transaction(context.engine) as session:
-        workspace_id = open_scope(session, token).workspace.id
-        count_request(session, f"workspace {workspace_id}", limits.per_workspace, limits.window_seconds)
+    if count:
+        count_visit(context, token)
     with transaction(context.engine) as session:
         yield open_scope(session, token)
+
+
+def count_visit(context: Context, token: str | None) -> None:
+    limits = context.visitor_limits
+    with transaction(context.engine) as session:
+        key = f"workspace {open_scope(session, token).workspace.id}"
+        count_request(session, key, limits.per_workspace, limits.window_seconds)

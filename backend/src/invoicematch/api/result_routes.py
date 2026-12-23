@@ -6,6 +6,7 @@ from invoicematch.api.context import context_of, scoped
 from invoicematch.api.shapes import (
     AuditOut,
     DashboardOut,
+    DraftOut,
     ExceptionOut,
     Outcome,
     ResultDetail,
@@ -18,7 +19,9 @@ from invoicematch.api.shapes import (
 from invoicematch.engine.models import ExceptionType
 from invoicematch.store.scope import Scope
 from invoicematch.store.tables import AuditEntry, MatchException, MatchResult
+from invoicematch.wording.templates import Mismatch, Wording, explain
 from invoicematch.workflow import reports
+from invoicematch.workflow.drafts import current_drafts
 from invoicematch.workflow.reviews import review
 from invoicematch.workflow.runs import check_invoices
 
@@ -27,16 +30,31 @@ Limit = Annotated[int, Query(ge=1, le=200)]
 COLUMNS = [name for name in ResultOut.model_fields if name != "exceptions"]
 
 
-def summary(result: MatchResult, exceptions: list[MatchException]) -> dict:
+def wording_of(request: Request) -> Wording:
+    return context_of(request).assistant.wording
+
+
+def summary(result: MatchResult, exceptions: list[MatchException], wording: Wording) -> dict:
     return {name: getattr(result, name) for name in COLUMNS} | {
-        "exceptions": [ExceptionOut.model_validate(found) for found in exceptions]
+        "exceptions": [
+            ExceptionOut(
+                type=found.type,
+                rule_id=found.rule_id,
+                facts=found.facts,
+                overpayment=found.overpayment,
+                credit=found.credit,
+                explanation=explain(Mismatch(found.rule_id, found.facts), wording),
+            )
+            for found in exceptions
+        ]
     }
 
 
-def detail(scope: Scope, result: MatchResult) -> ResultDetail:
+def detail(scope: Scope, result: MatchResult, wording: Wording) -> ResultDetail:
     exceptions = scope.all(MatchException, MatchException.result_id == result.id)
     rows = [SourceRowOut(**row) for row in reports.evidence(scope, result)]
-    return ResultDetail(**summary(result, exceptions), rows=rows)
+    drafts = [DraftOut.model_validate(draft) for draft in current_drafts(scope, result)]
+    return ResultDetail(**summary(result, exceptions, wording), rows=rows, drafts=drafts)
 
 
 @router.post("/runs", status_code=201)
@@ -62,19 +80,21 @@ def results(
 ) -> list[ResultOut]:
     with scoped(request) as scope:
         found, exceptions = reports.queue(scope, outcome, exception_type, review_status, after, limit)
-        return [ResultOut(**summary(result, exceptions[result.id])) for result in found]
+        wording = wording_of(request)
+        return [ResultOut(**summary(result, exceptions[result.id], wording)) for result in found]
 
 
 @router.get("/results/{result_id}")
 def one_result(request: Request, result_id: int) -> ResultDetail:
     with scoped(request) as scope:
-        return detail(scope, scope.one(MatchResult, result_id))
+        return detail(scope, scope.one(MatchResult, result_id), wording_of(request))
 
 
 @router.post("/results/{result_id}/review")
 def decide(request: Request, result_id: int, body: ReviewIn) -> ResultDetail:
     with scoped(request) as scope:
-        return detail(scope, review(scope, result_id, body.decision, body.reason))
+        reviewed = review(scope, result_id, body.decision, body.reason)
+        return detail(scope, reviewed, wording_of(request))
 
 
 @router.get("/audit")
@@ -88,6 +108,6 @@ def audit(request: Request, before: int | None = None, limit: Limit = 50) -> lis
 @router.get("/exports/{name}")
 def export(request: Request, name: str) -> Response:
     with scoped(request) as scope:
-        content = reports.export(scope, name)
+        content = reports.export(scope, name, wording_of(request))
     headers = {"Content-Disposition": f'attachment; filename="invoicematch-{name}.csv"'}
     return Response("\ufeff" + content, media_type="text/csv; charset=utf-8", headers=headers)

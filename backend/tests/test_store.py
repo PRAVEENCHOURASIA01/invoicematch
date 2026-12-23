@@ -14,7 +14,7 @@ from invoicematch.problems import NotFound, NoWorkspace, TooManyRequests
 from invoicematch.store.audit import PERSON, entry, record
 from invoicematch.store.database import transaction
 from invoicematch.store.scope import Scope
-from invoicematch.store.tables import AuditEntry, Base, Invoice, SourceRow, Workspace
+from invoicematch.store.tables import AuditEntry, Base, Invoice, RequestCounter, SourceRow, Workspace
 from invoicematch.store.workspaces import count_request, create_workspace, open_scope, purge, purge_expired
 
 
@@ -187,3 +187,13 @@ def test_bulk_insert_returns_ids_in_order(scope):
     found = scope.all(AuditEntry, AuditEntry.action == "bulk")
     assert [row.subject for row in found] == [str(place) for place in range(1200)]
     assert all(a.id < b.id for a, b in pairwise(found))
+
+
+def test_counters_are_kept_for_a_day_and_then_removed(session, context):
+    now = datetime.now(UTC)
+    for key, hours in (("test counter of today", 23), ("test counter of yesterday", 25)):
+        session.add(RequestCounter(key=key, window_start=now - timedelta(hours=hours), count=1))
+    session.flush()
+    purge_expired(session, context.visitor_limits)
+    kept = session.scalars(select(RequestCounter.key).where(RequestCounter.key.like("test counter of %")))
+    assert kept.all() == ["test counter of today"]
