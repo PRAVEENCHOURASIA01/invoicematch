@@ -16,7 +16,8 @@ from invoicematch.engine.money import ZERO, percent_of, to_paise
 from invoicematch.engine.reconcile import reconcile
 from invoicematch.rules_file import load_rules
 
-RULES = load_rules(Path(__file__).parents[2] / "config" / "rules.toml")
+ROOT = Path(__file__).parents[2]
+RULES = load_rules(ROOT / "config" / "rules.toml")
 SUPPLIER = "27ZZZAA0000A1Z5"
 OTHER_SUPPLIER = "29ZZZBB0000B1Z5"
 MAHARASHTRA = "27"

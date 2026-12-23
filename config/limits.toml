@@ -1,0 +1,15 @@
+[file]
+max_bytes = 2000000
+max_unpacked_bytes = 20000000
+max_rows = 5000
+max_columns = 60
+max_cell_characters = 500
+
+[workspace]
+hours = 24
+max_uploads = 20
+
+[requests]
+window_seconds = 60
+per_workspace = 120
+new_workspaces_per_address = 10
