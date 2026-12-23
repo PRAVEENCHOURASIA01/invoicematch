@@ -58,14 +58,21 @@ Counts are per seed and are set in `settings/scenarios.toml`.
 | Price mismatch | `price_overcharge`, `price_creep`, `price_undercharge` |
 | Quantity mismatch | `billed_more_than_received`, `billed_more_than_ordered`, `second_invoice_overbills`, `billed_again_with_new_number` |
 | Tax mismatch | `wrong_tax_rate`, `wrong_tax_head`, `gstr2b_tax_differs`, `credit_not_available` |
-| Duplicate invoice | `repeated_invoice`, `repeated_invoice_reformatted` |
+| Duplicate invoice | `repeated_invoice`, `repeated_invoice_reformatted`, `repeated_invoice_mistyped` |
 | Missing purchase order | `order_unknown`, `order_not_quoted`, `order_of_other_supplier` |
 | Missing goods receipt | `not_received` |
-| Missing from GSTR-2B | `not_in_gstr2b` |
+| Missing from GSTR-2B | `not_in_gstr2b`, `twin_invoice_filed_instead` |
 | Ambiguous match | `two_orders_fit`, `one_order_fits` |
 | Price, quantity and GSTR-2B together | `price_quantity_and_gstr2b` |
 
 `price_creep` is the sneaky one: 0.4% extra is below the percentage limit, but on a large order it passes ₹100.
+
+Two traps were added in Phase 2, before the engine was tuned:
+
+- `twin_invoice_filed_instead`: the supplier filed a different invoice with the same date and amounts. An engine that
+  ignores the number would clear the wrong one.
+- `repeated_invoice_mistyped`: the same invoice is booked again with one digit wrong, while the order is still open, so
+  the quantity check cannot see it.
 
 Some stories contain a correct invoice as well as a wrong one. For example, `repeated_invoice` has an original that
 should be cleared and a copy that should not.
@@ -99,7 +106,8 @@ It can use hidden knowledge the engine will not have, so it is a check on the an
 
 ## Limits
 
-- The share of invoices with errors, about 26%, is our choice. The percentage cleared automatically depends on it.
+- The share of invoices with errors, about 27%, is our choice. The percentage cleared automatically depends on it.
+- Every seed has the same number of each story. Seeds change the suppliers, items, amounts and dates, not the mix.
 - Price differences are either clearly fine or clearly wrong. None fall between 0.4% and 0.6%.
 - Each invoice has one GSTR-2B row. Damaged rows, such as bad dates, are not generated. Phase 3 tests those separately.
 - Credit notes, reverse charge and imports are left out, as listed in [finance.md](finance.md).

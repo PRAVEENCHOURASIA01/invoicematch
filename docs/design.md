@@ -77,6 +77,18 @@ exception would be a false alarm. Calling it cleared would claim a check that ne
 | Tie | Two or more equally good candidates | No. Ambiguous match |
 | None | No candidate | No. Missing purchase order |
 
+### Finding the GSTR-2B row
+
+| Level | Rule | Can clear automatically? |
+|---|---|---|
+| Exact or normalised | Same supplier GSTIN, invoice number and financial year | Yes, if only one row fits |
+| Shortened | The clerk typed only the end of the number, such as `0125` for `KE-0125`, and supplier, date, value and every tax head agree | Yes, if only one row fits |
+| Lookalike | Everything agrees except the number | No. Shown to a person as a possible match |
+| Tie | Two rows fit, or two invoices fit one row | No. Ambiguous match |
+
+A lookalike is not accepted because two invoices on one day can have equal amounts. [evaluation.md](evaluation.md)
+shows what accepting them would cost.
+
 ### Normalising numbers
 
 Split the number where letters, digits and separators meet, remove leading zeros from each numeric part, and join the
@@ -95,7 +107,7 @@ Keeping the parts separate avoids that.
 
 | Order | Check | Exception raised |
 |---|---|---|
-| 1 | Same supplier, normalised number and financial year already seen | Duplicate invoice |
+| 1 | Same supplier, normalised number and financial year already seen, or a likely copy as described below | Duplicate invoice |
 | 2 | Purchase order found, as above | Missing purchase order, or ambiguous match |
 | 3 | Each invoice line fits exactly one order line | Ambiguous match |
 | 4 | Unit price against the order | Price mismatch |
@@ -118,6 +130,11 @@ Invoices are processed by invoice date and then entry number, so the same files 
 ordered and arrive as 60 and 40, invoices for 60 and 40 both clear. An invoice for 50 after the first 60 raises a
 mismatch of 10. Duplicate and rejected invoices do not use up quantity.
 
+**Likely copy.** A typing mistake can hide a duplicate from the number check. So an invoice is also treated as a copy
+when another booked invoice has the same supplier, date, order, items and total, only the other one is in GSTR-2B, and no
+unused GSTR-2B row could belong to it. If the supplier really sent two equal invoices and forgot to file one, this label
+is wrong, but a person sees the case either way.
+
 A duplicate stops the checks: it is one problem, not five. An invoice without a certain order also skips the order checks,
 because there is nothing certain to compare it with.
 
@@ -128,7 +145,8 @@ because there is nothing certain to compare it with.
 | Price mismatch | Extra price × billable quantity, plus tax. Zero if the supplier undercharged, but still reviewed |
 | Quantity mismatch | Extra quantity × invoiced price, plus tax |
 | Tax mismatch | Difference between tax charged and tax expected |
-| Duplicate, missing order, missing receipt, ambiguous | The whole invoice. No other overpayment is added |
+| Duplicate, missing order, ambiguous order | The whole invoice. No other overpayment is added |
+| Missing receipt | The items not received. The whole invoice if nothing was received |
 | Missing from GSTR-2B | Tax on the invoice, less any tax already counted |
 
 ## 5. LLM boundary
@@ -179,7 +197,7 @@ Every table that holds visitor data has a `workspace_id`.
 | Table | Purpose | Main columns |
 |---|---|---|
 | `match_runs` | One run of the engine | `engine_version`, `config_snapshot`, `started_at`, `finished_at` |
-| `match_results` | One outcome per invoice per run | `invoice_id`, `outcome`, `match_level`, `overpayment_at_risk`, `credit_at_risk`, `review_status` |
+| `match_results` | One outcome per invoice per run | `invoice_id`, `outcome`, `order_level`, `filing_level`, `overpayment_at_risk`, `credit_at_risk`, `review_status` |
 | `match_exceptions` | One per problem found | `result_id`, `type`, `rule_id`, `facts`, `amount_at_risk` |
 | `result_evidence` | Links a result to its source rows | `result_id`, `source_row_id`, `role` |
 | `drafts` | Explanations and messages, one row per version | `result_id`, `kind`, `text`, `author` |
@@ -220,7 +238,8 @@ invoicematch/
   backend/
     migrations/              Alembic
     src/invoicematch/
-      engine/                pure functions: normalise, link, check, risk, reconcile
+      engine/                pure functions: numbers, orders, filings, repeats, checks, reconcile
+      rules_file.py          reads config/rules.toml
       ingest/                read files, map columns, parse, validate
       llm/                   provider interface, Ollama, hosted, guards, templates
       store/                 tables, money type, queries
@@ -228,6 +247,7 @@ invoicematch/
     tests/
   simulator/                 seeded generator, error injection, ERP layouts
   evaluation/
+    src/evaluation/          reads files, runs the engine and baseline, scores both
     seeds.toml               development and test seeds, fixed in advance
     results/                 raw results, never edited by hand
   frontend/                  React app
@@ -243,6 +263,8 @@ and itself.
 
 ## 8. Evaluation
 
+How to run it and what it found: [evaluation.md](evaluation.md).
+
 - Generated files and answers go to separate folders. Only `evaluation/` opens the answers, and only after the
   engine has finished.
 - Development seeds are for tuning. Test seeds are fixed in `evaluation/seeds.toml` and first run in Phase 6. If a test result leads
@@ -255,7 +277,7 @@ and itself.
 
 | Measure | Definition |
 |---|---|
-| Match precision | Of the order links made, the share that are right |
+| Match precision | Of the links made, the share that are right. Measured for orders and for GSTR-2B rows. A suggestion does not count as a link |
 | Match recall | Of invoices that have a real order, the share linked to it |
 | Exception precision and recall | The same, for each exception type |
 | Wrongly cleared | Invoices cleared although an error was injected, as a count and in rupees |
