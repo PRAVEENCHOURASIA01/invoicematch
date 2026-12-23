@@ -324,7 +324,9 @@ def test_check_needs_an_invoice_file(client):
 
 
 def test_schema_lists_every_field(new_client):
-    kinds = new_client().get("/api/schema").json()["kinds"]
+    schema = new_client().get("/api/schema").json()
+    assert schema["max_file_bytes"] == 2_000_000
+    kinds = schema["kinds"]
     assert set(kinds) == set(DATA)
     for kind, fields in kinds.items():
         assert {field["name"] for field in fields if field["required"]} <= set(DATA[kind])

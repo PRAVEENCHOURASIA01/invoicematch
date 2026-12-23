@@ -127,3 +127,12 @@ def test_reasons_say_what_was_checked():
 def test_empty_flag_column_is_still_recognised():
     chosen = suggest_by_rules("gstr2b", columns_of({"Reverse Charge": "", "IGST": ""}), BOOK)
     assert (chosen["reverse_charge"].column, chosen["igst"].column) == ("Reverse Charge", None)
+
+
+def test_format_is_not_claimed_when_no_column_was_recognised():
+    columns = columns_of({"Mystery": "05/08/2026", "Riddle": "1.250"})
+    choices = suggest_by_rules("invoice", columns, BOOK)
+    for suggested in (suggest_date_format, suggest_number_format):
+        found = suggested("invoice", choices, columns)
+        assert found.name is None
+        assert "please choose the format" in found.reason

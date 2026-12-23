@@ -102,6 +102,8 @@ def choice_by_rules(field: Field, headers: list[str], columns: Columns) -> Choic
 
 def suggest_date_format(kind: str, choices: Choices, columns: Columns) -> FormatChoice:
     cells = chosen_cells(kind, choices, columns, ("date",))
+    if not cells and is_open(kind, choices, ("date",)):
+        return FormatChoice(None, "No date column was recognised, so please choose the format.")
     if all(cell.kind == "date" for _, cell in cells):
         return FormatChoice(next(iter(DATE_FORMATS)), "The dates are real dates, so any format works.")
     first_number = next(iter(NUMBER_FORMATS))
@@ -111,11 +113,18 @@ def suggest_date_format(kind: str, choices: Choices, columns: Columns) -> Format
 
 def suggest_number_format(kind: str, choices: Choices, columns: Columns) -> FormatChoice:
     cells = chosen_cells(kind, choices, columns, tuple(DECIMAL_PLACES))
+    if not cells and is_open(kind, choices, tuple(DECIMAL_PLACES)):
+        return FormatChoice(None, "No number column was recognised, so please choose the format.")
     if all(cell.kind == "number" for _, cell in cells):
         return FormatChoice(next(iter(NUMBER_FORMATS)), "The numbers are real numbers, so any format works.")
     first_date = next(iter(DATE_FORMATS))
     readers = {name: ValueReader(first_date, name, columns.states) for name in NUMBER_FORMATS}
     return best_format(readers, cells, "number")
+
+
+def is_open(kind: str, choices: Choices, kinds: Iterable[str]) -> bool:
+    fields = [(SCHEMA[kind][name], choice) for name, choice in choices.items()]
+    return any(field.required and field.kind in kinds and not choice.column for field, choice in fields)
 
 
 def chosen_cells(

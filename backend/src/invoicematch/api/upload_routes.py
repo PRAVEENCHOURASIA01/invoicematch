@@ -52,6 +52,7 @@ def schema(request: Request) -> SchemaOut:
         kinds=kinds,
         date_formats=list(DATE_FORMATS),
         number_formats=list(NUMBER_FORMATS),
+        max_file_bytes=context_of(request).file_limits.max_bytes,
         llm=provider.model if provider else None,
     )
 

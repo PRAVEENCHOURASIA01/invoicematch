@@ -97,6 +97,7 @@ class SchemaOut(Shape):
     kinds: dict[str, list[FieldOut]]
     date_formats: list[str]
     number_formats: list[str]
+    max_file_bytes: int
 
 
 class RunOut(Shape):
