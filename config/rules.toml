@@ -1,2 +1,13 @@
 [gst]
 allowed_rates = ["0", "5", "18", "40"]
+
+[tolerance]
+tax_per_head = "1.00"
+price_percent = "0.5"
+price_total_per_invoice = "100.00"
+quantity = "0"
+invoice_total = "1.00"
+
+[gstr2b]
+accept_shortened_number = true
+accept_match_without_number = false
