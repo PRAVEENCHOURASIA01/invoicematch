@@ -17,6 +17,7 @@ from invoicematch.engine.models import (
 )
 from invoicematch.engine.money import ZERO, never_negative, percent_of, to_paise, with_tax
 from invoicematch.engine.orders import OrderLink
+from invoicematch.engine.repeats import Repeat
 
 
 @dataclass(frozen=True)
@@ -55,7 +56,8 @@ def whole_invoice(
     return Finding(kind, rule, facts, invoice.total, ZERO, invoice_rows(invoice) + row_ids)
 
 
-def check_repeat(invoice: Invoice, first: Invoice) -> Finding:
+def check_repeat(invoice: Invoice, repeat: Repeat) -> Finding:
+    first = repeat.first
     facts = {
         "invoice_number": invoice.number,
         "first_entry": first.entry_number,
@@ -64,7 +66,7 @@ def check_repeat(invoice: Invoice, first: Invoice) -> Finding:
         "first_invoice_total": first.total,
         "invoice_total": invoice.total,
     }
-    return whole_invoice(ExceptionType.DUPLICATE, "DUPLICATE_NUMBER", invoice, facts, invoice_rows(first))
+    return whole_invoice(ExceptionType.DUPLICATE, repeat.rule, invoice, facts, invoice_rows(first))
 
 
 def check_order_link(invoice: Invoice, link: OrderLink) -> list[Finding]:

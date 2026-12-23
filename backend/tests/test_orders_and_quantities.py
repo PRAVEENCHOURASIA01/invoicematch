@@ -160,3 +160,43 @@ def test_same_invoice_under_a_new_number_is_caught_by_quantity():
     results = run([invoice("V-1", "INV/001"), invoice("V-2", "INV/777")])
     assert types_of(results["V-2"]) == ["quantity_mismatch"]
     assert results["V-2"].overpayment_at_risk == money("29500.00")
+
+
+def two_equal_invoices():
+    lines = [invoice_line(quantity=50)]
+    return invoice("V-1", "INV/00120", lines), invoice("V-2", "INV/00320", lines)
+
+
+def test_copy_with_a_typing_mistake_is_caught_while_the_order_is_still_open():
+    first, copy = two_equal_invoices()
+    results = run([first, copy], filings=[filing_of(first)])
+    assert results["V-1"].outcome == Outcome.CLEARED
+    assert rules_of(results["V-2"]) == ["DUPLICATE_CONTENT"]
+    assert results["V-2"].overpayment_at_risk == copy.total
+
+
+def test_copy_is_the_one_that_was_not_filed_even_if_it_was_booked_first():
+    copy, real = two_equal_invoices()
+    results = run([copy, real], filings=[filing_of(real)])
+    assert [results[entry].outcome.value for entry in ("V-1", "V-2")] == ["needs_review", "cleared"]
+
+
+def test_two_equal_invoices_that_were_both_filed_are_not_copies():
+    first, second = two_equal_invoices()
+    results = run([first, second])
+    assert {result.outcome for result in results.values()} == {Outcome.CLEARED}
+
+
+def test_equal_invoice_with_a_spare_filing_is_not_called_a_copy():
+    first, second = two_equal_invoices()
+    spare = filing_of(second, number="INV/00121")
+    results = run([first, second], filings=[filing_of(first), spare])
+    assert rules_of(results["V-2"]) == ["GSTR2B_NUMBER_MAY_DIFFER"]
+
+
+def test_equal_invoices_for_different_orders_are_not_copies():
+    first = invoice("V-1", "INV/00120")
+    second = invoice("V-2", "INV/00320", quoted="PO-2")
+    orders, receipts = [order_line(), order_line("PO-2")], [receipt_line(), receipt_line("PO-2")]
+    results = run([first, second], orders=orders, receipts=receipts, filings=[filing_of(first)])
+    assert types_of(results["V-2"]) == ["missing_from_gstr2b"]

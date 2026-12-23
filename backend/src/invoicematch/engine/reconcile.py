@@ -17,7 +17,7 @@ from invoicematch.engine.checks import (
     is_not_due,
     whole_invoice,
 )
-from invoicematch.engine.filings import FilingLink, identity, match_filings, tax_of
+from invoicematch.engine.filings import FilingLink, match_filings, tax_of
 from invoicematch.engine.models import (
     Documents,
     ExceptionType,
@@ -31,8 +31,8 @@ from invoicematch.engine.models import (
     Rules,
 )
 from invoicematch.engine.money import ZERO, never_negative, percent_of, to_paise
-from invoicematch.engine.numbers import normalise
 from invoicematch.engine.orders import Order, OrderBook, OrderLink, find_order
+from invoicematch.engine.repeats import Repeat, repeats_by_content, repeats_by_number
 
 
 @dataclass(frozen=True)
@@ -46,11 +46,12 @@ NOTHING = Received(ZERO, ())
 
 def reconcile(documents: Documents, rules: Rules) -> tuple[Result, ...]:
     invoices = sorted(documents.invoices, key=lambda invoice: (invoice.issued_on, invoice.entry_number))
-    repeats = find_repeats(invoices)
+    repeats = repeats_by_number(invoices)
     genuine = [invoice for invoice in invoices if invoice.entry_number not in repeats]
     book = OrderBook(documents.order_lines)
     received = total_received(documents.receipt_lines, book)
     filings = match_filings(genuine, documents.filings, rules)
+    repeats |= repeats_by_content(genuine, filings)
     billed: Counter[str] = Counter()
     results = []
     for invoice in invoices:
@@ -75,18 +76,6 @@ def reconcile(documents: Documents, rules: Rules) -> tuple[Result, ...]:
         waiting = filing.filing is None and is_not_due(invoice, documents.gstr2b_covers_until)
         results.append(build_result(invoice, link, filing, findings, waiting, supported))
     return tuple(results)
-
-
-def find_repeats(invoices: Sequence[Invoice]) -> dict[str, Invoice]:
-    first_seen: dict[tuple, Invoice] = {}
-    repeats = {}
-    for invoice in invoices:
-        if not normalise(invoice.number):
-            continue
-        first = first_seen.setdefault(identity(invoice), invoice)
-        if first is not invoice:
-            repeats[invoice.entry_number] = first
-    return repeats
 
 
 def total_received(lines: Sequence[ReceiptLine], book: OrderBook) -> dict[tuple[str, str], Received]:
@@ -143,8 +132,8 @@ def supported_tax(invoice: Invoice, lines: Sequence[SettledLine]) -> Decimal:
     )
 
 
-def repeat_result(invoice: Invoice, link: OrderLink, first: Invoice) -> Result:
-    findings = [check_repeat(invoice, first)]
+def repeat_result(invoice: Invoice, link: OrderLink, repeat: Repeat) -> Result:
+    findings = [check_repeat(invoice, repeat)]
     return build_result(invoice, link, FilingLink(), findings, waiting=False, supported=ZERO)
 
 
