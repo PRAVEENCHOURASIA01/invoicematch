@@ -13,7 +13,8 @@ make evaluate
 
 This creates the ten development datasets, runs the engine and the baseline, and saves the results in
 `evaluation/results/development/`. It refuses to save if the code has uncommitted changes, so the commit in the report is
-always the code that ran. Running it twice gives identical files.
+always the code that ran. Running it again gives the same
+scores and rows. Only the commit changes, if the project has moved on.
 
 | File | Contents |
 |---|---|
