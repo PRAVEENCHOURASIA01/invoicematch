@@ -1,0 +1,152 @@
+{
+  "run": {
+    "command": "uv run python -m evaluation --split development --measure mapping",
+    "split": "development",
+    "datasets": [
+      {
+        "seed": 1,
+        "layout": "sap_style"
+      },
+      {
+        "seed": 1,
+        "layout": "tally_style"
+      },
+      {
+        "seed": 1,
+        "layout": "zoho_style"
+      },
+      {
+        "seed": 1,
+        "layout": "oracle_style"
+      },
+      {
+        "seed": 1,
+        "layout": "dynamics_style"
+      }
+    ],
+    "commit": "3067aa06e4f85e7d4cce0073df4f4f5304a8ad3a",
+    "uncommitted_code_changes": false,
+    "model": "qwen2.5-coder:7b",
+    "column_mapping": "suggested, and compared with the true mapping of the layout"
+  },
+  "totals": {
+    "all_names_known": {
+      "rules": {
+        "columns": 294,
+        "accuracy": "1.0000",
+        "correct": 294,
+        "left_open": 0,
+        "wrong": 0
+      },
+      "rules_and_llm": {
+        "columns": 294,
+        "accuracy": "1.0000",
+        "correct": 294,
+        "left_open": 0,
+        "wrong": 0
+      }
+    },
+    "names_of_this_layout_hidden": {
+      "rules": {
+        "columns": 294,
+        "accuracy": "0.5850",
+        "correct": 172,
+        "left_open": 122,
+        "wrong": 0
+      },
+      "rules_and_llm": {
+        "columns": 294,
+        "accuracy": "0.9796",
+        "correct": 288,
+        "left_open": 4,
+        "wrong": 2
+      }
+    }
+  },
+  "llm_calls": [
+    {
+      "case": "sap_style purchase_order names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "sap_style goods_receipt names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "sap_style invoice names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "sap_style gstr2b names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "tally_style purchase_order names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "tally_style goods_receipt names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "tally_style invoice names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "tally_style gstr2b names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "zoho_style purchase_order names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "zoho_style goods_receipt names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "zoho_style invoice names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "zoho_style gstr2b names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "oracle_style purchase_order names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "oracle_style goods_receipt names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "oracle_style invoice all_names_known",
+      "failure": null
+    },
+    {
+      "case": "oracle_style invoice names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "oracle_style gstr2b names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "dynamics_style purchase_order names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "dynamics_style goods_receipt names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "dynamics_style invoice names_of_this_layout_hidden",
+      "failure": null
+    },
+    {
+      "case": "dynamics_style gstr2b names_of_this_layout_hidden",
+      "failure": null
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "run": {
+    "command": "uv run python -m evaluation --split development --measure writing",
+    "split": "development",
+    "datasets": [
+      {
+        "seed": 1,
+        "layout": "sap_style"
+      },
+      {
+        "seed": 2,
+        "layout": "tally_style"
+      },
+      {
+        "seed": 3,
+        "layout": "zoho_style"
+      },
+      {
+        "seed": 4,
+        "layout": "oracle_style"
+      },
+      {
+        "seed": 5,
+        "layout": "dynamics_style"
+      },
+      {
+        "seed": 6,
+        "layout": "sap_style"
+      },
+      {
+        "seed": 7,
+        "layout": "tally_style"
+      },
+      {
+        "seed": 8,
+        "layout": "zoho_style"
+      },
+      {
+        "seed": 9,
+        "layout": "oracle_style"
+      },
+      {
+        "seed": 10,
+        "layout": "dynamics_style"
+      }
+    ],
+    "commit": "3067aa06e4f85e7d4cce0073df4f4f5304a8ad3a",
+    "uncommitted_code_changes": false,
+    "model": "qwen2.5-coder:7b",
+    "column_mapping": "true mapping from the layout, so this measures reading and matching only"
+  },
+  "totals": {
+    "explanation": {
+      "different_cases": 20,
+      "accepted": 14,
+      "refused_because": {
+        "It added words of its own": 5,
+        "It left out": 1
+      }
+    },
+    "supplier_message": {
+      "different_cases": 19,
+      "accepted": 19,
+      "refused_because": {}
+    }
+  },
+  "texts": [
+    {
+      "kind": "explanation",
+      "rules": [
+        "RECEIPT_NOT_FOUND"
+      ],
+      "invoices": 50,
+      "accepted": false,
+      "result": "It added words of its own: ensure, needed, received, therefore"
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "PRICE_OVER_LIMIT"
+      ],
+      "invoices": 60,
+      "accepted": true,
+      "result": "Item PAP-A4 was invoiced at ₹236.21 each. Order PO-1362 agreed ₹244.12, so the invoice price is lower."
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "QUANTITY_OVER_BILLABLE"
+      ],
+      "invoices": 89,
+      "accepted": false,
+      "result": "It added words of its own: accuracy, ensure, needed, overbilling, prevent"
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "ORDER_ONLY_SUGGESTED"
+      ],
+      "invoices": 30,
+      "accepted": true,
+      "result": "The invoice does not name a known order. Order number on the invoice: not given. The contents fit order PO-1377, but a person must confirm it."
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "TAX_DIFFERS_IN_GSTR2B"
+      ],
+      "invoices": 30,
+      "accepted": true,
+      "result": "The tax charged is ₹9,233.20 and the taxable value is ₹64,239.38. In GSTR-2B the supplier reported ₹7,727.26 of tax on ₹53,761.94."
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "PRICE_OVER_LIMIT",
+        "QUANTITY_OVER_BILLABLE",
+        "GSTR2B_NOT_FOUND"
+      ],
+      "invoices": 30,
+      "accepted": true,
+      "result": "Item SHOE-S1 was invoiced at ₹1,375.74 each, and the invoice price is higher because Order PO-1002 agreed ₹1,185.06. The invoice bills 56 of item SHOE-S1, but Order PO-1002 is for 56, 51 arrived and 0 were billed before, so 5 are more than can be billed now. Invoice DSG/00126 dated 6 May 2026 is not in GSTR-2B, so credit for the tax of ₹36,189.65 cannot be claimed yet."
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "ORDER_NOT_FOUND"
+      ],
+      "invoices": 40,
+      "accepted": true,
+      "result": "No purchase order matches this invoice for ₹17,804.33. Order number on the invoice: PO-1147."
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "ORDER_OF_OTHER_SUPPLIER"
+      ],
+      "invoices": 20,
+      "accepted": true,
+      "result": "The invoice quotes order PO-1140, but that order belongs to a different supplier. The invoice is for ₹30,623.67."
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "DUPLICATE_CONTENT"
+      ],
+      "invoices": 30,
+      "accepted": true,
+      "result": "This invoice has the same contents as invoice CC/26-27/0140, booked as entry VCH-000499, dated 7 May 2026, for ₹35,501.45. Only the number is slightly different, so it is probably a copy."
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "CREDIT_NOT_AVAILABLE"
+      ],
+      "invoices": 20,
+      "accepted": true,
+      "result": "GSTR-2B shows that credit is not available for the tax of ₹12,785.22. The reason given is Supplier and place of supply are in the same State while recipient is in another State."
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "DUPLICATE_NUMBER"
+      ],
+      "invoices": 60,
+      "accepted": true,
+      "result": "This looks like a second copy of invoice INV/136, already booked as entry VCH-000511, dated 8 May 2026, for ₹1,22,452.07."
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "GSTR2B_NUMBER_MAY_DIFFER"
+      ],
+      "invoices": 50,
+      "accepted": true,
+      "result": "Invoice CC/26-27/0141 dated 9 May 2026 is not in GSTR-2B, so credit for the tax of ₹12,181.83 cannot be claimed yet. A similar filing has another number: CC/26-27/0142."
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "TAX_HEAD_WRONG"
+      ],
+      "invoices": 20,
+      "accepted": false,
+      "result": "It added words of its own: correctly, ensure, made, needed, payment, provide, record, transaction"
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "ORDER_TIED"
+      ],
+      "invoices": 30,
+      "accepted": true,
+      "result": "The orders PO-1008, PO-1329 fit this invoice equally well. Order number on the invoice: not given. A person must choose."
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "PRICE_TOTAL_OVER_LIMIT"
+      ],
+      "invoices": 20,
+      "accepted": false,
+      "result": "It added words of its own: accurate, all, allowed, ensure, invoices, limits, needed, within"
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "TAX_RATE_DIFFERS_FROM_ORDER"
+      ],
+      "invoices": 30,
+      "accepted": true,
+      "result": "Item TAPE-48 was invoiced with GST at 40%, but order PO-1185 agreed 18%."
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "GSTR2B_NOT_FOUND"
+      ],
+      "invoices": 60,
+      "accepted": false,
+      "result": "It added words of its own: correctly, ensure, needed, processed"
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "QUANTITY_OVER_BILLABLE",
+        "QUANTITY_OVER_BILLABLE",
+        "QUANTITY_OVER_BILLABLE"
+      ],
+      "invoices": 4,
+      "accepted": false,
+      "result": "It left out: a_already_invoiced, b_already_invoiced, c_already_invoiced"
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "QUANTITY_OVER_BILLABLE",
+        "QUANTITY_OVER_BILLABLE"
+      ],
+      "invoices": 5,
+      "accepted": true,
+      "result": "The invoice bills 63 of item BOLT-M12, and because order PO-1086 is for 63, 63 arrived and 63 were billed before, 63 are more than can be billed now. The invoice bills 213 of item TOWEL-C, and because order PO-1086 is for 213, 213 arrived and 213 were billed before, 213 are more than can be billed now."
+    },
+    {
+      "kind": "explanation",
+      "rules": [
+        "QUANTITY_OVER_BILLABLE",
+        "QUANTITY_OVER_BILLABLE",
+        "QUANTITY_OVER_BILLABLE",
+        "QUANTITY_OVER_BILLABLE"
+      ],
+      "invoices": 2,
+      "accepted": true,
+      "result": "The invoice bills 542.5 of item STL-ANGLE. Order PO-1241 is for 542.5, 542.5 arrived and 542.5 were billed before, so 542.5 are more than can be billed now. The invoice bills 59 of item MASK-N. Order PO-1241 is for 59, 59 arrived and 59 were billed before, so 59 are more than can be billed now. The invoice bills 118 of item GLV-NIT. Order PO-1241 is for 118, 118 arrived and 118 were billed before, so 118 are more than can be billed now. The invoice bills 335 of item BOX-L. Order PO-1241 is for 335, 335 arrived and 335 were billed before, so 335 are more than can be billed now."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "RECEIPT_NOT_FOUND"
+      ],
+      "invoices": 50,
+      "accepted": true,
+      "result": "We have no record of receiving these items of order PO-1150: TOWEL-C, GLV-NIT. Please send proof of delivery."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "PRICE_OVER_LIMIT"
+      ],
+      "invoices": 60,
+      "accepted": true,
+      "result": "Item PAP-A4 was invoiced at ₹236.21 each, but order PO-1362 agreed ₹244.12. Please send a corrected invoice, or proof that the new price was agreed."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "QUANTITY_OVER_BILLABLE"
+      ],
+      "invoices": 89,
+      "accepted": true,
+      "result": "The invoice bills 18 of item TON-BLK. We ordered 18 on order PO-1103, received 14, and 0 were billed before. Please correct the 4 extra, or send proof of delivery."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "ORDER_ONLY_SUGGESTED"
+      ],
+      "invoices": 30,
+      "accepted": true,
+      "result": "We could not match this invoice to an order. The order number on it is: not given. Please confirm whether it is for order PO-1377."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "TAX_DIFFERS_IN_GSTR2B"
+      ],
+      "invoices": 30,
+      "accepted": true,
+      "result": "The tax charged is ₹9,233.20 and the taxable value is ₹64,239.38, but in our GSTR-2B you reported ₹7,727.26 of tax on ₹53,761.94. Please check what you reported in GSTR-1 and correct whichever is wrong."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "PRICE_OVER_LIMIT",
+        "QUANTITY_OVER_BILLABLE",
+        "GSTR2B_NOT_FOUND"
+      ],
+      "invoices": 30,
+      "accepted": true,
+      "result": "Item SHOE-S1 was invoiced at ₹1,375.74 each, but order PO-1002 agreed ₹1,185.06. Please send a corrected invoice, or proof that the new price was agreed. The invoice bills 56 of item SHOE-S1. We ordered 56 on order PO-1002, received 51, and 0 were billed before. Please correct the 5 extra, or send proof of delivery. Invoice DSG/00126 dated 6 May 2026, with tax of ₹36,189.65, is not in our GSTR-2B. Please report it in GSTR-1, or tell us when you did."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "ORDER_NOT_FOUND"
+      ],
+      "invoices": 40,
+      "accepted": true,
+      "result": "We could not find a purchase order for this invoice of ₹17,804.33. The order number on it is: PO-1147. Please send the correct order number."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "ORDER_OF_OTHER_SUPPLIER"
+      ],
+      "invoices": 20,
+      "accepted": true,
+      "result": "The order number on the invoice, PO-1140, does not match an order placed with you. Please send the correct order number."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "DUPLICATE_CONTENT"
+      ],
+      "invoices": 30,
+      "accepted": true,
+      "result": "This invoice has the same contents as your invoice CC/26-27/0140 dated 7 May 2026 for ₹35,501.45. Please tell us if it is a copy or a separate supply."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "DUPLICATE_NUMBER"
+      ],
+      "invoices": 60,
+      "accepted": true,
+      "result": "We already have invoice INV/136 dated 8 May 2026 for ₹1,22,452.07. Please confirm that this is a copy, or send a new invoice with its own number."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "GSTR2B_NUMBER_MAY_DIFFER"
+      ],
+      "invoices": 50,
+      "accepted": true,
+      "result": "Invoice CC/26-27/0141 dated 9 May 2026, with tax of ₹12,181.83, is not in our GSTR-2B. We do see a similar one: CC/26-27/0142. Please check the number you reported in GSTR-1."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "TAX_HEAD_WRONG"
+      ],
+      "invoices": 20,
+      "accepted": true,
+      "result": "The invoice charges IGST. You are registered in Maharashtra and the place of supply is Maharashtra, so we expected CGST and SGST. Please check and correct the invoice."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "ORDER_TIED"
+      ],
+      "invoices": 30,
+      "accepted": true,
+      "result": "The invoice could belong to more than one order: PO-1008, PO-1329. Please confirm the correct order number."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "PRICE_TOTAL_OVER_LIMIT"
+      ],
+      "invoices": 20,
+      "accepted": true,
+      "result": "Item CBL-2.5 was invoiced at ₹2,759.96 each, but order PO-1340 agreed ₹2,748.97. Please send a corrected invoice, or proof that the new price was agreed."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "TAX_RATE_DIFFERS_FROM_ORDER"
+      ],
+      "invoices": 30,
+      "accepted": true,
+      "result": "Item TAPE-48 was invoiced with GST at 40%, but order PO-1185 has 18%. Please confirm the rate, and correct the invoice if needed."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "GSTR2B_NOT_FOUND"
+      ],
+      "invoices": 60,
+      "accepted": true,
+      "result": "Invoice 00155 dated 17 May 2026, with tax of ₹8,551.21, is not in our GSTR-2B. Please report it in GSTR-1, or tell us when you did."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "QUANTITY_OVER_BILLABLE",
+        "QUANTITY_OVER_BILLABLE",
+        "QUANTITY_OVER_BILLABLE"
+      ],
+      "invoices": 4,
+      "accepted": true,
+      "result": "The invoice bills 37 of item SODA-CAN. We ordered 37 on order PO-1367, received 37, and 37 were billed before. Please correct the 37 extra, or send proof of delivery. The invoice bills 71 of item SOAP-5L. We ordered 71 on order PO-1367, received 71, and 71 were billed before. Please correct the 71 extra, or send proof of delivery. The invoice bills 109 of item MCB-32. We ordered 109 on order PO-1367, received 109, and 109 were billed before. Please correct the 109 extra, or send proof of delivery."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "QUANTITY_OVER_BILLABLE",
+        "QUANTITY_OVER_BILLABLE"
+      ],
+      "invoices": 5,
+      "accepted": true,
+      "result": "The invoice bills 63 of item BOLT-M12. We ordered 63 on order PO-1086, received 63, and 63 were billed before. Please correct the 63 extra, or send proof of delivery. The invoice bills 213 of item TOWEL-C. We ordered 213 on order PO-1086, received 213, and 213 were billed before. Please correct the 213 extra, or send proof of delivery."
+    },
+    {
+      "kind": "supplier_message",
+      "rules": [
+        "QUANTITY_OVER_BILLABLE",
+        "QUANTITY_OVER_BILLABLE",
+        "QUANTITY_OVER_BILLABLE",
+        "QUANTITY_OVER_BILLABLE"
+      ],
+      "invoices": 2,
+      "accepted": true,
+      "result": "The invoice bills 542.5 of item STL-ANGLE. We ordered 542.5 on order PO-1241, received 542.5, and 542.5 were billed before. Please correct the 542.5 extra, or send proof of delivery. The invoice bills 59 of item MASK-N. We ordered 59 on order PO-1241, received 59, and 59 were billed before. Please correct the 59 extra, or send proof of delivery. The invoice bills 118 of item GLV-NIT. We ordered 118 on order PO-1241, received 118, and 118 were billed before. Please correct the 118 extra, or send proof of delivery. The invoice bills 335 of item BOX-L. We ordered 335 on order PO-1241, received 335, and 335 were billed before. Please correct the 335 extra, or send proof of delivery."
+    }
+  ]
+}
