@@ -1,0 +1,52 @@
+buyer_state = "27"
+months = ["2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"]
+unbooked_filings = 8
+open_orders = 8
+
+[limits]
+harmless_price_percent = "0.4"
+harmless_price_total = "80"
+harmless_rounding = "0.50"
+small_overcharge_percent = "0.6"
+large_overcharge_percent = "20"
+creep_percent = "0.4"
+creep_minimum_value = "100000"
+smallest_tax_gap = "5"
+
+[clean]
+exact_match = 60
+number_format_differs = 20
+partial_deliveries = 12
+two_invoices_one_delivery = 6
+billed_less_than_received = 4
+price_within_limit = 6
+rounding_difference = 8
+similar_invoice_numbers = 3
+filed_late = 4
+number_shortened_by_clerk = 4
+number_mistyped_by_clerk = 3
+number_reused_next_year = 2
+not_due_in_gstr2b = 8
+
+[errors]
+price_overcharge = 4
+price_creep = 2
+price_undercharge = 2
+billed_more_than_received = 4
+billed_more_than_ordered = 2
+second_invoice_overbills = 2
+billed_again_with_new_number = 2
+wrong_tax_rate = 3
+wrong_tax_head = 2
+gstr2b_tax_differs = 3
+credit_not_available = 2
+repeated_invoice = 3
+repeated_invoice_reformatted = 3
+order_unknown = 2
+order_not_quoted = 2
+order_of_other_supplier = 2
+not_received = 5
+not_in_gstr2b = 6
+two_orders_fit = 3
+one_order_fits = 3
+price_quantity_and_gstr2b = 3
