@@ -55,13 +55,23 @@ def read_case(scope: Scope, result_id: int, kind: str, wording: Wording) -> Case
         mismatches = mismatches_for_supplier(mismatches, wording)
         if not mismatches:
             raise Conflict("Nothing in this case needs the supplier.")
-    heading = Heading(
+    return Case(heading_of(result), mismatches)
+
+
+def heading_of(result: MatchResult) -> Heading:
+    return Heading(
         result.supplier_name,
         result.invoice_number,
         result.invoice_date.isoformat(),
         str(result.invoice_total),
     )
-    return Case(heading, mismatches)
+
+
+def standard_message(result: MatchResult, exceptions: list[MatchException], wording: Wording) -> Text | None:
+    mismatches = mismatches_for_supplier(mismatches_of(exceptions), wording)
+    if not mismatches:
+        return None
+    return supplier_message(heading_of(result), requests(mismatches, wording), wording)
 
 
 def mismatches_of(exceptions: list[MatchException]) -> list[Mismatch]:

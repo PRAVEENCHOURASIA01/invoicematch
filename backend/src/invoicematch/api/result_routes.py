@@ -6,6 +6,7 @@ from invoicematch.api.context import context_of, scoped
 from invoicematch.api.shapes import (
     AuditOut,
     DashboardOut,
+    DraftIn,
     DraftOut,
     ExceptionOut,
     Outcome,
@@ -21,7 +22,7 @@ from invoicematch.store.scope import Scope
 from invoicematch.store.tables import AuditEntry, MatchException, MatchResult
 from invoicematch.wording.templates import Mismatch, Wording, explain
 from invoicematch.workflow import reports
-from invoicematch.workflow.drafts import current_drafts
+from invoicematch.workflow.drafts import current_drafts, standard_message
 from invoicematch.workflow.reviews import review
 from invoicematch.workflow.runs import check_invoices
 from invoicematch.workflow.sample import load_sample
@@ -55,7 +56,13 @@ def detail(scope: Scope, result: MatchResult, wording: Wording) -> ResultDetail:
     exceptions = scope.all(MatchException, MatchException.result_id == result.id)
     rows = [SourceRowOut(**row) for row in reports.evidence(scope, result)]
     drafts = [DraftOut.model_validate(draft) for draft in current_drafts(scope, result)]
-    return ResultDetail(**summary(result, exceptions, wording), rows=rows, drafts=drafts)
+    message = standard_message(result, exceptions, wording)
+    return ResultDetail(
+        **summary(result, exceptions, wording),
+        rows=rows,
+        drafts=drafts,
+        standard_message=DraftIn.model_validate(message) if message else None,
+    )
 
 
 @router.post("/runs", status_code=201)

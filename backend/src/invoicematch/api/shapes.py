@@ -161,6 +161,7 @@ class DraftRequest(Shape):
 class ResultDetail(ResultOut):
     rows: list[SourceRowOut]
     drafts: list[DraftOut]
+    standard_message: DraftIn | None
 
 
 class ReviewIn(Shape):

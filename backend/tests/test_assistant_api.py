@@ -58,7 +58,9 @@ def test_everything_works_with_the_llm_switched_off(office):
     result = overpriced(client)
     assert client.get("/api/schema").json()["llm"] is None
     assert result["exceptions"][0]["explanation"].startswith("Item A was invoiced at ₹260.00 each.")
+    shown = client.get(f"/api/results/{result['id']}").json()["standard_message"]
     text = draft(client, result, "supplier_message").json()
+    assert shown == {"subject": text["subject"], "body": text["body"]}
     assert (text["written_by"], text["model"], text["note"]) == ("template", None, "The LLM is switched off.")
     assert text["body"].startswith("Hello Demo Supplier,\n\nWe checked invoice INV/001 dated 10 Jun 2026")
 
@@ -133,6 +135,7 @@ def test_no_message_when_the_supplier_cannot_help(office):
     result = check(client)["V-1"]
     assert "Reason given: Time limit passed." in result["exceptions"][0]["explanation"]
     assert draft(client, result, "supplier_message").status_code == 409
+    assert client.get(f"/api/results/{result['id']}").json()["standard_message"] is None
 
 
 def test_cleared_invoice_has_nothing_to_explain(office):
