@@ -28,6 +28,7 @@ class SettledLine:
     billed_before: Decimal
     payable: Decimal
     receipt_rows: tuple[str, ...]
+    earlier_rows: tuple[str, ...]
 
     @property
     def extra(self) -> Decimal:
@@ -145,7 +146,8 @@ def quantity_finding(line: SettledLine) -> Finding:
         "order_number": line.agreed.order_number,
     }
     risk = with_tax(never_negative(line.extra) * line.invoiced.unit_price, line.invoiced.rate)
-    return Finding(ExceptionType.QUANTITY, "QUANTITY_OVER_BILLABLE", facts, risk, ZERO, line.row_ids)
+    rows = line.row_ids + line.earlier_rows
+    return Finding(ExceptionType.QUANTITY, "QUANTITY_OVER_BILLABLE", facts, risk, ZERO, rows)
 
 
 def check_rates_against_order(lines: Sequence[SettledLine]) -> list[Finding]:

@@ -1,4 +1,4 @@
-from collections import Counter, defaultdict
+from collections import defaultdict
 from collections.abc import Sequence
 from dataclasses import dataclass
 from decimal import Decimal
@@ -36,12 +36,15 @@ from invoicematch.engine.repeats import Repeat, repeats_by_content, repeats_by_n
 
 
 @dataclass(frozen=True)
-class Received:
+class Counted:
     quantity: Decimal
     row_ids: tuple[str, ...]
 
+    def plus(self, quantity: Decimal, row_id: str) -> "Counted":
+        return Counted(self.quantity + quantity, (*self.row_ids, row_id))
 
-NOTHING = Received(ZERO, ())
+
+NOTHING = Counted(ZERO, ())
 
 
 def reconcile(documents: Documents, rules: Rules) -> tuple[Result, ...]:
@@ -52,7 +55,7 @@ def reconcile(documents: Documents, rules: Rules) -> tuple[Result, ...]:
     received = total_received(documents.receipt_lines, book)
     filings = match_filings(genuine, documents.filings, rules)
     repeats |= repeats_by_content(genuine, filings)
-    billed: Counter[str] = Counter()
+    billed: dict[str, Counted] = {}
     results = []
     for invoice in invoices:
         link = find_order(invoice, book, rules)
@@ -61,7 +64,7 @@ def reconcile(documents: Documents, rules: Rules) -> tuple[Result, ...]:
             continue
         lines, unmatched = settle(invoice, link, received, billed)
         if not invoice.rejected:
-            billed.update(quantities_used(lines))
+            billed |= newly_billed(billed, lines)
         filing = filings[invoice.entry_number]
         supported = supported_tax(invoice, lines)
         findings = [
@@ -79,20 +82,20 @@ def reconcile(documents: Documents, rules: Rules) -> tuple[Result, ...]:
     return tuple(results)
 
 
-def total_received(lines: Sequence[ReceiptLine], book: OrderBook) -> dict[tuple[str, str], Received]:
+def total_received(lines: Sequence[ReceiptLine], book: OrderBook) -> dict[tuple[str, str], Counted]:
     grouped = defaultdict(list)
     for line in lines:
         _, orders = book.named(line.order_number)
         if len(orders) == 1:
             grouped[orders[0].number, line.item_code].append(line)
     return {
-        key: Received(sum((line.quantity for line in found), ZERO), tuple(line.row_id for line in found))
+        key: Counted(sum((line.quantity for line in found), ZERO), tuple(line.row_id for line in found))
         for key, found in grouped.items()
     }
 
 
 def settle(
-    invoice: Invoice, link: OrderLink, received: dict[tuple[str, str], Received], billed: Counter[str]
+    invoice: Invoice, link: OrderLink, received: dict[tuple[str, str], Counted], billed: dict[str, Counted]
 ) -> tuple[list[SettledLine], list[Finding]]:
     if link.level not in (MatchLevel.EXACT, MatchLevel.NORMALISED):
         return [], []
@@ -100,23 +103,29 @@ def settle(
     problems = [(line.item_code, agreed) for line, agreed in pairs if len(agreed) != 1]
     if problems:
         return [], [unmatched_items(invoice, link.order, problems)]
-    used = Counter(billed)
-    lines = []
+    lines: list[SettledLine] = []
     for line, (agreed,) in pairs:
         arrived = received.get((link.order.number, line.item_code), NOTHING)
-        before = Decimal(used[agreed.row_id])
-        available = never_negative(min(agreed.quantity, arrived.quantity) - before)
+        order_row = agreed.row_id
+        before = newly_billed(billed, lines).get(order_row) or billed.get(order_row, NOTHING)
+        available = never_negative(min(agreed.quantity, arrived.quantity) - before.quantity)
         payable = never_negative(min(line.quantity, available))
-        used[agreed.row_id] += payable
-        lines.append(SettledLine(line, agreed, arrived.quantity, before, payable, arrived.row_ids))
+        lines.append(
+            SettledLine(
+                line, agreed, arrived.quantity, before.quantity, payable, arrived.row_ids, before.row_ids
+            )
+        )
     return lines, []
 
 
-def quantities_used(lines: Sequence[SettledLine]) -> Counter[str]:
-    used: Counter[str] = Counter()
+def newly_billed(billed: dict[str, Counted], lines: Sequence[SettledLine]) -> dict[str, Counted]:
+    changed: dict[str, Counted] = {}
     for line in lines:
-        used[line.agreed.row_id] += line.payable
-    return used
+        if line.payable:
+            order_row = line.agreed.row_id
+            before = changed.get(order_row) or billed.get(order_row, NOTHING)
+            changed[order_row] = before.plus(line.payable, line.invoiced.row_id)
+    return changed
 
 
 def unmatched_items(invoice: Invoice, order: Order, problems: list[tuple[str, list[OrderLine]]]) -> Finding:

@@ -96,6 +96,8 @@ def test_second_invoice_that_overbills_is_flagged_for_the_extra_only():
     facts = results["V-2"].findings[0].facts
     assert (facts["already_invoiced"], facts["extra_quantity"]) == (60, 10)
     assert results["V-2"].overpayment_at_risk == money("2950.00")
+    assert first.lines[0].row_id in results["V-2"].row_ids
+    assert second.lines[0].row_id not in results["V-1"].row_ids
 
 
 def test_same_item_twice_on_one_invoice_shares_the_quantity():
