@@ -101,7 +101,7 @@ Keeping the parts separate avoids that.
 | 4 | Unit price against the order | Price mismatch |
 | 5 | A receipt exists for the order line | Missing goods receipt |
 | 6 | Quantity against what is still billable | Quantity mismatch |
-| 7 | Tax rate, tax heads and arithmetic, and the tax shown in GSTR-2B | Tax mismatch |
+| 7 | Tax rate, tax heads and arithmetic, the tax shown in GSTR-2B, and credit marked "not available" there | Tax mismatch |
 | 8 | Present in GSTR-2B when it should be | Missing from GSTR-2B |
 
 One invoice can raise several exceptions. Each carries a rule ID, the facts used and the amount at risk.
@@ -114,9 +114,12 @@ For each order line:
 still billable = min(ordered, received) - already invoiced
 ```
 
-Invoices are processed by date and then number, so the same files always give the same answer. If 100 units are
+Invoices are processed by invoice date and then entry number, so the same files always give the same answer. If 100 units are
 ordered and arrive as 60 and 40, invoices for 60 and 40 both clear. An invoice for 50 after the first 60 raises a
 mismatch of 10. Duplicate and rejected invoices do not use up quantity.
+
+A duplicate stops the checks: it is one problem, not five. An invoice without a certain order also skips the order checks,
+because there is nothing certain to compare it with.
 
 ### Amount at risk
 
@@ -167,7 +170,7 @@ Every table that holds visitor data has a `workspace_id`.
 |---|---|---|
 | `purchase_order_lines` | What was ordered | `po_number`, `supplier_gstin`, `item_code`, `quantity`, `unit_price`, `gst_rate` |
 | `goods_receipt_lines` | What arrived | `grn_number`, `received_on`, `po_number`, `item_code`, `quantity` |
-| `invoices` | One per invoice | `supplier_gstin`, `invoice_number`, `normalised_number`, `invoice_date`, `financial_year`, `po_number`, `place_of_supply`, `taxable_value`, `igst`, `cgst`, `sgst`, `cess`, `total` |
+| `invoices` | One per invoice | `entry_number`, `supplier_gstin`, `invoice_number`, `normalised_number`, `invoice_date`, `financial_year`, `po_number`, `place_of_supply`, `taxable_value`, `igst`, `cgst`, `sgst`, `cess`, `total` |
 | `invoice_lines` | Items on an invoice | `invoice_id`, `item_code`, `hsn`, `quantity`, `unit_price`, `taxable_value`, `gst_rate` |
 | `gstr2b_entries` | What the supplier reported | `return_period`, `supplier_gstin`, `invoice_number`, `normalised_number`, `invoice_date`, `taxable_value`, tax by head, `reverse_charge`, `itc_available`, `filed_on` |
 
@@ -187,6 +190,8 @@ Why it looks like this:
 - **`source_rows` keeps the original.** `result_evidence` points back to it, so every number can open the rows behind it.
 - **Invoices have a header table and orders do not.** Decisions are made per invoice, while orders and receipts are
   only compared line by line.
+- **`entry_number` is the buyer's own booking number.** Two copies of one invoice share the supplier's number, so only
+  the entry number tells them apart.
 - **`config_snapshot` is saved with each run**, so an old decision can still be explained after a tolerance changes.
 - **A new run does not lose human decisions.** They carry over if the findings are identical. Otherwise the invoice
   reopens, and the audit log says why.
@@ -232,16 +237,19 @@ invoicematch/
   .env.example
 ```
 
-`backend`, `simulator` and `evaluation` are three separate Python packages. The backend does not depend on the
-simulator, so the engine cannot import it. A test also fails if `engine/` imports anything beyond the standard library
+`backend`, `simulator` and `evaluation` are three separate Python projects, each with its own environment. The simulator
+is not installed in the backend's environment, so the engine cannot import it. A test also fails if `engine/` imports anything beyond the standard library
 and itself.
 
 ## 8. Evaluation
 
 - Generated files and answers go to separate folders. Only `evaluation/` opens the answers, and only after the
   engine has finished.
-- Development seeds are for tuning. Test seeds are fixed in Phase 1 and first run in Phase 6. If a test result leads
+- Development seeds are for tuning. Test seeds are fixed in `evaluation/seeds.toml` and first run in Phase 6. If a test result leads
   to a change in the engine, those seeds are spent and new ones are needed.
+- Two of the seven layouts are held out. The column mapping is built using five layouts and also measured on the two it
+  has not seen.
+- The answer key has its own limits for what counts as an error, so tuning the engine cannot move the answers.
 - The generator also creates hard but correct invoices, such as a price just inside the tolerance, or `A-11` beside
   `A1-1`. Without them a careless engine would look good.
 

@@ -38,6 +38,9 @@ The GSTR-2B check is separate. It protects the tax credit.
 | Amounts payable under the Act are rounded to the nearest rupee | Explains why small rounding differences are normal | [CGST Act, section 170][sec170] |
 | The main GST rates are 5% (merit), 18% (standard) and 40% (special de-merit) | The allowed-rate list in configuration | [PIB release on the 56th GST Council meeting][pib56], [PIB FAQ naming Notification 9/2025][pibfaq] |
 
+The State codes used in the simulated data come from the [e-invoice portal master codes][states].
+The items, HSN codes and the rate given to each item are illustrative, not classification advice.
+
 ## 3. How the government's own tool matches
 
 GSTN publishes an offline tool that matches GSTR-2B against a purchase register. Its manual defines the
@@ -72,6 +75,8 @@ The starting values are estimates. Phase 2 tunes them on development seeds only.
 
 ## 5. Not confirmed
 
+The proposals below were accepted on 24 December 2026.
+
 | Item | What was found | Proposal |
 |---|---|---|
 | Exact column headings in the GSTR-2B Excel download | The file needs a GST portal login. Official pages confirm the fields we need (GSTIN, document type, number, date, taxable value, tax by head, reverse charge, filing date, ITC availability) but not the exact headings | Use our own headings and label the layout "simulated". Replace them if someone supplies a real header row |
@@ -88,6 +93,7 @@ cleared automatically.
 Section 16(2) also says that when goods on one invoice arrive in lots, credit is available only on the last lot.
 Version 1 checks quantities against receipts but does not decide when credit may be claimed.
 
+[states]: https://einvoice1.gst.gov.in/Others/MasterCodes
 [rule46]: https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html
 [rule10]: https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter3/rule10_v1.00.html
 [rule36]: https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter5/rule36_v1.00.html
