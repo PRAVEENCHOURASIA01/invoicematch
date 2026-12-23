@@ -46,20 +46,21 @@ The dashboard always shows how many rows were set aside, because an invoice that
 | Route | Purpose |
 |---|---|
 | `POST`, `GET`, `DELETE /api/workspace` | Start, show or erase a workspace |
-| `GET /api/schema` | Our fields, and the date and number formats |
+| `POST /api/sample` | Load the simulated files into an empty workspace, map them by rules and check them |
+| `GET /api/schema` | Our fields, the date and number formats, the file size limit, and the LLM if there is one |
 | `POST`, `GET /api/uploads` | Add a file, list files |
 | `GET`, `DELETE /api/uploads/{id}` | One file with sample rows and any saved mapping, or remove it |
 | `POST /api/uploads/{id}/suggestion` | Suggest the columns and formats, with a reason for each |
 | `PUT /api/uploads/{id}/mapping` | Approve the columns. Can be repeated to correct them |
 | `GET /api/uploads/{id}/rows` | Original rows with their problems |
 | `POST /api/runs` | Check all invoices |
-| `GET /api/dashboard` | Totals of the latest check |
-| `GET /api/results`, `GET /api/results/{id}` | The queue, sorted by money at risk, and one invoice with its source rows |
+| `GET /api/dashboard` | Totals of the latest check, and open exceptions by type |
+| `GET /api/results`, `GET /api/results/{id}` | The queue, sorted by money at risk, and one invoice with its source rows and standard message |
 | `POST /api/results/{id}/review` | Approve or reject, with a reason |
 | `POST /api/results/{id}/drafts` | Write an explanation or a supplier message, with or without the LLM |
 | `PUT /api/results/{id}/drafts/{kind}` | Save a person's own version |
 | `POST /api/results/{id}/drafts/{draft_id}/approval` | Approve a supplier message. Nothing is sent |
-| `GET /api/audit` | The audit log, newest first |
+| `GET /api/audit` | The audit log, newest first. `actor_type` shows only people, the engine or the system |
 | `GET /api/exports/approved`, `GET /api/exports/exceptions` | CSV files |
 
 Money is sent as text, such as `"4130.00"`, because JavaScript numbers are floating point.

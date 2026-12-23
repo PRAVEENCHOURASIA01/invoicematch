@@ -22,7 +22,8 @@ With `LLM_PROVIDER` empty or `off`, no request leaves the app.
 3. **The LLM fills only the gaps.** It is offered the unused columns whose values fit, or "none".
 4. **A person approves.** Every suggestion shows its reason and where it came from.
 
-If several date or number formats fit and would give different values, none is suggested.
+If several date or number formats fit and would give different values, none is suggested. The same is true when no date or
+number column was recognised at all.
 
 **The LLM never sees a real value.** It sees the shape: `27ZZZAA0000A1Z5` becomes `99AAAAA9999A9A9`. It does see the
 headers, so a header that contains a name or number would be sent.

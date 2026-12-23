@@ -136,7 +136,9 @@ unused GSTR-2B row could belong to it. If the supplier really sent two equal inv
 is wrong, but a person sees the case either way.
 
 A duplicate stops the checks: it is one problem, not five. An invoice without a certain order also skips the order checks,
-because there is nothing certain to compare it with.
+because there is nothing certain to compare it with. The interface then says "Not compared", not "missing".
+
+A quantity mismatch also lists the earlier invoices that used up the order, so a person can see what was billed before.
 
 ### Amount at risk
 
@@ -256,8 +258,9 @@ invoicematch/
     src/evaluation/          reads files, runs the engine and baseline, scores both
     seeds.toml               development and test seeds, fixed in advance
     results/                 raw results, never edited by hand
-  frontend/                  React app
-  e2e/                       Playwright
+  sample/                    the four simulated files behind "Load sample data"
+  frontend/                  React app, explained in interface.md
+  e2e/                       Playwright tests in a real browser
   docs/
   .github/workflows/
   .env.example
@@ -334,6 +337,7 @@ Exact versions are locked when each library is added.
 | Alembic | 1.20.1 | Tailwind CSS | 4.3.5 |
 | psycopg | 3.3.11 | Playwright | 1.66.1 |
 | openpyxl | 3.1.5 | pytest | 9.2.0 |
+| oxlint | 1.99.0 | axe for Playwright | 4.14.1 |
 
 Python 3.12 is the default on Vercel.
 
