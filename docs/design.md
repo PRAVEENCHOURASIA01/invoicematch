@@ -305,15 +305,15 @@ It fits on Vercel's free Hobby plan, with Neon's free plan for PostgreSQL.
 | Request body | 4.5 MB | Accept at most 2 MB and 5,000 rows per file |
 | Function time | 300 seconds | Match inside the request. No background worker |
 | Python bundle | 500 MB | No pandas needed |
-| Scheduled jobs | Once per day | See below |
+| Scheduled jobs | Every 15 minutes at most | Once a day is enough, see below |
 | Neon storage | 1 GB per project | Delete workspaces after 24 hours |
 | Neon idle time | Sleeps after 5 minutes | The first request is slower, so the interface shows a loading state |
 
 A daily job alone could leave data for almost two days. So an expired workspace is refused on every request, expired
 data is also removed whenever a new workspace is created, and the daily job is the safety net.
 
-Vercel can host the React app and FastAPI in one project through "Services", which is in beta. If that causes trouble,
-FastAPI can serve the built frontend itself.
+Vercel hosts the React app and FastAPI in one project through "Services", which is in beta. If that causes trouble,
+FastAPI can serve the built frontend itself. The steps are in [hosting.md](hosting.md).
 
 **Protecting the public demo**
 

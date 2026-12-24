@@ -62,6 +62,7 @@ The dashboard always shows how many rows were set aside, because an invoice that
 | `POST /api/results/{id}/drafts/{draft_id}/approval` | Approve a supplier message. Nothing is sent |
 | `GET /api/audit` | The audit log, newest first. `actor_type` shows only people, the engine or the system |
 | `GET /api/exports/approved`, `GET /api/exports/exceptions` | CSV files |
+| `POST /api/cleanup` | Delete expired workspaces. Only the host's daily job may call it, with a secret |
 
 Money is sent as text, such as `"4130.00"`, because JavaScript numbers are floating point.
 
@@ -108,7 +109,9 @@ account or a copy of the log elsewhere, which is beyond version 1. There is also
 - The file is checked again after unpacking, because a tiny XLSX can unpack to a huge one.
 - A fixed one-minute window counts the requests. Someone could send two minutes' worth around the change of minute,
   which is acceptable here.
-- Behind Vercel, the visitor's address must come from the header that Vercel sets. That is part of Phase 6.
+- On Vercel, the visitor's address comes from a header that Vercel sets and visitors cannot change. Elsewhere that header is
+  ignored, because anyone could send it.
+- All visitors together can start 400 workspaces a day. One sample workspace takes about 0.75 MB, so this fits the free 1 GB.
 
 ## What was tested, and what was not
 

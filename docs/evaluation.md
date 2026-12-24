@@ -2,8 +2,61 @@
 
 This compares the engine's decisions with the simulator's answer key. All data is simulated.
 
-**These are development results.** The engine was tuned on these seeds. The final results will come from unseen seeds in
-Phase 6, and only those belong in the README.
+There are two sets of results:
+
+- **Final results** come from 21 seeds and two layouts that were never used while building the app. Only these belong in the
+  README.
+- **Development results** come from the ten seeds the engine was tuned on.
+
+## Final results
+
+From `evaluation/results/test/`: 21 unseen seeds, 7 layouts and 5,027 simulated invoices. 1,365 of them have a real problem. The
+code was committed first (`31afb6f`) and the final run was done once. Nothing was tuned afterwards.
+
+| | Engine | Baseline |
+|---|---:|---:|
+| Wrongly cleared | 0 | 945 |
+| Value of wrongly cleared invoices | ₹0 | ₹8,79,92,728.86 |
+| Cleared automatically | 68.25% | 73.72% |
+| Sent to a person | 28.41% | 26.28% |
+| Sent to a person without need | 63 | 901 |
+| Order match precision | 100.00% | does not match orders |
+| Order match recall | 98.70% | does not match orders |
+| GSTR-2B match precision | 100.00% | 98.30% |
+| GSTR-2B match recall | 98.58% | 82.07% |
+
+| Exception type | Real cases | Precision | Recall |
+|---|---:|---:|---:|
+| Price mismatch | 231 | 100.00% | 100.00% |
+| Quantity mismatch | 273 | 100.00% | 100.00% |
+| Tax mismatch | 210 | 100.00% | 100.00% |
+| Duplicate invoice | 189 | 100.00% | 100.00% |
+| Missing purchase order | 126 | 100.00% | 100.00% |
+| Missing goods receipt | 105 | 100.00% | 100.00% |
+| Missing from GSTR-2B | 231 | 78.57% | 100.00% |
+| Ambiguous match | 126 | 100.00% | 100.00% |
+
+**Why these are almost the same as in development.** Every seed has the same mix of stories, with different suppliers, items,
+prices and numbers. So the final run shows that the engine did not depend on particular values. It does not show that it
+can handle a kind of mistake that the simulator never makes.
+
+**Column mapping** is where unseen data really made a difference. These are the 117 columns of the two layouts that nobody
+looked at while writing the rules:
+
+| Method | Correct | Left open | Wrong |
+|---|---:|---:|---:|
+| Rules | 44.44% | 64 | 1 |
+| Rules and LLM (`qwen2.5-coder:7b`) | 93.16% | 6 | 2 |
+
+Over all seven layouts (411 columns) it is 84.18% with rules and 98.05% with the LLM. That is flattering, because the rules were
+written for five of them. The two mistakes on unseen layouts:
+
+- NetSuite style: the rules took `Item` in an order file as the line number. It is the item code. The LLM only fills open
+  columns, so it did not correct this.
+- Busy style: the LLM took `Vch Date` as the invoice date. It is the day of booking.
+
+Both were left as they are. Fixing them now would mean tuning on the test data. A person approves every mapping, so neither
+would go through unseen.
 
 ## How to run it
 
@@ -31,6 +84,19 @@ The two LLM measurements need a model. With Ollama running they take about seven
 
 ```bash
 LLM_PROVIDER=ollama LLM_MODEL=qwen2.5-coder:7b make evaluate-llm
+```
+
+This one command repeats the final run, with the LLM part. It takes about six minutes with Ollama running:
+
+```bash
+LLM_PROVIDER=ollama LLM_MODEL=qwen2.5-coder:7b make final
+```
+
+And this one repeats everything except the LLM part, and fails if one row or total differs from the saved files. GitHub runs
+it on every push:
+
+```bash
+make verify-results
 ```
 
 ## What is compared
@@ -103,7 +169,7 @@ From `mapping.json`: the 294 columns of the five development layouts, model `qwe
 | Names used only by the tested layout are hidden | Rules and LLM | 97.96% | 4 | 2 |
 
 **The 100% means little.** The list of names was written while looking at these five layouts. Hiding a layout's own names
-is a fairer test of a system the rules have not seen. The real test is the two held-out layouts in Phase 6.
+is a fairer test of a system the rules have not seen. The real test is the two unseen layouts above.
 
 The rules leave a column open when unsure. The LLM fills most gaps, but it made two mistakes, and both look
 reasonable:
