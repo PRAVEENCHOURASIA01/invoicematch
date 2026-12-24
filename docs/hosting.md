@@ -1,5 +1,7 @@
 # Hosting and checks
 
+Live demo: <https://invoicematch-beige.vercel.app>
+
 All data is simulated. This is not tax advice.
 
 ## What runs where
@@ -21,6 +23,19 @@ The page and the API share one address, so the visitor's cookie works without sp
 3. It updates the database tables with Alembic. Without a database address the build stops, so a broken version never replaces a
    working one.
 4. `backend/server.py` starts the API.
+
+A new version goes live by hand, after the checks on GitHub have passed:
+
+```bash
+vercel deploy --prod
+```
+
+Then five browser tests visit the live site as a new visitor. They cover the sample, own files, the queue by keyboard, two
+separate visitors, and deleting everything:
+
+```bash
+make test-live
+```
 
 ## Settings on Vercel
 
@@ -47,6 +62,9 @@ They are never in Git and never reach the browser.
 
 `.github/workflows/checks.yml` runs five jobs side by side: the simulator, the backend on SQLite and PostgreSQL, the
 evaluation tests, the saved results, and the page in a real browser.
+
+On GitHub the browser tests run two at a time with longer waits, because that machine is slower. They are not repeated after a
+failure, so an unstable test is seen and not hidden.
 
 ## Limits
 
