@@ -18,19 +18,21 @@ const api = (address: string, env: Record<string, string>) => ({
   url: `${address}/openapi.json`,
 })
 
+const onGitHub = Boolean(process.env.CI)
+
 export default defineConfig({
   testDir: 'tests',
   fullyParallel: true,
-  forbidOnly: Boolean(process.env.CI),
-  workers: 4,
-  timeout: 20_000,
-  expect: { timeout: 4_000 },
+  forbidOnly: onGitHub,
+  workers: onGitHub ? 2 : 4,
+  timeout: onGitHub ? 60_000 : 20_000,
+  expect: { timeout: onGitHub ? 15_000 : 4_000 },
   reporter: [['list'], ['html', { open: 'never' }]],
   use: {
     ...devices['Desktop Chrome'],
     viewport: { width: 1360, height: 850 },
     baseURL: WITHOUT_LLM,
-    actionTimeout: 5_000,
+    actionTimeout: onGitHub ? 15_000 : 5_000,
     trace: 'retain-on-failure',
   },
   webServer: [
