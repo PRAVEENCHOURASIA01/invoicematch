@@ -276,7 +276,7 @@ How to run it and what it found: [evaluation.md](evaluation.md).
 
 - Generated files and answers go to separate folders. Only `evaluation/` opens the answers, and only after the
   engine has finished.
-- Development seeds are for tuning. Test seeds are fixed in `evaluation/seeds.toml` and first run in Phase 6. If a test result leads
+- Development seeds are for tuning. Test seeds are fixed in `evaluation/seeds.toml` and were run once at the end. If a test result leads
   to a change in the engine, those seeds are spent and new ones are needed.
 - Two of the seven layouts are held out. The column mapping is built using five layouts and also measured on the two it
   has not seen.
@@ -294,7 +294,7 @@ How to run it and what it found: [evaluation.md](evaluation.md).
 | Mapping accuracy | Columns mapped correctly, with and without the LLM. Wrong columns are counted apart from open ones |
 
 **Known limit:** the same project writes both the errors and the engine that finds them. Good results show that the
-engine does what was designed. They do not show how it would perform on a real company's data. The README will say so.
+engine does what was designed. They do not show how it would perform on a real company's data. The README says so.
 
 ## 9. Deployment
 

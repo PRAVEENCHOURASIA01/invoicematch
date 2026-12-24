@@ -68,7 +68,8 @@ failure, so an unstable test is seen and not hidden.
 
 ## Limits
 
-- The first visit after a quiet time is slower, because the database sleeps after 5 minutes.
+- The first visit after a quiet time is slower, because the database sleeps after 5 minutes. Opening the page and loading the
+  sample took 10 seconds then, and 3.7 seconds right afterwards. Each was measured once.
 - The free database holds 1 GB. Many visitors uploading the largest files on one day could fill it. The demo would then stop
   accepting data, but it would not cost anything.
 - The daily limit is for the whole demo, so one person with many addresses could use it up for a day.
