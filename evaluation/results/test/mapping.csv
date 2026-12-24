@@ -1,0 +1,1645 @@
+layout,kind,header,expected,book,method,suggested,source,verdict
+sap_style,purchase_order,Purchasing Document,po_number,all_names_known,rules,po_number,rules,correct
+sap_style,purchase_order,Item,line_number,all_names_known,rules,line_number,rules,correct
+sap_style,purchase_order,Document Date,po_date,all_names_known,rules,po_date,rules,correct
+sap_style,purchase_order,Plant,,all_names_known,rules,,none,correct
+sap_style,purchase_order,Vendor GSTIN,supplier_gstin,all_names_known,rules,supplier_gstin,rules,correct
+sap_style,purchase_order,Name of Vendor,supplier_name,all_names_known,rules,supplier_name,rules,correct
+sap_style,purchase_order,Material,item_code,all_names_known,rules,item_code,rules,correct
+sap_style,purchase_order,Short Text,description,all_names_known,rules,description,rules,correct
+sap_style,purchase_order,HSN/SAC,hsn,all_names_known,rules,hsn,rules,correct
+sap_style,purchase_order,Order Quantity,quantity,all_names_known,rules,quantity,rules,correct
+sap_style,purchase_order,Order Unit,,all_names_known,rules,,none,correct
+sap_style,purchase_order,Net Price,unit_price,all_names_known,rules,unit_price,rules,correct
+sap_style,purchase_order,Net Order Value,,all_names_known,rules,,none,correct
+sap_style,purchase_order,GST %,gst_rate,all_names_known,rules,gst_rate,rules,correct
+sap_style,purchase_order,Purchasing Document,po_number,all_names_known,rules_and_llm,po_number,rules,correct
+sap_style,purchase_order,Item,line_number,all_names_known,rules_and_llm,line_number,rules,correct
+sap_style,purchase_order,Document Date,po_date,all_names_known,rules_and_llm,po_date,rules,correct
+sap_style,purchase_order,Plant,,all_names_known,rules_and_llm,,none,correct
+sap_style,purchase_order,Vendor GSTIN,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,rules,correct
+sap_style,purchase_order,Name of Vendor,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+sap_style,purchase_order,Material,item_code,all_names_known,rules_and_llm,item_code,rules,correct
+sap_style,purchase_order,Short Text,description,all_names_known,rules_and_llm,description,rules,correct
+sap_style,purchase_order,HSN/SAC,hsn,all_names_known,rules_and_llm,hsn,rules,correct
+sap_style,purchase_order,Order Quantity,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+sap_style,purchase_order,Order Unit,,all_names_known,rules_and_llm,,none,correct
+sap_style,purchase_order,Net Price,unit_price,all_names_known,rules_and_llm,unit_price,rules,correct
+sap_style,purchase_order,Net Order Value,,all_names_known,rules_and_llm,,none,correct
+sap_style,purchase_order,GST %,gst_rate,all_names_known,rules_and_llm,gst_rate,rules,correct
+sap_style,purchase_order,Purchasing Document,po_number,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,purchase_order,Item,line_number,names_of_this_layout_hidden,rules,line_number,rules,correct
+sap_style,purchase_order,Document Date,po_date,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,purchase_order,Plant,,names_of_this_layout_hidden,rules,,none,correct
+sap_style,purchase_order,Vendor GSTIN,supplier_gstin,names_of_this_layout_hidden,rules,supplier_gstin,rules,correct
+sap_style,purchase_order,Name of Vendor,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+sap_style,purchase_order,Material,item_code,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,purchase_order,Short Text,description,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,purchase_order,HSN/SAC,hsn,names_of_this_layout_hidden,rules,hsn,rules,correct
+sap_style,purchase_order,Order Quantity,quantity,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,purchase_order,Order Unit,,names_of_this_layout_hidden,rules,,none,correct
+sap_style,purchase_order,Net Price,unit_price,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,purchase_order,Net Order Value,,names_of_this_layout_hidden,rules,,none,correct
+sap_style,purchase_order,GST %,gst_rate,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,purchase_order,Purchasing Document,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,llm,correct
+sap_style,purchase_order,Item,line_number,names_of_this_layout_hidden,rules_and_llm,line_number,rules,correct
+sap_style,purchase_order,Document Date,po_date,names_of_this_layout_hidden,rules_and_llm,po_date,llm,correct
+sap_style,purchase_order,Plant,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+sap_style,purchase_order,Vendor GSTIN,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,rules,correct
+sap_style,purchase_order,Name of Vendor,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+sap_style,purchase_order,Material,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,llm,correct
+sap_style,purchase_order,Short Text,description,names_of_this_layout_hidden,rules_and_llm,description,llm,correct
+sap_style,purchase_order,HSN/SAC,hsn,names_of_this_layout_hidden,rules_and_llm,hsn,rules,correct
+sap_style,purchase_order,Order Quantity,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,llm,correct
+sap_style,purchase_order,Order Unit,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+sap_style,purchase_order,Net Price,unit_price,names_of_this_layout_hidden,rules_and_llm,unit_price,llm,correct
+sap_style,purchase_order,Net Order Value,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+sap_style,purchase_order,GST %,gst_rate,names_of_this_layout_hidden,rules_and_llm,gst_rate,llm,correct
+sap_style,goods_receipt,Material Document,grn_number,all_names_known,rules,grn_number,rules,correct
+sap_style,goods_receipt,Posting Date,received_on,all_names_known,rules,received_on,rules,correct
+sap_style,goods_receipt,Movement Type,,all_names_known,rules,,none,correct
+sap_style,goods_receipt,Purchase Order,po_number,all_names_known,rules,po_number,rules,correct
+sap_style,goods_receipt,Name of Vendor,supplier_name,all_names_known,rules,supplier_name,rules,correct
+sap_style,goods_receipt,Material,item_code,all_names_known,rules,item_code,rules,correct
+sap_style,goods_receipt,Material Description,description,all_names_known,rules,description,rules,correct
+sap_style,goods_receipt,Qty in Unit of Entry,quantity,all_names_known,rules,quantity,rules,correct
+sap_style,goods_receipt,Unit of Entry,,all_names_known,rules,,none,correct
+sap_style,goods_receipt,Material Document,grn_number,all_names_known,rules_and_llm,grn_number,rules,correct
+sap_style,goods_receipt,Posting Date,received_on,all_names_known,rules_and_llm,received_on,rules,correct
+sap_style,goods_receipt,Movement Type,,all_names_known,rules_and_llm,,none,correct
+sap_style,goods_receipt,Purchase Order,po_number,all_names_known,rules_and_llm,po_number,rules,correct
+sap_style,goods_receipt,Name of Vendor,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+sap_style,goods_receipt,Material,item_code,all_names_known,rules_and_llm,item_code,rules,correct
+sap_style,goods_receipt,Material Description,description,all_names_known,rules_and_llm,description,rules,correct
+sap_style,goods_receipt,Qty in Unit of Entry,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+sap_style,goods_receipt,Unit of Entry,,all_names_known,rules_and_llm,,none,correct
+sap_style,goods_receipt,Material Document,grn_number,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,goods_receipt,Posting Date,received_on,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,goods_receipt,Movement Type,,names_of_this_layout_hidden,rules,,none,correct
+sap_style,goods_receipt,Purchase Order,po_number,names_of_this_layout_hidden,rules,po_number,rules,correct
+sap_style,goods_receipt,Name of Vendor,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+sap_style,goods_receipt,Material,item_code,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,goods_receipt,Material Description,description,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,goods_receipt,Qty in Unit of Entry,quantity,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,goods_receipt,Unit of Entry,,names_of_this_layout_hidden,rules,,none,correct
+sap_style,goods_receipt,Material Document,grn_number,names_of_this_layout_hidden,rules_and_llm,grn_number,llm,correct
+sap_style,goods_receipt,Posting Date,received_on,names_of_this_layout_hidden,rules_and_llm,received_on,llm,correct
+sap_style,goods_receipt,Movement Type,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+sap_style,goods_receipt,Purchase Order,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,rules,correct
+sap_style,goods_receipt,Name of Vendor,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+sap_style,goods_receipt,Material,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,llm,correct
+sap_style,goods_receipt,Material Description,description,names_of_this_layout_hidden,rules_and_llm,description,llm,correct
+sap_style,goods_receipt,Qty in Unit of Entry,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,llm,correct
+sap_style,goods_receipt,Unit of Entry,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+sap_style,invoice,Company Code,,all_names_known,rules,,none,correct
+sap_style,invoice,Invoice Document No.,entry_number,all_names_known,rules,entry_number,rules,correct
+sap_style,invoice,Reference,invoice_number,all_names_known,rules,invoice_number,rules,correct
+sap_style,invoice,Document Date,invoice_date,all_names_known,rules,invoice_date,rules,correct
+sap_style,invoice,Posting Date,,all_names_known,rules,,none,correct
+sap_style,invoice,Vendor GSTIN,supplier_gstin,all_names_known,rules,supplier_gstin,rules,correct
+sap_style,invoice,Name of Vendor,supplier_name,all_names_known,rules,supplier_name,rules,correct
+sap_style,invoice,Purchasing Document,po_number,all_names_known,rules,po_number,rules,correct
+sap_style,invoice,Place of Supply,place_of_supply,all_names_known,rules,place_of_supply,rules,correct
+sap_style,invoice,Material,item_code,all_names_known,rules,item_code,rules,correct
+sap_style,invoice,Short Text,description,all_names_known,rules,description,rules,correct
+sap_style,invoice,HSN/SAC,hsn,all_names_known,rules,hsn,rules,correct
+sap_style,invoice,Quantity,quantity,all_names_known,rules,quantity,rules,correct
+sap_style,invoice,Net Price,unit_price,all_names_known,rules,unit_price,rules,correct
+sap_style,invoice,Tax Base Amount,taxable_value,all_names_known,rules,taxable_value,rules,correct
+sap_style,invoice,GST %,gst_rate,all_names_known,rules,gst_rate,rules,correct
+sap_style,invoice,Integrated GST,igst,all_names_known,rules,igst,rules,correct
+sap_style,invoice,Central GST,cgst,all_names_known,rules,cgst,rules,correct
+sap_style,invoice,State GST,sgst,all_names_known,rules,sgst,rules,correct
+sap_style,invoice,Gross Invoice Amount,invoice_total,all_names_known,rules,invoice_total,rules,correct
+sap_style,invoice,Currency,,all_names_known,rules,,none,correct
+sap_style,invoice,Company Code,,all_names_known,rules_and_llm,,none,correct
+sap_style,invoice,Invoice Document No.,entry_number,all_names_known,rules_and_llm,entry_number,rules,correct
+sap_style,invoice,Reference,invoice_number,all_names_known,rules_and_llm,invoice_number,rules,correct
+sap_style,invoice,Document Date,invoice_date,all_names_known,rules_and_llm,invoice_date,rules,correct
+sap_style,invoice,Posting Date,,all_names_known,rules_and_llm,,none,correct
+sap_style,invoice,Vendor GSTIN,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,rules,correct
+sap_style,invoice,Name of Vendor,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+sap_style,invoice,Purchasing Document,po_number,all_names_known,rules_and_llm,po_number,rules,correct
+sap_style,invoice,Place of Supply,place_of_supply,all_names_known,rules_and_llm,place_of_supply,rules,correct
+sap_style,invoice,Material,item_code,all_names_known,rules_and_llm,item_code,rules,correct
+sap_style,invoice,Short Text,description,all_names_known,rules_and_llm,description,rules,correct
+sap_style,invoice,HSN/SAC,hsn,all_names_known,rules_and_llm,hsn,rules,correct
+sap_style,invoice,Quantity,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+sap_style,invoice,Net Price,unit_price,all_names_known,rules_and_llm,unit_price,rules,correct
+sap_style,invoice,Tax Base Amount,taxable_value,all_names_known,rules_and_llm,taxable_value,rules,correct
+sap_style,invoice,GST %,gst_rate,all_names_known,rules_and_llm,gst_rate,rules,correct
+sap_style,invoice,Integrated GST,igst,all_names_known,rules_and_llm,igst,rules,correct
+sap_style,invoice,Central GST,cgst,all_names_known,rules_and_llm,cgst,rules,correct
+sap_style,invoice,State GST,sgst,all_names_known,rules_and_llm,sgst,rules,correct
+sap_style,invoice,Gross Invoice Amount,invoice_total,all_names_known,rules_and_llm,invoice_total,rules,correct
+sap_style,invoice,Currency,,all_names_known,rules_and_llm,,none,correct
+sap_style,invoice,Company Code,,names_of_this_layout_hidden,rules,,none,correct
+sap_style,invoice,Invoice Document No.,entry_number,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,invoice,Reference,invoice_number,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,invoice,Document Date,invoice_date,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,invoice,Posting Date,,names_of_this_layout_hidden,rules,,none,correct
+sap_style,invoice,Vendor GSTIN,supplier_gstin,names_of_this_layout_hidden,rules,supplier_gstin,rules,correct
+sap_style,invoice,Name of Vendor,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+sap_style,invoice,Purchasing Document,po_number,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,invoice,Place of Supply,place_of_supply,names_of_this_layout_hidden,rules,place_of_supply,rules,correct
+sap_style,invoice,Material,item_code,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,invoice,Short Text,description,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,invoice,HSN/SAC,hsn,names_of_this_layout_hidden,rules,hsn,rules,correct
+sap_style,invoice,Quantity,quantity,names_of_this_layout_hidden,rules,quantity,rules,correct
+sap_style,invoice,Net Price,unit_price,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,invoice,Tax Base Amount,taxable_value,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,invoice,GST %,gst_rate,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,invoice,Integrated GST,igst,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,invoice,Central GST,cgst,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,invoice,State GST,sgst,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,invoice,Gross Invoice Amount,invoice_total,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,invoice,Currency,,names_of_this_layout_hidden,rules,,none,correct
+sap_style,invoice,Company Code,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+sap_style,invoice,Invoice Document No.,entry_number,names_of_this_layout_hidden,rules_and_llm,invoice_number,llm,wrong
+sap_style,invoice,Reference,invoice_number,names_of_this_layout_hidden,rules_and_llm,,none,left_open
+sap_style,invoice,Document Date,invoice_date,names_of_this_layout_hidden,rules_and_llm,invoice_date,llm,correct
+sap_style,invoice,Posting Date,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+sap_style,invoice,Vendor GSTIN,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,rules,correct
+sap_style,invoice,Name of Vendor,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+sap_style,invoice,Purchasing Document,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,llm,correct
+sap_style,invoice,Place of Supply,place_of_supply,names_of_this_layout_hidden,rules_and_llm,place_of_supply,rules,correct
+sap_style,invoice,Material,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,llm,correct
+sap_style,invoice,Short Text,description,names_of_this_layout_hidden,rules_and_llm,description,llm,correct
+sap_style,invoice,HSN/SAC,hsn,names_of_this_layout_hidden,rules_and_llm,hsn,rules,correct
+sap_style,invoice,Quantity,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,rules,correct
+sap_style,invoice,Net Price,unit_price,names_of_this_layout_hidden,rules_and_llm,unit_price,llm,correct
+sap_style,invoice,Tax Base Amount,taxable_value,names_of_this_layout_hidden,rules_and_llm,taxable_value,llm,correct
+sap_style,invoice,GST %,gst_rate,names_of_this_layout_hidden,rules_and_llm,gst_rate,llm,correct
+sap_style,invoice,Integrated GST,igst,names_of_this_layout_hidden,rules_and_llm,igst,llm,correct
+sap_style,invoice,Central GST,cgst,names_of_this_layout_hidden,rules_and_llm,cgst,llm,correct
+sap_style,invoice,State GST,sgst,names_of_this_layout_hidden,rules_and_llm,sgst,llm,correct
+sap_style,invoice,Gross Invoice Amount,invoice_total,names_of_this_layout_hidden,rules_and_llm,invoice_total,llm,correct
+sap_style,invoice,Currency,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+sap_style,gstr2b,Tax Period,return_period,all_names_known,rules,return_period,rules,correct
+sap_style,gstr2b,Vendor GSTIN,supplier_gstin,all_names_known,rules,supplier_gstin,rules,correct
+sap_style,gstr2b,Name of Vendor,supplier_name,all_names_known,rules,supplier_name,rules,correct
+sap_style,gstr2b,Doc. Type,document_type,all_names_known,rules,document_type,rules,correct
+sap_style,gstr2b,Reference,invoice_number,all_names_known,rules,invoice_number,rules,correct
+sap_style,gstr2b,Document Date,invoice_date,all_names_known,rules,invoice_date,rules,correct
+sap_style,gstr2b,Place of Supply,place_of_supply,all_names_known,rules,place_of_supply,rules,correct
+sap_style,gstr2b,Reverse Charge,reverse_charge,all_names_known,rules,reverse_charge,rules,correct
+sap_style,gstr2b,Tax Base Amount,taxable_value,all_names_known,rules,taxable_value,rules,correct
+sap_style,gstr2b,Integrated GST,igst,all_names_known,rules,igst,rules,correct
+sap_style,gstr2b,Central GST,cgst,all_names_known,rules,cgst,rules,correct
+sap_style,gstr2b,State GST,sgst,all_names_known,rules,sgst,rules,correct
+sap_style,gstr2b,Cess,cess,all_names_known,rules,cess,rules,correct
+sap_style,gstr2b,Gross Invoice Amount,invoice_total,all_names_known,rules,invoice_total,rules,correct
+sap_style,gstr2b,Filing Date,filed_on,all_names_known,rules,filed_on,rules,correct
+sap_style,gstr2b,ITC Available,itc_available,all_names_known,rules,itc_available,rules,correct
+sap_style,gstr2b,ITC Reason,itc_reason,all_names_known,rules,itc_reason,rules,correct
+sap_style,gstr2b,Tax Period,return_period,all_names_known,rules_and_llm,return_period,rules,correct
+sap_style,gstr2b,Vendor GSTIN,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,rules,correct
+sap_style,gstr2b,Name of Vendor,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+sap_style,gstr2b,Doc. Type,document_type,all_names_known,rules_and_llm,document_type,rules,correct
+sap_style,gstr2b,Reference,invoice_number,all_names_known,rules_and_llm,invoice_number,rules,correct
+sap_style,gstr2b,Document Date,invoice_date,all_names_known,rules_and_llm,invoice_date,rules,correct
+sap_style,gstr2b,Place of Supply,place_of_supply,all_names_known,rules_and_llm,place_of_supply,rules,correct
+sap_style,gstr2b,Reverse Charge,reverse_charge,all_names_known,rules_and_llm,reverse_charge,rules,correct
+sap_style,gstr2b,Tax Base Amount,taxable_value,all_names_known,rules_and_llm,taxable_value,rules,correct
+sap_style,gstr2b,Integrated GST,igst,all_names_known,rules_and_llm,igst,rules,correct
+sap_style,gstr2b,Central GST,cgst,all_names_known,rules_and_llm,cgst,rules,correct
+sap_style,gstr2b,State GST,sgst,all_names_known,rules_and_llm,sgst,rules,correct
+sap_style,gstr2b,Cess,cess,all_names_known,rules_and_llm,cess,rules,correct
+sap_style,gstr2b,Gross Invoice Amount,invoice_total,all_names_known,rules_and_llm,invoice_total,rules,correct
+sap_style,gstr2b,Filing Date,filed_on,all_names_known,rules_and_llm,filed_on,rules,correct
+sap_style,gstr2b,ITC Available,itc_available,all_names_known,rules_and_llm,itc_available,rules,correct
+sap_style,gstr2b,ITC Reason,itc_reason,all_names_known,rules_and_llm,itc_reason,rules,correct
+sap_style,gstr2b,Tax Period,return_period,names_of_this_layout_hidden,rules,return_period,rules,correct
+sap_style,gstr2b,Vendor GSTIN,supplier_gstin,names_of_this_layout_hidden,rules,supplier_gstin,rules,correct
+sap_style,gstr2b,Name of Vendor,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+sap_style,gstr2b,Doc. Type,document_type,names_of_this_layout_hidden,rules,document_type,rules,correct
+sap_style,gstr2b,Reference,invoice_number,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,gstr2b,Document Date,invoice_date,names_of_this_layout_hidden,rules,invoice_date,rules,correct
+sap_style,gstr2b,Place of Supply,place_of_supply,names_of_this_layout_hidden,rules,place_of_supply,rules,correct
+sap_style,gstr2b,Reverse Charge,reverse_charge,names_of_this_layout_hidden,rules,reverse_charge,rules,correct
+sap_style,gstr2b,Tax Base Amount,taxable_value,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,gstr2b,Integrated GST,igst,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,gstr2b,Central GST,cgst,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,gstr2b,State GST,sgst,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,gstr2b,Cess,cess,names_of_this_layout_hidden,rules,cess,rules,correct
+sap_style,gstr2b,Gross Invoice Amount,invoice_total,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,gstr2b,Filing Date,filed_on,names_of_this_layout_hidden,rules,filed_on,rules,correct
+sap_style,gstr2b,ITC Available,itc_available,names_of_this_layout_hidden,rules,,none,left_open
+sap_style,gstr2b,ITC Reason,itc_reason,names_of_this_layout_hidden,rules,itc_reason,rules,correct
+sap_style,gstr2b,Tax Period,return_period,names_of_this_layout_hidden,rules_and_llm,return_period,rules,correct
+sap_style,gstr2b,Vendor GSTIN,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,rules,correct
+sap_style,gstr2b,Name of Vendor,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+sap_style,gstr2b,Doc. Type,document_type,names_of_this_layout_hidden,rules_and_llm,document_type,rules,correct
+sap_style,gstr2b,Reference,invoice_number,names_of_this_layout_hidden,rules_and_llm,invoice_number,llm,correct
+sap_style,gstr2b,Document Date,invoice_date,names_of_this_layout_hidden,rules_and_llm,invoice_date,rules,correct
+sap_style,gstr2b,Place of Supply,place_of_supply,names_of_this_layout_hidden,rules_and_llm,place_of_supply,rules,correct
+sap_style,gstr2b,Reverse Charge,reverse_charge,names_of_this_layout_hidden,rules_and_llm,reverse_charge,rules,correct
+sap_style,gstr2b,Tax Base Amount,taxable_value,names_of_this_layout_hidden,rules_and_llm,taxable_value,llm,correct
+sap_style,gstr2b,Integrated GST,igst,names_of_this_layout_hidden,rules_and_llm,igst,llm,correct
+sap_style,gstr2b,Central GST,cgst,names_of_this_layout_hidden,rules_and_llm,cgst,llm,correct
+sap_style,gstr2b,State GST,sgst,names_of_this_layout_hidden,rules_and_llm,sgst,llm,correct
+sap_style,gstr2b,Cess,cess,names_of_this_layout_hidden,rules_and_llm,cess,rules,correct
+sap_style,gstr2b,Gross Invoice Amount,invoice_total,names_of_this_layout_hidden,rules_and_llm,invoice_total,llm,correct
+sap_style,gstr2b,Filing Date,filed_on,names_of_this_layout_hidden,rules_and_llm,filed_on,rules,correct
+sap_style,gstr2b,ITC Available,itc_available,names_of_this_layout_hidden,rules_and_llm,itc_available,llm,correct
+sap_style,gstr2b,ITC Reason,itc_reason,names_of_this_layout_hidden,rules_and_llm,itc_reason,rules,correct
+tally_style,purchase_order,Order No.,po_number,all_names_known,rules,po_number,rules,correct
+tally_style,purchase_order,Dated,po_date,all_names_known,rules,po_date,rules,correct
+tally_style,purchase_order,Party's Name,supplier_name,all_names_known,rules,supplier_name,rules,correct
+tally_style,purchase_order,GSTIN/UIN,supplier_gstin,all_names_known,rules,supplier_gstin,rules,correct
+tally_style,purchase_order,Sl No.,line_number,all_names_known,rules,line_number,rules,correct
+tally_style,purchase_order,Part No.,item_code,all_names_known,rules,item_code,rules,correct
+tally_style,purchase_order,Name of Item,description,all_names_known,rules,description,rules,correct
+tally_style,purchase_order,HSN/SAC,hsn,all_names_known,rules,hsn,rules,correct
+tally_style,purchase_order,Ordered Qty,quantity,all_names_known,rules,quantity,rules,correct
+tally_style,purchase_order,per,,all_names_known,rules,,none,correct
+tally_style,purchase_order,Rate,unit_price,all_names_known,rules,unit_price,rules,correct
+tally_style,purchase_order,GST Rate,gst_rate,all_names_known,rules,gst_rate,rules,correct
+tally_style,purchase_order,Order No.,po_number,all_names_known,rules_and_llm,po_number,rules,correct
+tally_style,purchase_order,Dated,po_date,all_names_known,rules_and_llm,po_date,rules,correct
+tally_style,purchase_order,Party's Name,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+tally_style,purchase_order,GSTIN/UIN,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,rules,correct
+tally_style,purchase_order,Sl No.,line_number,all_names_known,rules_and_llm,line_number,rules,correct
+tally_style,purchase_order,Part No.,item_code,all_names_known,rules_and_llm,item_code,rules,correct
+tally_style,purchase_order,Name of Item,description,all_names_known,rules_and_llm,description,rules,correct
+tally_style,purchase_order,HSN/SAC,hsn,all_names_known,rules_and_llm,hsn,rules,correct
+tally_style,purchase_order,Ordered Qty,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+tally_style,purchase_order,per,,all_names_known,rules_and_llm,,none,correct
+tally_style,purchase_order,Rate,unit_price,all_names_known,rules_and_llm,unit_price,rules,correct
+tally_style,purchase_order,GST Rate,gst_rate,all_names_known,rules_and_llm,gst_rate,rules,correct
+tally_style,purchase_order,Order No.,po_number,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,purchase_order,Dated,po_date,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,purchase_order,Party's Name,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+tally_style,purchase_order,GSTIN/UIN,supplier_gstin,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,purchase_order,Sl No.,line_number,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,purchase_order,Part No.,item_code,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,purchase_order,Name of Item,description,names_of_this_layout_hidden,rules,description,rules,correct
+tally_style,purchase_order,HSN/SAC,hsn,names_of_this_layout_hidden,rules,hsn,rules,correct
+tally_style,purchase_order,Ordered Qty,quantity,names_of_this_layout_hidden,rules,quantity,rules,correct
+tally_style,purchase_order,per,,names_of_this_layout_hidden,rules,,none,correct
+tally_style,purchase_order,Rate,unit_price,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,purchase_order,GST Rate,gst_rate,names_of_this_layout_hidden,rules,gst_rate,rules,correct
+tally_style,purchase_order,Order No.,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,llm,correct
+tally_style,purchase_order,Dated,po_date,names_of_this_layout_hidden,rules_and_llm,po_date,llm,correct
+tally_style,purchase_order,Party's Name,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+tally_style,purchase_order,GSTIN/UIN,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,llm,correct
+tally_style,purchase_order,Sl No.,line_number,names_of_this_layout_hidden,rules_and_llm,line_number,llm,correct
+tally_style,purchase_order,Part No.,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,llm,correct
+tally_style,purchase_order,Name of Item,description,names_of_this_layout_hidden,rules_and_llm,description,rules,correct
+tally_style,purchase_order,HSN/SAC,hsn,names_of_this_layout_hidden,rules_and_llm,hsn,rules,correct
+tally_style,purchase_order,Ordered Qty,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,rules,correct
+tally_style,purchase_order,per,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+tally_style,purchase_order,Rate,unit_price,names_of_this_layout_hidden,rules_and_llm,unit_price,llm,correct
+tally_style,purchase_order,GST Rate,gst_rate,names_of_this_layout_hidden,rules_and_llm,gst_rate,rules,correct
+tally_style,goods_receipt,Receipt Note No.,grn_number,all_names_known,rules,grn_number,rules,correct
+tally_style,goods_receipt,Dated,received_on,all_names_known,rules,received_on,rules,correct
+tally_style,goods_receipt,Order No(s).,po_number,all_names_known,rules,po_number,rules,correct
+tally_style,goods_receipt,Party's Name,supplier_name,all_names_known,rules,supplier_name,rules,correct
+tally_style,goods_receipt,Part No.,item_code,all_names_known,rules,item_code,rules,correct
+tally_style,goods_receipt,Name of Item,description,all_names_known,rules,description,rules,correct
+tally_style,goods_receipt,Received Qty,quantity,all_names_known,rules,quantity,rules,correct
+tally_style,goods_receipt,Godown,,all_names_known,rules,,none,correct
+tally_style,goods_receipt,Receipt Note No.,grn_number,all_names_known,rules_and_llm,grn_number,rules,correct
+tally_style,goods_receipt,Dated,received_on,all_names_known,rules_and_llm,received_on,rules,correct
+tally_style,goods_receipt,Order No(s).,po_number,all_names_known,rules_and_llm,po_number,rules,correct
+tally_style,goods_receipt,Party's Name,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+tally_style,goods_receipt,Part No.,item_code,all_names_known,rules_and_llm,item_code,rules,correct
+tally_style,goods_receipt,Name of Item,description,all_names_known,rules_and_llm,description,rules,correct
+tally_style,goods_receipt,Received Qty,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+tally_style,goods_receipt,Godown,,all_names_known,rules_and_llm,,none,correct
+tally_style,goods_receipt,Receipt Note No.,grn_number,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,goods_receipt,Dated,received_on,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,goods_receipt,Order No(s).,po_number,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,goods_receipt,Party's Name,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+tally_style,goods_receipt,Part No.,item_code,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,goods_receipt,Name of Item,description,names_of_this_layout_hidden,rules,description,rules,correct
+tally_style,goods_receipt,Received Qty,quantity,names_of_this_layout_hidden,rules,quantity,rules,correct
+tally_style,goods_receipt,Godown,,names_of_this_layout_hidden,rules,,none,correct
+tally_style,goods_receipt,Receipt Note No.,grn_number,names_of_this_layout_hidden,rules_and_llm,grn_number,llm,correct
+tally_style,goods_receipt,Dated,received_on,names_of_this_layout_hidden,rules_and_llm,received_on,llm,correct
+tally_style,goods_receipt,Order No(s).,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,llm,correct
+tally_style,goods_receipt,Party's Name,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+tally_style,goods_receipt,Part No.,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,llm,correct
+tally_style,goods_receipt,Name of Item,description,names_of_this_layout_hidden,rules_and_llm,description,rules,correct
+tally_style,goods_receipt,Received Qty,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,rules,correct
+tally_style,goods_receipt,Godown,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+tally_style,invoice,Voucher No.,entry_number,all_names_known,rules,entry_number,rules,correct
+tally_style,invoice,Voucher Date,,all_names_known,rules,,none,correct
+tally_style,invoice,Supplier Invoice No.,invoice_number,all_names_known,rules,invoice_number,rules,correct
+tally_style,invoice,Supplier Invoice Date,invoice_date,all_names_known,rules,invoice_date,rules,correct
+tally_style,invoice,Party's Name,supplier_name,all_names_known,rules,supplier_name,rules,correct
+tally_style,invoice,GSTIN/UIN,supplier_gstin,all_names_known,rules,supplier_gstin,rules,correct
+tally_style,invoice,Order No(s).,po_number,all_names_known,rules,po_number,rules,correct
+tally_style,invoice,Place of Supply,place_of_supply,all_names_known,rules,place_of_supply,rules,correct
+tally_style,invoice,Part No.,item_code,all_names_known,rules,item_code,rules,correct
+tally_style,invoice,Name of Item,description,all_names_known,rules,description,rules,correct
+tally_style,invoice,HSN/SAC,hsn,all_names_known,rules,hsn,rules,correct
+tally_style,invoice,Billed Qty,quantity,all_names_known,rules,quantity,rules,correct
+tally_style,invoice,per,,all_names_known,rules,,none,correct
+tally_style,invoice,Rate,unit_price,all_names_known,rules,unit_price,rules,correct
+tally_style,invoice,Assessable Value,taxable_value,all_names_known,rules,taxable_value,rules,correct
+tally_style,invoice,GST Rate,gst_rate,all_names_known,rules,gst_rate,rules,correct
+tally_style,invoice,IGST,igst,all_names_known,rules,igst,rules,correct
+tally_style,invoice,CGST,cgst,all_names_known,rules,cgst,rules,correct
+tally_style,invoice,SGST/UTGST,sgst,all_names_known,rules,sgst,rules,correct
+tally_style,invoice,Gross Total,invoice_total,all_names_known,rules,invoice_total,rules,correct
+tally_style,invoice,Voucher No.,entry_number,all_names_known,rules_and_llm,entry_number,rules,correct
+tally_style,invoice,Voucher Date,,all_names_known,rules_and_llm,,none,correct
+tally_style,invoice,Supplier Invoice No.,invoice_number,all_names_known,rules_and_llm,invoice_number,rules,correct
+tally_style,invoice,Supplier Invoice Date,invoice_date,all_names_known,rules_and_llm,invoice_date,rules,correct
+tally_style,invoice,Party's Name,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+tally_style,invoice,GSTIN/UIN,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,rules,correct
+tally_style,invoice,Order No(s).,po_number,all_names_known,rules_and_llm,po_number,rules,correct
+tally_style,invoice,Place of Supply,place_of_supply,all_names_known,rules_and_llm,place_of_supply,rules,correct
+tally_style,invoice,Part No.,item_code,all_names_known,rules_and_llm,item_code,rules,correct
+tally_style,invoice,Name of Item,description,all_names_known,rules_and_llm,description,rules,correct
+tally_style,invoice,HSN/SAC,hsn,all_names_known,rules_and_llm,hsn,rules,correct
+tally_style,invoice,Billed Qty,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+tally_style,invoice,per,,all_names_known,rules_and_llm,,none,correct
+tally_style,invoice,Rate,unit_price,all_names_known,rules_and_llm,unit_price,rules,correct
+tally_style,invoice,Assessable Value,taxable_value,all_names_known,rules_and_llm,taxable_value,rules,correct
+tally_style,invoice,GST Rate,gst_rate,all_names_known,rules_and_llm,gst_rate,rules,correct
+tally_style,invoice,IGST,igst,all_names_known,rules_and_llm,igst,rules,correct
+tally_style,invoice,CGST,cgst,all_names_known,rules_and_llm,cgst,rules,correct
+tally_style,invoice,SGST/UTGST,sgst,all_names_known,rules_and_llm,sgst,rules,correct
+tally_style,invoice,Gross Total,invoice_total,all_names_known,rules_and_llm,invoice_total,rules,correct
+tally_style,invoice,Voucher No.,entry_number,names_of_this_layout_hidden,rules,entry_number,rules,correct
+tally_style,invoice,Voucher Date,,names_of_this_layout_hidden,rules,,none,correct
+tally_style,invoice,Supplier Invoice No.,invoice_number,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,invoice,Supplier Invoice Date,invoice_date,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,invoice,Party's Name,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+tally_style,invoice,GSTIN/UIN,supplier_gstin,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,invoice,Order No(s).,po_number,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,invoice,Place of Supply,place_of_supply,names_of_this_layout_hidden,rules,place_of_supply,rules,correct
+tally_style,invoice,Part No.,item_code,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,invoice,Name of Item,description,names_of_this_layout_hidden,rules,description,rules,correct
+tally_style,invoice,HSN/SAC,hsn,names_of_this_layout_hidden,rules,hsn,rules,correct
+tally_style,invoice,Billed Qty,quantity,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,invoice,per,,names_of_this_layout_hidden,rules,,none,correct
+tally_style,invoice,Rate,unit_price,names_of_this_layout_hidden,rules,unit_price,rules,correct
+tally_style,invoice,Assessable Value,taxable_value,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,invoice,GST Rate,gst_rate,names_of_this_layout_hidden,rules,gst_rate,rules,correct
+tally_style,invoice,IGST,igst,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,invoice,CGST,cgst,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,invoice,SGST/UTGST,sgst,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,invoice,Gross Total,invoice_total,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,invoice,Voucher No.,entry_number,names_of_this_layout_hidden,rules_and_llm,entry_number,rules,correct
+tally_style,invoice,Voucher Date,,names_of_this_layout_hidden,rules_and_llm,invoice_date,llm,wrong
+tally_style,invoice,Supplier Invoice No.,invoice_number,names_of_this_layout_hidden,rules_and_llm,invoice_number,llm,correct
+tally_style,invoice,Supplier Invoice Date,invoice_date,names_of_this_layout_hidden,rules_and_llm,,none,left_open
+tally_style,invoice,Party's Name,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+tally_style,invoice,GSTIN/UIN,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,llm,correct
+tally_style,invoice,Order No(s).,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,llm,correct
+tally_style,invoice,Place of Supply,place_of_supply,names_of_this_layout_hidden,rules_and_llm,place_of_supply,rules,correct
+tally_style,invoice,Part No.,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,llm,correct
+tally_style,invoice,Name of Item,description,names_of_this_layout_hidden,rules_and_llm,description,rules,correct
+tally_style,invoice,HSN/SAC,hsn,names_of_this_layout_hidden,rules_and_llm,hsn,rules,correct
+tally_style,invoice,Billed Qty,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,llm,correct
+tally_style,invoice,per,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+tally_style,invoice,Rate,unit_price,names_of_this_layout_hidden,rules_and_llm,unit_price,rules,correct
+tally_style,invoice,Assessable Value,taxable_value,names_of_this_layout_hidden,rules_and_llm,taxable_value,llm,correct
+tally_style,invoice,GST Rate,gst_rate,names_of_this_layout_hidden,rules_and_llm,gst_rate,rules,correct
+tally_style,invoice,IGST,igst,names_of_this_layout_hidden,rules_and_llm,igst,llm,correct
+tally_style,invoice,CGST,cgst,names_of_this_layout_hidden,rules_and_llm,cgst,llm,correct
+tally_style,invoice,SGST/UTGST,sgst,names_of_this_layout_hidden,rules_and_llm,sgst,llm,correct
+tally_style,invoice,Gross Total,invoice_total,names_of_this_layout_hidden,rules_and_llm,invoice_total,llm,correct
+tally_style,gstr2b,Return Period,return_period,all_names_known,rules,return_period,rules,correct
+tally_style,gstr2b,Party GSTIN/UIN,supplier_gstin,all_names_known,rules,supplier_gstin,rules,correct
+tally_style,gstr2b,Party Name,supplier_name,all_names_known,rules,supplier_name,rules,correct
+tally_style,gstr2b,Doc Type,document_type,all_names_known,rules,document_type,rules,correct
+tally_style,gstr2b,Doc No.,invoice_number,all_names_known,rules,invoice_number,rules,correct
+tally_style,gstr2b,Doc Date,invoice_date,all_names_known,rules,invoice_date,rules,correct
+tally_style,gstr2b,Place of Supply,place_of_supply,all_names_known,rules,place_of_supply,rules,correct
+tally_style,gstr2b,Reverse Charge,reverse_charge,all_names_known,rules,reverse_charge,rules,correct
+tally_style,gstr2b,Taxable Amount,taxable_value,all_names_known,rules,taxable_value,rules,correct
+tally_style,gstr2b,IGST,igst,all_names_known,rules,igst,rules,correct
+tally_style,gstr2b,CGST,cgst,all_names_known,rules,cgst,rules,correct
+tally_style,gstr2b,SGST/UTGST,sgst,all_names_known,rules,sgst,rules,correct
+tally_style,gstr2b,Cess,cess,all_names_known,rules,cess,rules,correct
+tally_style,gstr2b,Invoice Amount,invoice_total,all_names_known,rules,invoice_total,rules,correct
+tally_style,gstr2b,Date of Filing,filed_on,all_names_known,rules,filed_on,rules,correct
+tally_style,gstr2b,ITC Eligible,itc_available,all_names_known,rules,itc_available,rules,correct
+tally_style,gstr2b,Reason,itc_reason,all_names_known,rules,itc_reason,rules,correct
+tally_style,gstr2b,Return Period,return_period,all_names_known,rules_and_llm,return_period,rules,correct
+tally_style,gstr2b,Party GSTIN/UIN,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,rules,correct
+tally_style,gstr2b,Party Name,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+tally_style,gstr2b,Doc Type,document_type,all_names_known,rules_and_llm,document_type,rules,correct
+tally_style,gstr2b,Doc No.,invoice_number,all_names_known,rules_and_llm,invoice_number,rules,correct
+tally_style,gstr2b,Doc Date,invoice_date,all_names_known,rules_and_llm,invoice_date,rules,correct
+tally_style,gstr2b,Place of Supply,place_of_supply,all_names_known,rules_and_llm,place_of_supply,rules,correct
+tally_style,gstr2b,Reverse Charge,reverse_charge,all_names_known,rules_and_llm,reverse_charge,rules,correct
+tally_style,gstr2b,Taxable Amount,taxable_value,all_names_known,rules_and_llm,taxable_value,rules,correct
+tally_style,gstr2b,IGST,igst,all_names_known,rules_and_llm,igst,rules,correct
+tally_style,gstr2b,CGST,cgst,all_names_known,rules_and_llm,cgst,rules,correct
+tally_style,gstr2b,SGST/UTGST,sgst,all_names_known,rules_and_llm,sgst,rules,correct
+tally_style,gstr2b,Cess,cess,all_names_known,rules_and_llm,cess,rules,correct
+tally_style,gstr2b,Invoice Amount,invoice_total,all_names_known,rules_and_llm,invoice_total,rules,correct
+tally_style,gstr2b,Date of Filing,filed_on,all_names_known,rules_and_llm,filed_on,rules,correct
+tally_style,gstr2b,ITC Eligible,itc_available,all_names_known,rules_and_llm,itc_available,rules,correct
+tally_style,gstr2b,Reason,itc_reason,all_names_known,rules_and_llm,itc_reason,rules,correct
+tally_style,gstr2b,Return Period,return_period,names_of_this_layout_hidden,rules,return_period,rules,correct
+tally_style,gstr2b,Party GSTIN/UIN,supplier_gstin,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,gstr2b,Party Name,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+tally_style,gstr2b,Doc Type,document_type,names_of_this_layout_hidden,rules,document_type,rules,correct
+tally_style,gstr2b,Doc No.,invoice_number,names_of_this_layout_hidden,rules,invoice_number,rules,correct
+tally_style,gstr2b,Doc Date,invoice_date,names_of_this_layout_hidden,rules,invoice_date,rules,correct
+tally_style,gstr2b,Place of Supply,place_of_supply,names_of_this_layout_hidden,rules,place_of_supply,rules,correct
+tally_style,gstr2b,Reverse Charge,reverse_charge,names_of_this_layout_hidden,rules,reverse_charge,rules,correct
+tally_style,gstr2b,Taxable Amount,taxable_value,names_of_this_layout_hidden,rules,taxable_value,rules,correct
+tally_style,gstr2b,IGST,igst,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,gstr2b,CGST,cgst,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,gstr2b,SGST/UTGST,sgst,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,gstr2b,Cess,cess,names_of_this_layout_hidden,rules,cess,rules,correct
+tally_style,gstr2b,Invoice Amount,invoice_total,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,gstr2b,Date of Filing,filed_on,names_of_this_layout_hidden,rules,filed_on,rules,correct
+tally_style,gstr2b,ITC Eligible,itc_available,names_of_this_layout_hidden,rules,,none,left_open
+tally_style,gstr2b,Reason,itc_reason,names_of_this_layout_hidden,rules,itc_reason,rules,correct
+tally_style,gstr2b,Return Period,return_period,names_of_this_layout_hidden,rules_and_llm,return_period,rules,correct
+tally_style,gstr2b,Party GSTIN/UIN,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,llm,correct
+tally_style,gstr2b,Party Name,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+tally_style,gstr2b,Doc Type,document_type,names_of_this_layout_hidden,rules_and_llm,document_type,rules,correct
+tally_style,gstr2b,Doc No.,invoice_number,names_of_this_layout_hidden,rules_and_llm,invoice_number,rules,correct
+tally_style,gstr2b,Doc Date,invoice_date,names_of_this_layout_hidden,rules_and_llm,invoice_date,rules,correct
+tally_style,gstr2b,Place of Supply,place_of_supply,names_of_this_layout_hidden,rules_and_llm,place_of_supply,rules,correct
+tally_style,gstr2b,Reverse Charge,reverse_charge,names_of_this_layout_hidden,rules_and_llm,reverse_charge,rules,correct
+tally_style,gstr2b,Taxable Amount,taxable_value,names_of_this_layout_hidden,rules_and_llm,taxable_value,rules,correct
+tally_style,gstr2b,IGST,igst,names_of_this_layout_hidden,rules_and_llm,igst,llm,correct
+tally_style,gstr2b,CGST,cgst,names_of_this_layout_hidden,rules_and_llm,cgst,llm,correct
+tally_style,gstr2b,SGST/UTGST,sgst,names_of_this_layout_hidden,rules_and_llm,sgst,llm,correct
+tally_style,gstr2b,Cess,cess,names_of_this_layout_hidden,rules_and_llm,cess,rules,correct
+tally_style,gstr2b,Invoice Amount,invoice_total,names_of_this_layout_hidden,rules_and_llm,invoice_total,llm,correct
+tally_style,gstr2b,Date of Filing,filed_on,names_of_this_layout_hidden,rules_and_llm,filed_on,rules,correct
+tally_style,gstr2b,ITC Eligible,itc_available,names_of_this_layout_hidden,rules_and_llm,itc_available,llm,correct
+tally_style,gstr2b,Reason,itc_reason,names_of_this_layout_hidden,rules_and_llm,itc_reason,rules,correct
+zoho_style,purchase_order,Purchase Order Date,po_date,all_names_known,rules,po_date,rules,correct
+zoho_style,purchase_order,Purchase Order Number,po_number,all_names_known,rules,po_number,rules,correct
+zoho_style,purchase_order,Purchase Order Status,,all_names_known,rules,,none,correct
+zoho_style,purchase_order,Vendor Name,supplier_name,all_names_known,rules,supplier_name,rules,correct
+zoho_style,purchase_order,GST Identification Number (GSTIN),supplier_gstin,all_names_known,rules,supplier_gstin,rules,correct
+zoho_style,purchase_order,Line Item,line_number,all_names_known,rules,line_number,rules,correct
+zoho_style,purchase_order,SKU,item_code,all_names_known,rules,item_code,rules,correct
+zoho_style,purchase_order,Item Name,description,all_names_known,rules,description,rules,correct
+zoho_style,purchase_order,HSN/SAC,hsn,all_names_known,rules,hsn,rules,correct
+zoho_style,purchase_order,QuantityOrdered,quantity,all_names_known,rules,quantity,rules,correct
+zoho_style,purchase_order,Usage unit,,all_names_known,rules,,none,correct
+zoho_style,purchase_order,Item Price,unit_price,all_names_known,rules,unit_price,rules,correct
+zoho_style,purchase_order,Item Tax %,gst_rate,all_names_known,rules,gst_rate,rules,correct
+zoho_style,purchase_order,Item Total,,all_names_known,rules,,none,correct
+zoho_style,purchase_order,Purchase Order Date,po_date,all_names_known,rules_and_llm,po_date,rules,correct
+zoho_style,purchase_order,Purchase Order Number,po_number,all_names_known,rules_and_llm,po_number,rules,correct
+zoho_style,purchase_order,Purchase Order Status,,all_names_known,rules_and_llm,,none,correct
+zoho_style,purchase_order,Vendor Name,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+zoho_style,purchase_order,GST Identification Number (GSTIN),supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,rules,correct
+zoho_style,purchase_order,Line Item,line_number,all_names_known,rules_and_llm,line_number,rules,correct
+zoho_style,purchase_order,SKU,item_code,all_names_known,rules_and_llm,item_code,rules,correct
+zoho_style,purchase_order,Item Name,description,all_names_known,rules_and_llm,description,rules,correct
+zoho_style,purchase_order,HSN/SAC,hsn,all_names_known,rules_and_llm,hsn,rules,correct
+zoho_style,purchase_order,QuantityOrdered,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+zoho_style,purchase_order,Usage unit,,all_names_known,rules_and_llm,,none,correct
+zoho_style,purchase_order,Item Price,unit_price,all_names_known,rules_and_llm,unit_price,rules,correct
+zoho_style,purchase_order,Item Tax %,gst_rate,all_names_known,rules_and_llm,gst_rate,rules,correct
+zoho_style,purchase_order,Item Total,,all_names_known,rules_and_llm,,none,correct
+zoho_style,purchase_order,Purchase Order Date,po_date,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,purchase_order,Purchase Order Number,po_number,names_of_this_layout_hidden,rules,po_number,rules,correct
+zoho_style,purchase_order,Purchase Order Status,,names_of_this_layout_hidden,rules,,none,correct
+zoho_style,purchase_order,Vendor Name,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+zoho_style,purchase_order,GST Identification Number (GSTIN),supplier_gstin,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,purchase_order,Line Item,line_number,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,purchase_order,SKU,item_code,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,purchase_order,Item Name,description,names_of_this_layout_hidden,rules,description,rules,correct
+zoho_style,purchase_order,HSN/SAC,hsn,names_of_this_layout_hidden,rules,hsn,rules,correct
+zoho_style,purchase_order,QuantityOrdered,quantity,names_of_this_layout_hidden,rules,quantity,rules,correct
+zoho_style,purchase_order,Usage unit,,names_of_this_layout_hidden,rules,,none,correct
+zoho_style,purchase_order,Item Price,unit_price,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,purchase_order,Item Tax %,gst_rate,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,purchase_order,Item Total,,names_of_this_layout_hidden,rules,,none,correct
+zoho_style,purchase_order,Purchase Order Date,po_date,names_of_this_layout_hidden,rules_and_llm,po_date,llm,correct
+zoho_style,purchase_order,Purchase Order Number,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,rules,correct
+zoho_style,purchase_order,Purchase Order Status,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+zoho_style,purchase_order,Vendor Name,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+zoho_style,purchase_order,GST Identification Number (GSTIN),supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,llm,correct
+zoho_style,purchase_order,Line Item,line_number,names_of_this_layout_hidden,rules_and_llm,line_number,llm,correct
+zoho_style,purchase_order,SKU,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,llm,correct
+zoho_style,purchase_order,Item Name,description,names_of_this_layout_hidden,rules_and_llm,description,rules,correct
+zoho_style,purchase_order,HSN/SAC,hsn,names_of_this_layout_hidden,rules_and_llm,hsn,rules,correct
+zoho_style,purchase_order,QuantityOrdered,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,rules,correct
+zoho_style,purchase_order,Usage unit,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+zoho_style,purchase_order,Item Price,unit_price,names_of_this_layout_hidden,rules_and_llm,unit_price,llm,correct
+zoho_style,purchase_order,Item Tax %,gst_rate,names_of_this_layout_hidden,rules_and_llm,gst_rate,llm,correct
+zoho_style,purchase_order,Item Total,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+zoho_style,goods_receipt,Purchase Receive Number,grn_number,all_names_known,rules,grn_number,rules,correct
+zoho_style,goods_receipt,Receive Date,received_on,all_names_known,rules,received_on,rules,correct
+zoho_style,goods_receipt,Purchase Order Number,po_number,all_names_known,rules,po_number,rules,correct
+zoho_style,goods_receipt,Vendor Name,supplier_name,all_names_known,rules,supplier_name,rules,correct
+zoho_style,goods_receipt,SKU,item_code,all_names_known,rules,item_code,rules,correct
+zoho_style,goods_receipt,Item Name,description,all_names_known,rules,description,rules,correct
+zoho_style,goods_receipt,Quantity Received,quantity,all_names_known,rules,quantity,rules,correct
+zoho_style,goods_receipt,Purchase Receive Number,grn_number,all_names_known,rules_and_llm,grn_number,rules,correct
+zoho_style,goods_receipt,Receive Date,received_on,all_names_known,rules_and_llm,received_on,rules,correct
+zoho_style,goods_receipt,Purchase Order Number,po_number,all_names_known,rules_and_llm,po_number,rules,correct
+zoho_style,goods_receipt,Vendor Name,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+zoho_style,goods_receipt,SKU,item_code,all_names_known,rules_and_llm,item_code,rules,correct
+zoho_style,goods_receipt,Item Name,description,all_names_known,rules_and_llm,description,rules,correct
+zoho_style,goods_receipt,Quantity Received,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+zoho_style,goods_receipt,Purchase Receive Number,grn_number,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,goods_receipt,Receive Date,received_on,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,goods_receipt,Purchase Order Number,po_number,names_of_this_layout_hidden,rules,po_number,rules,correct
+zoho_style,goods_receipt,Vendor Name,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+zoho_style,goods_receipt,SKU,item_code,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,goods_receipt,Item Name,description,names_of_this_layout_hidden,rules,description,rules,correct
+zoho_style,goods_receipt,Quantity Received,quantity,names_of_this_layout_hidden,rules,quantity,rules,correct
+zoho_style,goods_receipt,Purchase Receive Number,grn_number,names_of_this_layout_hidden,rules_and_llm,grn_number,llm,correct
+zoho_style,goods_receipt,Receive Date,received_on,names_of_this_layout_hidden,rules_and_llm,received_on,llm,correct
+zoho_style,goods_receipt,Purchase Order Number,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,rules,correct
+zoho_style,goods_receipt,Vendor Name,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+zoho_style,goods_receipt,SKU,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,llm,correct
+zoho_style,goods_receipt,Item Name,description,names_of_this_layout_hidden,rules_and_llm,description,rules,correct
+zoho_style,goods_receipt,Quantity Received,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,rules,correct
+zoho_style,invoice,Bill ID,entry_number,all_names_known,rules,entry_number,rules,correct
+zoho_style,invoice,Bill Date,invoice_date,all_names_known,rules,invoice_date,rules,correct
+zoho_style,invoice,Bill Number,invoice_number,all_names_known,rules,invoice_number,rules,correct
+zoho_style,invoice,Created Time,,all_names_known,rules,,none,correct
+zoho_style,invoice,PurchaseOrder,po_number,all_names_known,rules,po_number,rules,correct
+zoho_style,invoice,Vendor Name,supplier_name,all_names_known,rules,supplier_name,rules,correct
+zoho_style,invoice,GST Identification Number (GSTIN),supplier_gstin,all_names_known,rules,supplier_gstin,rules,correct
+zoho_style,invoice,Destination of Supply,place_of_supply,all_names_known,rules,place_of_supply,rules,correct
+zoho_style,invoice,Currency Code,,all_names_known,rules,,none,correct
+zoho_style,invoice,SKU,item_code,all_names_known,rules,item_code,rules,correct
+zoho_style,invoice,Item Name,description,all_names_known,rules,description,rules,correct
+zoho_style,invoice,HSN/SAC,hsn,all_names_known,rules,hsn,rules,correct
+zoho_style,invoice,Quantity,quantity,all_names_known,rules,quantity,rules,correct
+zoho_style,invoice,Usage unit,,all_names_known,rules,,none,correct
+zoho_style,invoice,Rate,unit_price,all_names_known,rules,unit_price,rules,correct
+zoho_style,invoice,Item Total,taxable_value,all_names_known,rules,taxable_value,rules,correct
+zoho_style,invoice,Tax Percentage,gst_rate,all_names_known,rules,gst_rate,rules,correct
+zoho_style,invoice,IGST Amount,igst,all_names_known,rules,igst,rules,correct
+zoho_style,invoice,CGST Amount,cgst,all_names_known,rules,cgst,rules,correct
+zoho_style,invoice,SGST Amount,sgst,all_names_known,rules,sgst,rules,correct
+zoho_style,invoice,Total,invoice_total,all_names_known,rules,invoice_total,rules,correct
+zoho_style,invoice,Bill ID,entry_number,all_names_known,rules_and_llm,entry_number,rules,correct
+zoho_style,invoice,Bill Date,invoice_date,all_names_known,rules_and_llm,invoice_date,rules,correct
+zoho_style,invoice,Bill Number,invoice_number,all_names_known,rules_and_llm,invoice_number,rules,correct
+zoho_style,invoice,Created Time,,all_names_known,rules_and_llm,,none,correct
+zoho_style,invoice,PurchaseOrder,po_number,all_names_known,rules_and_llm,po_number,rules,correct
+zoho_style,invoice,Vendor Name,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+zoho_style,invoice,GST Identification Number (GSTIN),supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,rules,correct
+zoho_style,invoice,Destination of Supply,place_of_supply,all_names_known,rules_and_llm,place_of_supply,rules,correct
+zoho_style,invoice,Currency Code,,all_names_known,rules_and_llm,,none,correct
+zoho_style,invoice,SKU,item_code,all_names_known,rules_and_llm,item_code,rules,correct
+zoho_style,invoice,Item Name,description,all_names_known,rules_and_llm,description,rules,correct
+zoho_style,invoice,HSN/SAC,hsn,all_names_known,rules_and_llm,hsn,rules,correct
+zoho_style,invoice,Quantity,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+zoho_style,invoice,Usage unit,,all_names_known,rules_and_llm,,none,correct
+zoho_style,invoice,Rate,unit_price,all_names_known,rules_and_llm,unit_price,rules,correct
+zoho_style,invoice,Item Total,taxable_value,all_names_known,rules_and_llm,taxable_value,rules,correct
+zoho_style,invoice,Tax Percentage,gst_rate,all_names_known,rules_and_llm,gst_rate,rules,correct
+zoho_style,invoice,IGST Amount,igst,all_names_known,rules_and_llm,igst,rules,correct
+zoho_style,invoice,CGST Amount,cgst,all_names_known,rules_and_llm,cgst,rules,correct
+zoho_style,invoice,SGST Amount,sgst,all_names_known,rules_and_llm,sgst,rules,correct
+zoho_style,invoice,Total,invoice_total,all_names_known,rules_and_llm,invoice_total,rules,correct
+zoho_style,invoice,Bill ID,entry_number,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,invoice,Bill Date,invoice_date,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,invoice,Bill Number,invoice_number,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,invoice,Created Time,,names_of_this_layout_hidden,rules,,none,correct
+zoho_style,invoice,PurchaseOrder,po_number,names_of_this_layout_hidden,rules,po_number,rules,correct
+zoho_style,invoice,Vendor Name,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+zoho_style,invoice,GST Identification Number (GSTIN),supplier_gstin,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,invoice,Destination of Supply,place_of_supply,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,invoice,Currency Code,,names_of_this_layout_hidden,rules,,none,correct
+zoho_style,invoice,SKU,item_code,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,invoice,Item Name,description,names_of_this_layout_hidden,rules,description,rules,correct
+zoho_style,invoice,HSN/SAC,hsn,names_of_this_layout_hidden,rules,hsn,rules,correct
+zoho_style,invoice,Quantity,quantity,names_of_this_layout_hidden,rules,quantity,rules,correct
+zoho_style,invoice,Usage unit,,names_of_this_layout_hidden,rules,,none,correct
+zoho_style,invoice,Rate,unit_price,names_of_this_layout_hidden,rules,unit_price,rules,correct
+zoho_style,invoice,Item Total,taxable_value,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,invoice,Tax Percentage,gst_rate,names_of_this_layout_hidden,rules,gst_rate,rules,correct
+zoho_style,invoice,IGST Amount,igst,names_of_this_layout_hidden,rules,igst,rules,correct
+zoho_style,invoice,CGST Amount,cgst,names_of_this_layout_hidden,rules,cgst,rules,correct
+zoho_style,invoice,SGST Amount,sgst,names_of_this_layout_hidden,rules,sgst,rules,correct
+zoho_style,invoice,Total,invoice_total,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,invoice,Bill ID,entry_number,names_of_this_layout_hidden,rules_and_llm,,none,left_open
+zoho_style,invoice,Bill Date,invoice_date,names_of_this_layout_hidden,rules_and_llm,invoice_date,llm,correct
+zoho_style,invoice,Bill Number,invoice_number,names_of_this_layout_hidden,rules_and_llm,invoice_number,llm,correct
+zoho_style,invoice,Created Time,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+zoho_style,invoice,PurchaseOrder,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,rules,correct
+zoho_style,invoice,Vendor Name,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+zoho_style,invoice,GST Identification Number (GSTIN),supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,llm,correct
+zoho_style,invoice,Destination of Supply,place_of_supply,names_of_this_layout_hidden,rules_and_llm,place_of_supply,llm,correct
+zoho_style,invoice,Currency Code,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+zoho_style,invoice,SKU,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,llm,correct
+zoho_style,invoice,Item Name,description,names_of_this_layout_hidden,rules_and_llm,description,rules,correct
+zoho_style,invoice,HSN/SAC,hsn,names_of_this_layout_hidden,rules_and_llm,hsn,rules,correct
+zoho_style,invoice,Quantity,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,rules,correct
+zoho_style,invoice,Usage unit,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+zoho_style,invoice,Rate,unit_price,names_of_this_layout_hidden,rules_and_llm,unit_price,rules,correct
+zoho_style,invoice,Item Total,taxable_value,names_of_this_layout_hidden,rules_and_llm,taxable_value,llm,correct
+zoho_style,invoice,Tax Percentage,gst_rate,names_of_this_layout_hidden,rules_and_llm,gst_rate,rules,correct
+zoho_style,invoice,IGST Amount,igst,names_of_this_layout_hidden,rules_and_llm,igst,rules,correct
+zoho_style,invoice,CGST Amount,cgst,names_of_this_layout_hidden,rules_and_llm,cgst,rules,correct
+zoho_style,invoice,SGST Amount,sgst,names_of_this_layout_hidden,rules_and_llm,sgst,rules,correct
+zoho_style,invoice,Total,invoice_total,names_of_this_layout_hidden,rules_and_llm,invoice_total,llm,correct
+zoho_style,gstr2b,Period,return_period,all_names_known,rules,return_period,rules,correct
+zoho_style,gstr2b,Supplier GSTIN,supplier_gstin,all_names_known,rules,supplier_gstin,rules,correct
+zoho_style,gstr2b,Supplier Name,supplier_name,all_names_known,rules,supplier_name,rules,correct
+zoho_style,gstr2b,Transaction Type,document_type,all_names_known,rules,document_type,rules,correct
+zoho_style,gstr2b,Transaction Number,invoice_number,all_names_known,rules,invoice_number,rules,correct
+zoho_style,gstr2b,Transaction Date,invoice_date,all_names_known,rules,invoice_date,rules,correct
+zoho_style,gstr2b,POS,place_of_supply,all_names_known,rules,place_of_supply,rules,correct
+zoho_style,gstr2b,Is Reverse Charge,reverse_charge,all_names_known,rules,reverse_charge,rules,correct
+zoho_style,gstr2b,Taxable Value,taxable_value,all_names_known,rules,taxable_value,rules,correct
+zoho_style,gstr2b,IGST Amount,igst,all_names_known,rules,igst,rules,correct
+zoho_style,gstr2b,CGST Amount,cgst,all_names_known,rules,cgst,rules,correct
+zoho_style,gstr2b,SGST Amount,sgst,all_names_known,rules,sgst,rules,correct
+zoho_style,gstr2b,CESS Amount,cess,all_names_known,rules,cess,rules,correct
+zoho_style,gstr2b,Transaction Value,invoice_total,all_names_known,rules,invoice_total,rules,correct
+zoho_style,gstr2b,Supplier Filed On,filed_on,all_names_known,rules,filed_on,rules,correct
+zoho_style,gstr2b,ITC Availability,itc_available,all_names_known,rules,itc_available,rules,correct
+zoho_style,gstr2b,Unavailability Reason,itc_reason,all_names_known,rules,itc_reason,rules,correct
+zoho_style,gstr2b,Period,return_period,all_names_known,rules_and_llm,return_period,rules,correct
+zoho_style,gstr2b,Supplier GSTIN,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,rules,correct
+zoho_style,gstr2b,Supplier Name,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+zoho_style,gstr2b,Transaction Type,document_type,all_names_known,rules_and_llm,document_type,rules,correct
+zoho_style,gstr2b,Transaction Number,invoice_number,all_names_known,rules_and_llm,invoice_number,rules,correct
+zoho_style,gstr2b,Transaction Date,invoice_date,all_names_known,rules_and_llm,invoice_date,rules,correct
+zoho_style,gstr2b,POS,place_of_supply,all_names_known,rules_and_llm,place_of_supply,rules,correct
+zoho_style,gstr2b,Is Reverse Charge,reverse_charge,all_names_known,rules_and_llm,reverse_charge,rules,correct
+zoho_style,gstr2b,Taxable Value,taxable_value,all_names_known,rules_and_llm,taxable_value,rules,correct
+zoho_style,gstr2b,IGST Amount,igst,all_names_known,rules_and_llm,igst,rules,correct
+zoho_style,gstr2b,CGST Amount,cgst,all_names_known,rules_and_llm,cgst,rules,correct
+zoho_style,gstr2b,SGST Amount,sgst,all_names_known,rules_and_llm,sgst,rules,correct
+zoho_style,gstr2b,CESS Amount,cess,all_names_known,rules_and_llm,cess,rules,correct
+zoho_style,gstr2b,Transaction Value,invoice_total,all_names_known,rules_and_llm,invoice_total,rules,correct
+zoho_style,gstr2b,Supplier Filed On,filed_on,all_names_known,rules_and_llm,filed_on,rules,correct
+zoho_style,gstr2b,ITC Availability,itc_available,all_names_known,rules_and_llm,itc_available,rules,correct
+zoho_style,gstr2b,Unavailability Reason,itc_reason,all_names_known,rules_and_llm,itc_reason,rules,correct
+zoho_style,gstr2b,Period,return_period,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,gstr2b,Supplier GSTIN,supplier_gstin,names_of_this_layout_hidden,rules,supplier_gstin,rules,correct
+zoho_style,gstr2b,Supplier Name,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+zoho_style,gstr2b,Transaction Type,document_type,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,gstr2b,Transaction Number,invoice_number,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,gstr2b,Transaction Date,invoice_date,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,gstr2b,POS,place_of_supply,names_of_this_layout_hidden,rules,place_of_supply,rules,correct
+zoho_style,gstr2b,Is Reverse Charge,reverse_charge,names_of_this_layout_hidden,rules,reverse_charge,rules,correct
+zoho_style,gstr2b,Taxable Value,taxable_value,names_of_this_layout_hidden,rules,taxable_value,rules,correct
+zoho_style,gstr2b,IGST Amount,igst,names_of_this_layout_hidden,rules,igst,rules,correct
+zoho_style,gstr2b,CGST Amount,cgst,names_of_this_layout_hidden,rules,cgst,rules,correct
+zoho_style,gstr2b,SGST Amount,sgst,names_of_this_layout_hidden,rules,sgst,rules,correct
+zoho_style,gstr2b,CESS Amount,cess,names_of_this_layout_hidden,rules,cess,rules,correct
+zoho_style,gstr2b,Transaction Value,invoice_total,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,gstr2b,Supplier Filed On,filed_on,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,gstr2b,ITC Availability,itc_available,names_of_this_layout_hidden,rules,itc_available,rules,correct
+zoho_style,gstr2b,Unavailability Reason,itc_reason,names_of_this_layout_hidden,rules,,none,left_open
+zoho_style,gstr2b,Period,return_period,names_of_this_layout_hidden,rules_and_llm,return_period,llm,correct
+zoho_style,gstr2b,Supplier GSTIN,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,rules,correct
+zoho_style,gstr2b,Supplier Name,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+zoho_style,gstr2b,Transaction Type,document_type,names_of_this_layout_hidden,rules_and_llm,document_type,llm,correct
+zoho_style,gstr2b,Transaction Number,invoice_number,names_of_this_layout_hidden,rules_and_llm,invoice_number,llm,correct
+zoho_style,gstr2b,Transaction Date,invoice_date,names_of_this_layout_hidden,rules_and_llm,invoice_date,llm,correct
+zoho_style,gstr2b,POS,place_of_supply,names_of_this_layout_hidden,rules_and_llm,place_of_supply,rules,correct
+zoho_style,gstr2b,Is Reverse Charge,reverse_charge,names_of_this_layout_hidden,rules_and_llm,reverse_charge,rules,correct
+zoho_style,gstr2b,Taxable Value,taxable_value,names_of_this_layout_hidden,rules_and_llm,taxable_value,rules,correct
+zoho_style,gstr2b,IGST Amount,igst,names_of_this_layout_hidden,rules_and_llm,igst,rules,correct
+zoho_style,gstr2b,CGST Amount,cgst,names_of_this_layout_hidden,rules_and_llm,cgst,rules,correct
+zoho_style,gstr2b,SGST Amount,sgst,names_of_this_layout_hidden,rules_and_llm,sgst,rules,correct
+zoho_style,gstr2b,CESS Amount,cess,names_of_this_layout_hidden,rules_and_llm,cess,rules,correct
+zoho_style,gstr2b,Transaction Value,invoice_total,names_of_this_layout_hidden,rules_and_llm,invoice_total,llm,correct
+zoho_style,gstr2b,Supplier Filed On,filed_on,names_of_this_layout_hidden,rules_and_llm,filed_on,llm,correct
+zoho_style,gstr2b,ITC Availability,itc_available,names_of_this_layout_hidden,rules_and_llm,itc_available,rules,correct
+zoho_style,gstr2b,Unavailability Reason,itc_reason,names_of_this_layout_hidden,rules_and_llm,itc_reason,llm,correct
+oracle_style,purchase_order,ORG_ID,,all_names_known,rules,,none,correct
+oracle_style,purchase_order,PO_NUMBER,po_number,all_names_known,rules,po_number,rules,correct
+oracle_style,purchase_order,PO_LINE_NUM,line_number,all_names_known,rules,line_number,rules,correct
+oracle_style,purchase_order,PO_CREATION_DATE,po_date,all_names_known,rules,po_date,rules,correct
+oracle_style,purchase_order,VENDOR_NAME,supplier_name,all_names_known,rules,supplier_name,rules,correct
+oracle_style,purchase_order,VENDOR_TAX_REGN_NUM,supplier_gstin,all_names_known,rules,supplier_gstin,rules,correct
+oracle_style,purchase_order,ITEM_NUMBER,item_code,all_names_known,rules,item_code,rules,correct
+oracle_style,purchase_order,ITEM_DESCRIPTION,description,all_names_known,rules,description,rules,correct
+oracle_style,purchase_order,HSN_CODE,hsn,all_names_known,rules,hsn,rules,correct
+oracle_style,purchase_order,QTY_ORDERED,quantity,all_names_known,rules,quantity,rules,correct
+oracle_style,purchase_order,UOM_CODE,,all_names_known,rules,,none,correct
+oracle_style,purchase_order,UNIT_PRICE,unit_price,all_names_known,rules,unit_price,rules,correct
+oracle_style,purchase_order,TAX_RATE_PCT,gst_rate,all_names_known,rules,gst_rate,rules,correct
+oracle_style,purchase_order,ORG_ID,,all_names_known,rules_and_llm,,none,correct
+oracle_style,purchase_order,PO_NUMBER,po_number,all_names_known,rules_and_llm,po_number,rules,correct
+oracle_style,purchase_order,PO_LINE_NUM,line_number,all_names_known,rules_and_llm,line_number,rules,correct
+oracle_style,purchase_order,PO_CREATION_DATE,po_date,all_names_known,rules_and_llm,po_date,rules,correct
+oracle_style,purchase_order,VENDOR_NAME,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+oracle_style,purchase_order,VENDOR_TAX_REGN_NUM,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,rules,correct
+oracle_style,purchase_order,ITEM_NUMBER,item_code,all_names_known,rules_and_llm,item_code,rules,correct
+oracle_style,purchase_order,ITEM_DESCRIPTION,description,all_names_known,rules_and_llm,description,rules,correct
+oracle_style,purchase_order,HSN_CODE,hsn,all_names_known,rules_and_llm,hsn,rules,correct
+oracle_style,purchase_order,QTY_ORDERED,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+oracle_style,purchase_order,UOM_CODE,,all_names_known,rules_and_llm,,none,correct
+oracle_style,purchase_order,UNIT_PRICE,unit_price,all_names_known,rules_and_llm,unit_price,rules,correct
+oracle_style,purchase_order,TAX_RATE_PCT,gst_rate,all_names_known,rules_and_llm,gst_rate,rules,correct
+oracle_style,purchase_order,ORG_ID,,names_of_this_layout_hidden,rules,,none,correct
+oracle_style,purchase_order,PO_NUMBER,po_number,names_of_this_layout_hidden,rules,po_number,rules,correct
+oracle_style,purchase_order,PO_LINE_NUM,line_number,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,purchase_order,PO_CREATION_DATE,po_date,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,purchase_order,VENDOR_NAME,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+oracle_style,purchase_order,VENDOR_TAX_REGN_NUM,supplier_gstin,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,purchase_order,ITEM_NUMBER,item_code,names_of_this_layout_hidden,rules,item_code,rules,correct
+oracle_style,purchase_order,ITEM_DESCRIPTION,description,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,purchase_order,HSN_CODE,hsn,names_of_this_layout_hidden,rules,hsn,rules,correct
+oracle_style,purchase_order,QTY_ORDERED,quantity,names_of_this_layout_hidden,rules,quantity,rules,correct
+oracle_style,purchase_order,UOM_CODE,,names_of_this_layout_hidden,rules,,none,correct
+oracle_style,purchase_order,UNIT_PRICE,unit_price,names_of_this_layout_hidden,rules,unit_price,rules,correct
+oracle_style,purchase_order,TAX_RATE_PCT,gst_rate,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,purchase_order,ORG_ID,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+oracle_style,purchase_order,PO_NUMBER,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,rules,correct
+oracle_style,purchase_order,PO_LINE_NUM,line_number,names_of_this_layout_hidden,rules_and_llm,line_number,llm,correct
+oracle_style,purchase_order,PO_CREATION_DATE,po_date,names_of_this_layout_hidden,rules_and_llm,po_date,llm,correct
+oracle_style,purchase_order,VENDOR_NAME,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+oracle_style,purchase_order,VENDOR_TAX_REGN_NUM,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,llm,correct
+oracle_style,purchase_order,ITEM_NUMBER,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,rules,correct
+oracle_style,purchase_order,ITEM_DESCRIPTION,description,names_of_this_layout_hidden,rules_and_llm,description,llm,correct
+oracle_style,purchase_order,HSN_CODE,hsn,names_of_this_layout_hidden,rules_and_llm,hsn,rules,correct
+oracle_style,purchase_order,QTY_ORDERED,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,rules,correct
+oracle_style,purchase_order,UOM_CODE,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+oracle_style,purchase_order,UNIT_PRICE,unit_price,names_of_this_layout_hidden,rules_and_llm,unit_price,rules,correct
+oracle_style,purchase_order,TAX_RATE_PCT,gst_rate,names_of_this_layout_hidden,rules_and_llm,gst_rate,llm,correct
+oracle_style,goods_receipt,RECEIPT_NUM,grn_number,all_names_known,rules,grn_number,rules,correct
+oracle_style,goods_receipt,TRANSACTION_DATE,received_on,all_names_known,rules,received_on,rules,correct
+oracle_style,goods_receipt,TRANSACTION_TYPE,,all_names_known,rules,,none,correct
+oracle_style,goods_receipt,PO_NUMBER,po_number,all_names_known,rules,po_number,rules,correct
+oracle_style,goods_receipt,VENDOR_NAME,supplier_name,all_names_known,rules,supplier_name,rules,correct
+oracle_style,goods_receipt,ITEM_NUMBER,item_code,all_names_known,rules,item_code,rules,correct
+oracle_style,goods_receipt,ITEM_DESCRIPTION,description,all_names_known,rules,description,rules,correct
+oracle_style,goods_receipt,QTY_RECEIVED,quantity,all_names_known,rules,quantity,rules,correct
+oracle_style,goods_receipt,UOM_CODE,,all_names_known,rules,,none,correct
+oracle_style,goods_receipt,RECEIPT_NUM,grn_number,all_names_known,rules_and_llm,grn_number,rules,correct
+oracle_style,goods_receipt,TRANSACTION_DATE,received_on,all_names_known,rules_and_llm,received_on,rules,correct
+oracle_style,goods_receipt,TRANSACTION_TYPE,,all_names_known,rules_and_llm,,none,correct
+oracle_style,goods_receipt,PO_NUMBER,po_number,all_names_known,rules_and_llm,po_number,rules,correct
+oracle_style,goods_receipt,VENDOR_NAME,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+oracle_style,goods_receipt,ITEM_NUMBER,item_code,all_names_known,rules_and_llm,item_code,rules,correct
+oracle_style,goods_receipt,ITEM_DESCRIPTION,description,all_names_known,rules_and_llm,description,rules,correct
+oracle_style,goods_receipt,QTY_RECEIVED,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+oracle_style,goods_receipt,UOM_CODE,,all_names_known,rules_and_llm,,none,correct
+oracle_style,goods_receipt,RECEIPT_NUM,grn_number,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,goods_receipt,TRANSACTION_DATE,received_on,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,goods_receipt,TRANSACTION_TYPE,,names_of_this_layout_hidden,rules,,none,correct
+oracle_style,goods_receipt,PO_NUMBER,po_number,names_of_this_layout_hidden,rules,po_number,rules,correct
+oracle_style,goods_receipt,VENDOR_NAME,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+oracle_style,goods_receipt,ITEM_NUMBER,item_code,names_of_this_layout_hidden,rules,item_code,rules,correct
+oracle_style,goods_receipt,ITEM_DESCRIPTION,description,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,goods_receipt,QTY_RECEIVED,quantity,names_of_this_layout_hidden,rules,quantity,rules,correct
+oracle_style,goods_receipt,UOM_CODE,,names_of_this_layout_hidden,rules,,none,correct
+oracle_style,goods_receipt,RECEIPT_NUM,grn_number,names_of_this_layout_hidden,rules_and_llm,grn_number,llm,correct
+oracle_style,goods_receipt,TRANSACTION_DATE,received_on,names_of_this_layout_hidden,rules_and_llm,received_on,llm,correct
+oracle_style,goods_receipt,TRANSACTION_TYPE,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+oracle_style,goods_receipt,PO_NUMBER,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,rules,correct
+oracle_style,goods_receipt,VENDOR_NAME,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+oracle_style,goods_receipt,ITEM_NUMBER,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,rules,correct
+oracle_style,goods_receipt,ITEM_DESCRIPTION,description,names_of_this_layout_hidden,rules_and_llm,description,llm,correct
+oracle_style,goods_receipt,QTY_RECEIVED,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,rules,correct
+oracle_style,goods_receipt,UOM_CODE,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+oracle_style,invoice,ORG_ID,,all_names_known,rules,,none,correct
+oracle_style,invoice,VOUCHER_NUM,entry_number,all_names_known,rules,entry_number,rules,correct
+oracle_style,invoice,INVOICE_NUM,invoice_number,all_names_known,rules,invoice_number,rules,correct
+oracle_style,invoice,INVOICE_DATE,invoice_date,all_names_known,rules,invoice_date,rules,correct
+oracle_style,invoice,GL_DATE,,all_names_known,rules,,none,correct
+oracle_style,invoice,VENDOR_NAME,supplier_name,all_names_known,rules,supplier_name,rules,correct
+oracle_style,invoice,VENDOR_TAX_REGN_NUM,supplier_gstin,all_names_known,rules,supplier_gstin,rules,correct
+oracle_style,invoice,PO_NUMBER,po_number,all_names_known,rules,po_number,rules,correct
+oracle_style,invoice,PLACE_OF_SUPPLY,place_of_supply,all_names_known,rules,place_of_supply,rules,correct
+oracle_style,invoice,ITEM_NUMBER,item_code,all_names_known,rules,item_code,rules,correct
+oracle_style,invoice,ITEM_DESCRIPTION,description,all_names_known,rules,description,rules,correct
+oracle_style,invoice,HSN_CODE,hsn,all_names_known,rules,hsn,rules,correct
+oracle_style,invoice,QTY_INVOICED,quantity,all_names_known,rules,quantity,rules,correct
+oracle_style,invoice,UNIT_PRICE,unit_price,all_names_known,rules,unit_price,rules,correct
+oracle_style,invoice,LINE_AMOUNT,taxable_value,all_names_known,rules,taxable_value,rules,correct
+oracle_style,invoice,TAX_RATE_PCT,gst_rate,all_names_known,rules,gst_rate,rules,correct
+oracle_style,invoice,IGST_AMT,igst,all_names_known,rules,igst,rules,correct
+oracle_style,invoice,CGST_AMT,cgst,all_names_known,rules,cgst,rules,correct
+oracle_style,invoice,SGST_AMT,sgst,all_names_known,rules,sgst,rules,correct
+oracle_style,invoice,INVOICE_AMOUNT,invoice_total,all_names_known,rules,invoice_total,rules,correct
+oracle_style,invoice,ORG_ID,,all_names_known,rules_and_llm,,none,correct
+oracle_style,invoice,VOUCHER_NUM,entry_number,all_names_known,rules_and_llm,entry_number,rules,correct
+oracle_style,invoice,INVOICE_NUM,invoice_number,all_names_known,rules_and_llm,invoice_number,rules,correct
+oracle_style,invoice,INVOICE_DATE,invoice_date,all_names_known,rules_and_llm,invoice_date,rules,correct
+oracle_style,invoice,GL_DATE,,all_names_known,rules_and_llm,,none,correct
+oracle_style,invoice,VENDOR_NAME,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+oracle_style,invoice,VENDOR_TAX_REGN_NUM,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,rules,correct
+oracle_style,invoice,PO_NUMBER,po_number,all_names_known,rules_and_llm,po_number,rules,correct
+oracle_style,invoice,PLACE_OF_SUPPLY,place_of_supply,all_names_known,rules_and_llm,place_of_supply,rules,correct
+oracle_style,invoice,ITEM_NUMBER,item_code,all_names_known,rules_and_llm,item_code,rules,correct
+oracle_style,invoice,ITEM_DESCRIPTION,description,all_names_known,rules_and_llm,description,rules,correct
+oracle_style,invoice,HSN_CODE,hsn,all_names_known,rules_and_llm,hsn,rules,correct
+oracle_style,invoice,QTY_INVOICED,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+oracle_style,invoice,UNIT_PRICE,unit_price,all_names_known,rules_and_llm,unit_price,rules,correct
+oracle_style,invoice,LINE_AMOUNT,taxable_value,all_names_known,rules_and_llm,taxable_value,rules,correct
+oracle_style,invoice,TAX_RATE_PCT,gst_rate,all_names_known,rules_and_llm,gst_rate,rules,correct
+oracle_style,invoice,IGST_AMT,igst,all_names_known,rules_and_llm,igst,rules,correct
+oracle_style,invoice,CGST_AMT,cgst,all_names_known,rules_and_llm,cgst,rules,correct
+oracle_style,invoice,SGST_AMT,sgst,all_names_known,rules_and_llm,sgst,rules,correct
+oracle_style,invoice,INVOICE_AMOUNT,invoice_total,all_names_known,rules_and_llm,invoice_total,rules,correct
+oracle_style,invoice,ORG_ID,,names_of_this_layout_hidden,rules,,none,correct
+oracle_style,invoice,VOUCHER_NUM,entry_number,names_of_this_layout_hidden,rules,entry_number,rules,correct
+oracle_style,invoice,INVOICE_NUM,invoice_number,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,invoice,INVOICE_DATE,invoice_date,names_of_this_layout_hidden,rules,invoice_date,rules,correct
+oracle_style,invoice,GL_DATE,,names_of_this_layout_hidden,rules,,none,correct
+oracle_style,invoice,VENDOR_NAME,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+oracle_style,invoice,VENDOR_TAX_REGN_NUM,supplier_gstin,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,invoice,PO_NUMBER,po_number,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,invoice,PLACE_OF_SUPPLY,place_of_supply,names_of_this_layout_hidden,rules,place_of_supply,rules,correct
+oracle_style,invoice,ITEM_NUMBER,item_code,names_of_this_layout_hidden,rules,item_code,rules,correct
+oracle_style,invoice,ITEM_DESCRIPTION,description,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,invoice,HSN_CODE,hsn,names_of_this_layout_hidden,rules,hsn,rules,correct
+oracle_style,invoice,QTY_INVOICED,quantity,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,invoice,UNIT_PRICE,unit_price,names_of_this_layout_hidden,rules,unit_price,rules,correct
+oracle_style,invoice,LINE_AMOUNT,taxable_value,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,invoice,TAX_RATE_PCT,gst_rate,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,invoice,IGST_AMT,igst,names_of_this_layout_hidden,rules,igst,rules,correct
+oracle_style,invoice,CGST_AMT,cgst,names_of_this_layout_hidden,rules,cgst,rules,correct
+oracle_style,invoice,SGST_AMT,sgst,names_of_this_layout_hidden,rules,sgst,rules,correct
+oracle_style,invoice,INVOICE_AMOUNT,invoice_total,names_of_this_layout_hidden,rules,invoice_total,rules,correct
+oracle_style,invoice,ORG_ID,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+oracle_style,invoice,VOUCHER_NUM,entry_number,names_of_this_layout_hidden,rules_and_llm,entry_number,rules,correct
+oracle_style,invoice,INVOICE_NUM,invoice_number,names_of_this_layout_hidden,rules_and_llm,invoice_number,llm,correct
+oracle_style,invoice,INVOICE_DATE,invoice_date,names_of_this_layout_hidden,rules_and_llm,invoice_date,rules,correct
+oracle_style,invoice,GL_DATE,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+oracle_style,invoice,VENDOR_NAME,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+oracle_style,invoice,VENDOR_TAX_REGN_NUM,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,llm,correct
+oracle_style,invoice,PO_NUMBER,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,llm,correct
+oracle_style,invoice,PLACE_OF_SUPPLY,place_of_supply,names_of_this_layout_hidden,rules_and_llm,place_of_supply,rules,correct
+oracle_style,invoice,ITEM_NUMBER,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,rules,correct
+oracle_style,invoice,ITEM_DESCRIPTION,description,names_of_this_layout_hidden,rules_and_llm,description,llm,correct
+oracle_style,invoice,HSN_CODE,hsn,names_of_this_layout_hidden,rules_and_llm,hsn,rules,correct
+oracle_style,invoice,QTY_INVOICED,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,llm,correct
+oracle_style,invoice,UNIT_PRICE,unit_price,names_of_this_layout_hidden,rules_and_llm,unit_price,rules,correct
+oracle_style,invoice,LINE_AMOUNT,taxable_value,names_of_this_layout_hidden,rules_and_llm,taxable_value,llm,correct
+oracle_style,invoice,TAX_RATE_PCT,gst_rate,names_of_this_layout_hidden,rules_and_llm,gst_rate,llm,correct
+oracle_style,invoice,IGST_AMT,igst,names_of_this_layout_hidden,rules_and_llm,igst,rules,correct
+oracle_style,invoice,CGST_AMT,cgst,names_of_this_layout_hidden,rules_and_llm,cgst,rules,correct
+oracle_style,invoice,SGST_AMT,sgst,names_of_this_layout_hidden,rules_and_llm,sgst,rules,correct
+oracle_style,invoice,INVOICE_AMOUNT,invoice_total,names_of_this_layout_hidden,rules_and_llm,invoice_total,rules,correct
+oracle_style,gstr2b,RETURN_PERIOD,return_period,all_names_known,rules,return_period,rules,correct
+oracle_style,gstr2b,SUPPLIER_REGN_NUM,supplier_gstin,all_names_known,rules,supplier_gstin,rules,correct
+oracle_style,gstr2b,SUPPLIER_NAME,supplier_name,all_names_known,rules,supplier_name,rules,correct
+oracle_style,gstr2b,DOC_TYPE,document_type,all_names_known,rules,document_type,rules,correct
+oracle_style,gstr2b,DOC_NUM,invoice_number,all_names_known,rules,invoice_number,rules,correct
+oracle_style,gstr2b,DOC_DATE,invoice_date,all_names_known,rules,invoice_date,rules,correct
+oracle_style,gstr2b,PLACE_OF_SUPPLY,place_of_supply,all_names_known,rules,place_of_supply,rules,correct
+oracle_style,gstr2b,RCM_FLAG,reverse_charge,all_names_known,rules,reverse_charge,rules,correct
+oracle_style,gstr2b,TAXABLE_AMT,taxable_value,all_names_known,rules,taxable_value,rules,correct
+oracle_style,gstr2b,IGST_AMT,igst,all_names_known,rules,igst,rules,correct
+oracle_style,gstr2b,CGST_AMT,cgst,all_names_known,rules,cgst,rules,correct
+oracle_style,gstr2b,SGST_AMT,sgst,all_names_known,rules,sgst,rules,correct
+oracle_style,gstr2b,CESS_AMT,cess,all_names_known,rules,cess,rules,correct
+oracle_style,gstr2b,DOC_AMOUNT,invoice_total,all_names_known,rules,invoice_total,rules,correct
+oracle_style,gstr2b,FILING_DATE,filed_on,all_names_known,rules,filed_on,rules,correct
+oracle_style,gstr2b,ITC_AVAILABLE_FLAG,itc_available,all_names_known,rules,itc_available,rules,correct
+oracle_style,gstr2b,ITC_REASON,itc_reason,all_names_known,rules,itc_reason,rules,correct
+oracle_style,gstr2b,RETURN_PERIOD,return_period,all_names_known,rules_and_llm,return_period,rules,correct
+oracle_style,gstr2b,SUPPLIER_REGN_NUM,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,rules,correct
+oracle_style,gstr2b,SUPPLIER_NAME,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+oracle_style,gstr2b,DOC_TYPE,document_type,all_names_known,rules_and_llm,document_type,rules,correct
+oracle_style,gstr2b,DOC_NUM,invoice_number,all_names_known,rules_and_llm,invoice_number,rules,correct
+oracle_style,gstr2b,DOC_DATE,invoice_date,all_names_known,rules_and_llm,invoice_date,rules,correct
+oracle_style,gstr2b,PLACE_OF_SUPPLY,place_of_supply,all_names_known,rules_and_llm,place_of_supply,rules,correct
+oracle_style,gstr2b,RCM_FLAG,reverse_charge,all_names_known,rules_and_llm,reverse_charge,rules,correct
+oracle_style,gstr2b,TAXABLE_AMT,taxable_value,all_names_known,rules_and_llm,taxable_value,rules,correct
+oracle_style,gstr2b,IGST_AMT,igst,all_names_known,rules_and_llm,igst,rules,correct
+oracle_style,gstr2b,CGST_AMT,cgst,all_names_known,rules_and_llm,cgst,rules,correct
+oracle_style,gstr2b,SGST_AMT,sgst,all_names_known,rules_and_llm,sgst,rules,correct
+oracle_style,gstr2b,CESS_AMT,cess,all_names_known,rules_and_llm,cess,rules,correct
+oracle_style,gstr2b,DOC_AMOUNT,invoice_total,all_names_known,rules_and_llm,invoice_total,rules,correct
+oracle_style,gstr2b,FILING_DATE,filed_on,all_names_known,rules_and_llm,filed_on,rules,correct
+oracle_style,gstr2b,ITC_AVAILABLE_FLAG,itc_available,all_names_known,rules_and_llm,itc_available,rules,correct
+oracle_style,gstr2b,ITC_REASON,itc_reason,all_names_known,rules_and_llm,itc_reason,rules,correct
+oracle_style,gstr2b,RETURN_PERIOD,return_period,names_of_this_layout_hidden,rules,return_period,rules,correct
+oracle_style,gstr2b,SUPPLIER_REGN_NUM,supplier_gstin,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,gstr2b,SUPPLIER_NAME,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+oracle_style,gstr2b,DOC_TYPE,document_type,names_of_this_layout_hidden,rules,document_type,rules,correct
+oracle_style,gstr2b,DOC_NUM,invoice_number,names_of_this_layout_hidden,rules,invoice_number,rules,correct
+oracle_style,gstr2b,DOC_DATE,invoice_date,names_of_this_layout_hidden,rules,invoice_date,rules,correct
+oracle_style,gstr2b,PLACE_OF_SUPPLY,place_of_supply,names_of_this_layout_hidden,rules,place_of_supply,rules,correct
+oracle_style,gstr2b,RCM_FLAG,reverse_charge,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,gstr2b,TAXABLE_AMT,taxable_value,names_of_this_layout_hidden,rules,taxable_value,rules,correct
+oracle_style,gstr2b,IGST_AMT,igst,names_of_this_layout_hidden,rules,igst,rules,correct
+oracle_style,gstr2b,CGST_AMT,cgst,names_of_this_layout_hidden,rules,cgst,rules,correct
+oracle_style,gstr2b,SGST_AMT,sgst,names_of_this_layout_hidden,rules,sgst,rules,correct
+oracle_style,gstr2b,CESS_AMT,cess,names_of_this_layout_hidden,rules,cess,rules,correct
+oracle_style,gstr2b,DOC_AMOUNT,invoice_total,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,gstr2b,FILING_DATE,filed_on,names_of_this_layout_hidden,rules,filed_on,rules,correct
+oracle_style,gstr2b,ITC_AVAILABLE_FLAG,itc_available,names_of_this_layout_hidden,rules,,none,left_open
+oracle_style,gstr2b,ITC_REASON,itc_reason,names_of_this_layout_hidden,rules,itc_reason,rules,correct
+oracle_style,gstr2b,RETURN_PERIOD,return_period,names_of_this_layout_hidden,rules_and_llm,return_period,rules,correct
+oracle_style,gstr2b,SUPPLIER_REGN_NUM,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,llm,correct
+oracle_style,gstr2b,SUPPLIER_NAME,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+oracle_style,gstr2b,DOC_TYPE,document_type,names_of_this_layout_hidden,rules_and_llm,document_type,rules,correct
+oracle_style,gstr2b,DOC_NUM,invoice_number,names_of_this_layout_hidden,rules_and_llm,invoice_number,rules,correct
+oracle_style,gstr2b,DOC_DATE,invoice_date,names_of_this_layout_hidden,rules_and_llm,invoice_date,rules,correct
+oracle_style,gstr2b,PLACE_OF_SUPPLY,place_of_supply,names_of_this_layout_hidden,rules_and_llm,place_of_supply,rules,correct
+oracle_style,gstr2b,RCM_FLAG,reverse_charge,names_of_this_layout_hidden,rules_and_llm,reverse_charge,llm,correct
+oracle_style,gstr2b,TAXABLE_AMT,taxable_value,names_of_this_layout_hidden,rules_and_llm,taxable_value,rules,correct
+oracle_style,gstr2b,IGST_AMT,igst,names_of_this_layout_hidden,rules_and_llm,igst,rules,correct
+oracle_style,gstr2b,CGST_AMT,cgst,names_of_this_layout_hidden,rules_and_llm,cgst,rules,correct
+oracle_style,gstr2b,SGST_AMT,sgst,names_of_this_layout_hidden,rules_and_llm,sgst,rules,correct
+oracle_style,gstr2b,CESS_AMT,cess,names_of_this_layout_hidden,rules_and_llm,cess,rules,correct
+oracle_style,gstr2b,DOC_AMOUNT,invoice_total,names_of_this_layout_hidden,rules_and_llm,invoice_total,llm,correct
+oracle_style,gstr2b,FILING_DATE,filed_on,names_of_this_layout_hidden,rules_and_llm,filed_on,rules,correct
+oracle_style,gstr2b,ITC_AVAILABLE_FLAG,itc_available,names_of_this_layout_hidden,rules_and_llm,itc_available,llm,correct
+oracle_style,gstr2b,ITC_REASON,itc_reason,names_of_this_layout_hidden,rules_and_llm,itc_reason,rules,correct
+dynamics_style,purchase_order,Purchase order,po_number,all_names_known,rules,po_number,rules,correct
+dynamics_style,purchase_order,Line number,line_number,all_names_known,rules,line_number,rules,correct
+dynamics_style,purchase_order,Accounting date,po_date,all_names_known,rules,po_date,rules,correct
+dynamics_style,purchase_order,Vendor name,supplier_name,all_names_known,rules,supplier_name,rules,correct
+dynamics_style,purchase_order,Vendor GSTIN,supplier_gstin,all_names_known,rules,supplier_gstin,rules,correct
+dynamics_style,purchase_order,Item number,item_code,all_names_known,rules,item_code,rules,correct
+dynamics_style,purchase_order,Product name,description,all_names_known,rules,description,rules,correct
+dynamics_style,purchase_order,HSN code,hsn,all_names_known,rules,hsn,rules,correct
+dynamics_style,purchase_order,Ordered quantity,quantity,all_names_known,rules,quantity,rules,correct
+dynamics_style,purchase_order,Unit,,all_names_known,rules,,none,correct
+dynamics_style,purchase_order,Unit price,unit_price,all_names_known,rules,unit_price,rules,correct
+dynamics_style,purchase_order,GST rate,gst_rate,all_names_known,rules,gst_rate,rules,correct
+dynamics_style,purchase_order,Net amount,,all_names_known,rules,,none,correct
+dynamics_style,purchase_order,Purchase order,po_number,all_names_known,rules_and_llm,po_number,rules,correct
+dynamics_style,purchase_order,Line number,line_number,all_names_known,rules_and_llm,line_number,rules,correct
+dynamics_style,purchase_order,Accounting date,po_date,all_names_known,rules_and_llm,po_date,rules,correct
+dynamics_style,purchase_order,Vendor name,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+dynamics_style,purchase_order,Vendor GSTIN,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,rules,correct
+dynamics_style,purchase_order,Item number,item_code,all_names_known,rules_and_llm,item_code,rules,correct
+dynamics_style,purchase_order,Product name,description,all_names_known,rules_and_llm,description,rules,correct
+dynamics_style,purchase_order,HSN code,hsn,all_names_known,rules_and_llm,hsn,rules,correct
+dynamics_style,purchase_order,Ordered quantity,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+dynamics_style,purchase_order,Unit,,all_names_known,rules_and_llm,,none,correct
+dynamics_style,purchase_order,Unit price,unit_price,all_names_known,rules_and_llm,unit_price,rules,correct
+dynamics_style,purchase_order,GST rate,gst_rate,all_names_known,rules_and_llm,gst_rate,rules,correct
+dynamics_style,purchase_order,Net amount,,all_names_known,rules_and_llm,,none,correct
+dynamics_style,purchase_order,Purchase order,po_number,names_of_this_layout_hidden,rules,,none,left_open
+dynamics_style,purchase_order,Line number,line_number,names_of_this_layout_hidden,rules,,none,left_open
+dynamics_style,purchase_order,Accounting date,po_date,names_of_this_layout_hidden,rules,,none,left_open
+dynamics_style,purchase_order,Vendor name,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+dynamics_style,purchase_order,Vendor GSTIN,supplier_gstin,names_of_this_layout_hidden,rules,supplier_gstin,rules,correct
+dynamics_style,purchase_order,Item number,item_code,names_of_this_layout_hidden,rules,item_code,rules,correct
+dynamics_style,purchase_order,Product name,description,names_of_this_layout_hidden,rules,,none,left_open
+dynamics_style,purchase_order,HSN code,hsn,names_of_this_layout_hidden,rules,hsn,rules,correct
+dynamics_style,purchase_order,Ordered quantity,quantity,names_of_this_layout_hidden,rules,quantity,rules,correct
+dynamics_style,purchase_order,Unit,,names_of_this_layout_hidden,rules,,none,correct
+dynamics_style,purchase_order,Unit price,unit_price,names_of_this_layout_hidden,rules,unit_price,rules,correct
+dynamics_style,purchase_order,GST rate,gst_rate,names_of_this_layout_hidden,rules,gst_rate,rules,correct
+dynamics_style,purchase_order,Net amount,,names_of_this_layout_hidden,rules,,none,correct
+dynamics_style,purchase_order,Purchase order,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,llm,correct
+dynamics_style,purchase_order,Line number,line_number,names_of_this_layout_hidden,rules_and_llm,line_number,llm,correct
+dynamics_style,purchase_order,Accounting date,po_date,names_of_this_layout_hidden,rules_and_llm,po_date,llm,correct
+dynamics_style,purchase_order,Vendor name,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+dynamics_style,purchase_order,Vendor GSTIN,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,rules,correct
+dynamics_style,purchase_order,Item number,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,rules,correct
+dynamics_style,purchase_order,Product name,description,names_of_this_layout_hidden,rules_and_llm,description,llm,correct
+dynamics_style,purchase_order,HSN code,hsn,names_of_this_layout_hidden,rules_and_llm,hsn,rules,correct
+dynamics_style,purchase_order,Ordered quantity,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,rules,correct
+dynamics_style,purchase_order,Unit,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+dynamics_style,purchase_order,Unit price,unit_price,names_of_this_layout_hidden,rules_and_llm,unit_price,rules,correct
+dynamics_style,purchase_order,GST rate,gst_rate,names_of_this_layout_hidden,rules_and_llm,gst_rate,rules,correct
+dynamics_style,purchase_order,Net amount,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+dynamics_style,goods_receipt,Product receipt,grn_number,all_names_known,rules,grn_number,rules,correct
+dynamics_style,goods_receipt,Date,received_on,all_names_known,rules,received_on,rules,correct
+dynamics_style,goods_receipt,Purchase order,po_number,all_names_known,rules,po_number,rules,correct
+dynamics_style,goods_receipt,Vendor name,supplier_name,all_names_known,rules,supplier_name,rules,correct
+dynamics_style,goods_receipt,Item number,item_code,all_names_known,rules,item_code,rules,correct
+dynamics_style,goods_receipt,Product name,description,all_names_known,rules,description,rules,correct
+dynamics_style,goods_receipt,Received,quantity,all_names_known,rules,quantity,rules,correct
+dynamics_style,goods_receipt,Warehouse,,all_names_known,rules,,none,correct
+dynamics_style,goods_receipt,Product receipt,grn_number,all_names_known,rules_and_llm,grn_number,rules,correct
+dynamics_style,goods_receipt,Date,received_on,all_names_known,rules_and_llm,received_on,rules,correct
+dynamics_style,goods_receipt,Purchase order,po_number,all_names_known,rules_and_llm,po_number,rules,correct
+dynamics_style,goods_receipt,Vendor name,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+dynamics_style,goods_receipt,Item number,item_code,all_names_known,rules_and_llm,item_code,rules,correct
+dynamics_style,goods_receipt,Product name,description,all_names_known,rules_and_llm,description,rules,correct
+dynamics_style,goods_receipt,Received,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+dynamics_style,goods_receipt,Warehouse,,all_names_known,rules_and_llm,,none,correct
+dynamics_style,goods_receipt,Product receipt,grn_number,names_of_this_layout_hidden,rules,,none,left_open
+dynamics_style,goods_receipt,Date,received_on,names_of_this_layout_hidden,rules,received_on,rules,correct
+dynamics_style,goods_receipt,Purchase order,po_number,names_of_this_layout_hidden,rules,po_number,rules,correct
+dynamics_style,goods_receipt,Vendor name,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+dynamics_style,goods_receipt,Item number,item_code,names_of_this_layout_hidden,rules,item_code,rules,correct
+dynamics_style,goods_receipt,Product name,description,names_of_this_layout_hidden,rules,,none,left_open
+dynamics_style,goods_receipt,Received,quantity,names_of_this_layout_hidden,rules,,none,left_open
+dynamics_style,goods_receipt,Warehouse,,names_of_this_layout_hidden,rules,,none,correct
+dynamics_style,goods_receipt,Product receipt,grn_number,names_of_this_layout_hidden,rules_and_llm,grn_number,llm,correct
+dynamics_style,goods_receipt,Date,received_on,names_of_this_layout_hidden,rules_and_llm,received_on,rules,correct
+dynamics_style,goods_receipt,Purchase order,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,rules,correct
+dynamics_style,goods_receipt,Vendor name,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+dynamics_style,goods_receipt,Item number,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,rules,correct
+dynamics_style,goods_receipt,Product name,description,names_of_this_layout_hidden,rules_and_llm,description,llm,correct
+dynamics_style,goods_receipt,Received,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,llm,correct
+dynamics_style,goods_receipt,Warehouse,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+dynamics_style,invoice,Voucher,entry_number,all_names_known,rules,entry_number,rules,correct
+dynamics_style,invoice,Invoice,invoice_number,all_names_known,rules,invoice_number,rules,correct
+dynamics_style,invoice,Invoice date,invoice_date,all_names_known,rules,invoice_date,rules,correct
+dynamics_style,invoice,Posting date,,all_names_known,rules,,none,correct
+dynamics_style,invoice,Vendor name,supplier_name,all_names_known,rules,supplier_name,rules,correct
+dynamics_style,invoice,Vendor GSTIN,supplier_gstin,all_names_known,rules,supplier_gstin,rules,correct
+dynamics_style,invoice,Purchase order,po_number,all_names_known,rules,po_number,rules,correct
+dynamics_style,invoice,Place of supply,place_of_supply,all_names_known,rules,place_of_supply,rules,correct
+dynamics_style,invoice,Item number,item_code,all_names_known,rules,item_code,rules,correct
+dynamics_style,invoice,Product name,description,all_names_known,rules,description,rules,correct
+dynamics_style,invoice,HSN code,hsn,all_names_known,rules,hsn,rules,correct
+dynamics_style,invoice,Quantity,quantity,all_names_known,rules,quantity,rules,correct
+dynamics_style,invoice,Unit,,all_names_known,rules,,none,correct
+dynamics_style,invoice,Unit price,unit_price,all_names_known,rules,unit_price,rules,correct
+dynamics_style,invoice,Net amount,taxable_value,all_names_known,rules,taxable_value,rules,correct
+dynamics_style,invoice,GST rate,gst_rate,all_names_known,rules,gst_rate,rules,correct
+dynamics_style,invoice,IGST amount,igst,all_names_known,rules,igst,rules,correct
+dynamics_style,invoice,CGST amount,cgst,all_names_known,rules,cgst,rules,correct
+dynamics_style,invoice,SGST amount,sgst,all_names_known,rules,sgst,rules,correct
+dynamics_style,invoice,Invoice amount,invoice_total,all_names_known,rules,invoice_total,rules,correct
+dynamics_style,invoice,Voucher,entry_number,all_names_known,rules_and_llm,entry_number,rules,correct
+dynamics_style,invoice,Invoice,invoice_number,all_names_known,rules_and_llm,invoice_number,rules,correct
+dynamics_style,invoice,Invoice date,invoice_date,all_names_known,rules_and_llm,invoice_date,rules,correct
+dynamics_style,invoice,Posting date,,all_names_known,rules_and_llm,,none,correct
+dynamics_style,invoice,Vendor name,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+dynamics_style,invoice,Vendor GSTIN,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,rules,correct
+dynamics_style,invoice,Purchase order,po_number,all_names_known,rules_and_llm,po_number,rules,correct
+dynamics_style,invoice,Place of supply,place_of_supply,all_names_known,rules_and_llm,place_of_supply,rules,correct
+dynamics_style,invoice,Item number,item_code,all_names_known,rules_and_llm,item_code,rules,correct
+dynamics_style,invoice,Product name,description,all_names_known,rules_and_llm,description,rules,correct
+dynamics_style,invoice,HSN code,hsn,all_names_known,rules_and_llm,hsn,rules,correct
+dynamics_style,invoice,Quantity,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+dynamics_style,invoice,Unit,,all_names_known,rules_and_llm,,none,correct
+dynamics_style,invoice,Unit price,unit_price,all_names_known,rules_and_llm,unit_price,rules,correct
+dynamics_style,invoice,Net amount,taxable_value,all_names_known,rules_and_llm,taxable_value,rules,correct
+dynamics_style,invoice,GST rate,gst_rate,all_names_known,rules_and_llm,gst_rate,rules,correct
+dynamics_style,invoice,IGST amount,igst,all_names_known,rules_and_llm,igst,rules,correct
+dynamics_style,invoice,CGST amount,cgst,all_names_known,rules_and_llm,cgst,rules,correct
+dynamics_style,invoice,SGST amount,sgst,all_names_known,rules_and_llm,sgst,rules,correct
+dynamics_style,invoice,Invoice amount,invoice_total,all_names_known,rules_and_llm,invoice_total,rules,correct
+dynamics_style,invoice,Voucher,entry_number,names_of_this_layout_hidden,rules,,none,left_open
+dynamics_style,invoice,Invoice,invoice_number,names_of_this_layout_hidden,rules,,none,left_open
+dynamics_style,invoice,Invoice date,invoice_date,names_of_this_layout_hidden,rules,invoice_date,rules,correct
+dynamics_style,invoice,Posting date,,names_of_this_layout_hidden,rules,,none,correct
+dynamics_style,invoice,Vendor name,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+dynamics_style,invoice,Vendor GSTIN,supplier_gstin,names_of_this_layout_hidden,rules,supplier_gstin,rules,correct
+dynamics_style,invoice,Purchase order,po_number,names_of_this_layout_hidden,rules,po_number,rules,correct
+dynamics_style,invoice,Place of supply,place_of_supply,names_of_this_layout_hidden,rules,place_of_supply,rules,correct
+dynamics_style,invoice,Item number,item_code,names_of_this_layout_hidden,rules,item_code,rules,correct
+dynamics_style,invoice,Product name,description,names_of_this_layout_hidden,rules,,none,left_open
+dynamics_style,invoice,HSN code,hsn,names_of_this_layout_hidden,rules,hsn,rules,correct
+dynamics_style,invoice,Quantity,quantity,names_of_this_layout_hidden,rules,quantity,rules,correct
+dynamics_style,invoice,Unit,,names_of_this_layout_hidden,rules,,none,correct
+dynamics_style,invoice,Unit price,unit_price,names_of_this_layout_hidden,rules,unit_price,rules,correct
+dynamics_style,invoice,Net amount,taxable_value,names_of_this_layout_hidden,rules,taxable_value,rules,correct
+dynamics_style,invoice,GST rate,gst_rate,names_of_this_layout_hidden,rules,gst_rate,rules,correct
+dynamics_style,invoice,IGST amount,igst,names_of_this_layout_hidden,rules,igst,rules,correct
+dynamics_style,invoice,CGST amount,cgst,names_of_this_layout_hidden,rules,cgst,rules,correct
+dynamics_style,invoice,SGST amount,sgst,names_of_this_layout_hidden,rules,sgst,rules,correct
+dynamics_style,invoice,Invoice amount,invoice_total,names_of_this_layout_hidden,rules,invoice_total,rules,correct
+dynamics_style,invoice,Voucher,entry_number,names_of_this_layout_hidden,rules_and_llm,entry_number,llm,correct
+dynamics_style,invoice,Invoice,invoice_number,names_of_this_layout_hidden,rules_and_llm,invoice_number,llm,correct
+dynamics_style,invoice,Invoice date,invoice_date,names_of_this_layout_hidden,rules_and_llm,invoice_date,rules,correct
+dynamics_style,invoice,Posting date,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+dynamics_style,invoice,Vendor name,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+dynamics_style,invoice,Vendor GSTIN,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,rules,correct
+dynamics_style,invoice,Purchase order,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,rules,correct
+dynamics_style,invoice,Place of supply,place_of_supply,names_of_this_layout_hidden,rules_and_llm,place_of_supply,rules,correct
+dynamics_style,invoice,Item number,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,rules,correct
+dynamics_style,invoice,Product name,description,names_of_this_layout_hidden,rules_and_llm,description,llm,correct
+dynamics_style,invoice,HSN code,hsn,names_of_this_layout_hidden,rules_and_llm,hsn,rules,correct
+dynamics_style,invoice,Quantity,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,rules,correct
+dynamics_style,invoice,Unit,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+dynamics_style,invoice,Unit price,unit_price,names_of_this_layout_hidden,rules_and_llm,unit_price,rules,correct
+dynamics_style,invoice,Net amount,taxable_value,names_of_this_layout_hidden,rules_and_llm,taxable_value,rules,correct
+dynamics_style,invoice,GST rate,gst_rate,names_of_this_layout_hidden,rules_and_llm,gst_rate,rules,correct
+dynamics_style,invoice,IGST amount,igst,names_of_this_layout_hidden,rules_and_llm,igst,rules,correct
+dynamics_style,invoice,CGST amount,cgst,names_of_this_layout_hidden,rules_and_llm,cgst,rules,correct
+dynamics_style,invoice,SGST amount,sgst,names_of_this_layout_hidden,rules_and_llm,sgst,rules,correct
+dynamics_style,invoice,Invoice amount,invoice_total,names_of_this_layout_hidden,rules_and_llm,invoice_total,rules,correct
+dynamics_style,gstr2b,Tax period,return_period,all_names_known,rules,return_period,rules,correct
+dynamics_style,gstr2b,GSTIN of supplier,supplier_gstin,all_names_known,rules,supplier_gstin,rules,correct
+dynamics_style,gstr2b,Supplier name,supplier_name,all_names_known,rules,supplier_name,rules,correct
+dynamics_style,gstr2b,Document type,document_type,all_names_known,rules,document_type,rules,correct
+dynamics_style,gstr2b,Document number,invoice_number,all_names_known,rules,invoice_number,rules,correct
+dynamics_style,gstr2b,Document date,invoice_date,all_names_known,rules,invoice_date,rules,correct
+dynamics_style,gstr2b,Place of supply,place_of_supply,all_names_known,rules,place_of_supply,rules,correct
+dynamics_style,gstr2b,Reverse charge,reverse_charge,all_names_known,rules,reverse_charge,rules,correct
+dynamics_style,gstr2b,Taxable value,taxable_value,all_names_known,rules,taxable_value,rules,correct
+dynamics_style,gstr2b,Integrated tax,igst,all_names_known,rules,igst,rules,correct
+dynamics_style,gstr2b,Central tax,cgst,all_names_known,rules,cgst,rules,correct
+dynamics_style,gstr2b,State/UT tax,sgst,all_names_known,rules,sgst,rules,correct
+dynamics_style,gstr2b,Cess,cess,all_names_known,rules,cess,rules,correct
+dynamics_style,gstr2b,Document value,invoice_total,all_names_known,rules,invoice_total,rules,correct
+dynamics_style,gstr2b,Supplier filing date,filed_on,all_names_known,rules,filed_on,rules,correct
+dynamics_style,gstr2b,ITC availability,itc_available,all_names_known,rules,itc_available,rules,correct
+dynamics_style,gstr2b,Reason,itc_reason,all_names_known,rules,itc_reason,rules,correct
+dynamics_style,gstr2b,Tax period,return_period,all_names_known,rules_and_llm,return_period,rules,correct
+dynamics_style,gstr2b,GSTIN of supplier,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,rules,correct
+dynamics_style,gstr2b,Supplier name,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+dynamics_style,gstr2b,Document type,document_type,all_names_known,rules_and_llm,document_type,rules,correct
+dynamics_style,gstr2b,Document number,invoice_number,all_names_known,rules_and_llm,invoice_number,rules,correct
+dynamics_style,gstr2b,Document date,invoice_date,all_names_known,rules_and_llm,invoice_date,rules,correct
+dynamics_style,gstr2b,Place of supply,place_of_supply,all_names_known,rules_and_llm,place_of_supply,rules,correct
+dynamics_style,gstr2b,Reverse charge,reverse_charge,all_names_known,rules_and_llm,reverse_charge,rules,correct
+dynamics_style,gstr2b,Taxable value,taxable_value,all_names_known,rules_and_llm,taxable_value,rules,correct
+dynamics_style,gstr2b,Integrated tax,igst,all_names_known,rules_and_llm,igst,rules,correct
+dynamics_style,gstr2b,Central tax,cgst,all_names_known,rules_and_llm,cgst,rules,correct
+dynamics_style,gstr2b,State/UT tax,sgst,all_names_known,rules_and_llm,sgst,rules,correct
+dynamics_style,gstr2b,Cess,cess,all_names_known,rules_and_llm,cess,rules,correct
+dynamics_style,gstr2b,Document value,invoice_total,all_names_known,rules_and_llm,invoice_total,rules,correct
+dynamics_style,gstr2b,Supplier filing date,filed_on,all_names_known,rules_and_llm,filed_on,rules,correct
+dynamics_style,gstr2b,ITC availability,itc_available,all_names_known,rules_and_llm,itc_available,rules,correct
+dynamics_style,gstr2b,Reason,itc_reason,all_names_known,rules_and_llm,itc_reason,rules,correct
+dynamics_style,gstr2b,Tax period,return_period,names_of_this_layout_hidden,rules,return_period,rules,correct
+dynamics_style,gstr2b,GSTIN of supplier,supplier_gstin,names_of_this_layout_hidden,rules,supplier_gstin,rules,correct
+dynamics_style,gstr2b,Supplier name,supplier_name,names_of_this_layout_hidden,rules,supplier_name,rules,correct
+dynamics_style,gstr2b,Document type,document_type,names_of_this_layout_hidden,rules,document_type,rules,correct
+dynamics_style,gstr2b,Document number,invoice_number,names_of_this_layout_hidden,rules,invoice_number,rules,correct
+dynamics_style,gstr2b,Document date,invoice_date,names_of_this_layout_hidden,rules,invoice_date,rules,correct
+dynamics_style,gstr2b,Place of supply,place_of_supply,names_of_this_layout_hidden,rules,place_of_supply,rules,correct
+dynamics_style,gstr2b,Reverse charge,reverse_charge,names_of_this_layout_hidden,rules,reverse_charge,rules,correct
+dynamics_style,gstr2b,Taxable value,taxable_value,names_of_this_layout_hidden,rules,taxable_value,rules,correct
+dynamics_style,gstr2b,Integrated tax,igst,names_of_this_layout_hidden,rules,,none,left_open
+dynamics_style,gstr2b,Central tax,cgst,names_of_this_layout_hidden,rules,,none,left_open
+dynamics_style,gstr2b,State/UT tax,sgst,names_of_this_layout_hidden,rules,,none,left_open
+dynamics_style,gstr2b,Cess,cess,names_of_this_layout_hidden,rules,cess,rules,correct
+dynamics_style,gstr2b,Document value,invoice_total,names_of_this_layout_hidden,rules,,none,left_open
+dynamics_style,gstr2b,Supplier filing date,filed_on,names_of_this_layout_hidden,rules,,none,left_open
+dynamics_style,gstr2b,ITC availability,itc_available,names_of_this_layout_hidden,rules,itc_available,rules,correct
+dynamics_style,gstr2b,Reason,itc_reason,names_of_this_layout_hidden,rules,itc_reason,rules,correct
+dynamics_style,gstr2b,Tax period,return_period,names_of_this_layout_hidden,rules_and_llm,return_period,rules,correct
+dynamics_style,gstr2b,GSTIN of supplier,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,rules,correct
+dynamics_style,gstr2b,Supplier name,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,rules,correct
+dynamics_style,gstr2b,Document type,document_type,names_of_this_layout_hidden,rules_and_llm,document_type,rules,correct
+dynamics_style,gstr2b,Document number,invoice_number,names_of_this_layout_hidden,rules_and_llm,invoice_number,rules,correct
+dynamics_style,gstr2b,Document date,invoice_date,names_of_this_layout_hidden,rules_and_llm,invoice_date,rules,correct
+dynamics_style,gstr2b,Place of supply,place_of_supply,names_of_this_layout_hidden,rules_and_llm,place_of_supply,rules,correct
+dynamics_style,gstr2b,Reverse charge,reverse_charge,names_of_this_layout_hidden,rules_and_llm,reverse_charge,rules,correct
+dynamics_style,gstr2b,Taxable value,taxable_value,names_of_this_layout_hidden,rules_and_llm,taxable_value,rules,correct
+dynamics_style,gstr2b,Integrated tax,igst,names_of_this_layout_hidden,rules_and_llm,igst,llm,correct
+dynamics_style,gstr2b,Central tax,cgst,names_of_this_layout_hidden,rules_and_llm,cgst,llm,correct
+dynamics_style,gstr2b,State/UT tax,sgst,names_of_this_layout_hidden,rules_and_llm,sgst,llm,correct
+dynamics_style,gstr2b,Cess,cess,names_of_this_layout_hidden,rules_and_llm,cess,rules,correct
+dynamics_style,gstr2b,Document value,invoice_total,names_of_this_layout_hidden,rules_and_llm,invoice_total,llm,correct
+dynamics_style,gstr2b,Supplier filing date,filed_on,names_of_this_layout_hidden,rules_and_llm,filed_on,llm,correct
+dynamics_style,gstr2b,ITC availability,itc_available,names_of_this_layout_hidden,rules_and_llm,itc_available,rules,correct
+dynamics_style,gstr2b,Reason,itc_reason,names_of_this_layout_hidden,rules_and_llm,itc_reason,rules,correct
+netsuite_style,purchase_order,Document Number,po_number,all_names_known,rules,,none,left_open
+netsuite_style,purchase_order,Date,po_date,all_names_known,rules,,none,left_open
+netsuite_style,purchase_order,Subsidiary,,all_names_known,rules,,none,correct
+netsuite_style,purchase_order,Vendor,supplier_name,all_names_known,rules,supplier_name,rules,correct
+netsuite_style,purchase_order,Vendor Tax Reg. Number,supplier_gstin,all_names_known,rules,,none,left_open
+netsuite_style,purchase_order,Line ID,line_number,all_names_known,rules,,none,left_open
+netsuite_style,purchase_order,Item,item_code,all_names_known,rules,line_number,rules,wrong
+netsuite_style,purchase_order,Memo,description,all_names_known,rules,,none,left_open
+netsuite_style,purchase_order,HSN,hsn,all_names_known,rules,hsn,rules,correct
+netsuite_style,purchase_order,Quantity,quantity,all_names_known,rules,quantity,rules,correct
+netsuite_style,purchase_order,Units,,all_names_known,rules,,none,correct
+netsuite_style,purchase_order,Item Rate,unit_price,all_names_known,rules,,none,left_open
+netsuite_style,purchase_order,Tax Rate,gst_rate,all_names_known,rules,gst_rate,rules,correct
+netsuite_style,purchase_order,Amount,,all_names_known,rules,,none,correct
+netsuite_style,purchase_order,Document Number,po_number,all_names_known,rules_and_llm,po_number,llm,correct
+netsuite_style,purchase_order,Date,po_date,all_names_known,rules_and_llm,po_date,llm,correct
+netsuite_style,purchase_order,Subsidiary,,all_names_known,rules_and_llm,,none,correct
+netsuite_style,purchase_order,Vendor,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+netsuite_style,purchase_order,Vendor Tax Reg. Number,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,llm,correct
+netsuite_style,purchase_order,Line ID,line_number,all_names_known,rules_and_llm,,none,left_open
+netsuite_style,purchase_order,Item,item_code,all_names_known,rules_and_llm,line_number,rules,wrong
+netsuite_style,purchase_order,Memo,description,all_names_known,rules_and_llm,description,llm,correct
+netsuite_style,purchase_order,HSN,hsn,all_names_known,rules_and_llm,hsn,rules,correct
+netsuite_style,purchase_order,Quantity,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+netsuite_style,purchase_order,Units,,all_names_known,rules_and_llm,,none,correct
+netsuite_style,purchase_order,Item Rate,unit_price,all_names_known,rules_and_llm,unit_price,llm,correct
+netsuite_style,purchase_order,Tax Rate,gst_rate,all_names_known,rules_and_llm,gst_rate,rules,correct
+netsuite_style,purchase_order,Amount,,all_names_known,rules_and_llm,,none,correct
+netsuite_style,purchase_order,Document Number,po_number,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,purchase_order,Date,po_date,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,purchase_order,Subsidiary,,names_of_this_layout_hidden,rules,,none,correct
+netsuite_style,purchase_order,Vendor,supplier_name,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,purchase_order,Vendor Tax Reg. Number,supplier_gstin,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,purchase_order,Line ID,line_number,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,purchase_order,Item,item_code,names_of_this_layout_hidden,rules,line_number,rules,wrong
+netsuite_style,purchase_order,Memo,description,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,purchase_order,HSN,hsn,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,purchase_order,Quantity,quantity,names_of_this_layout_hidden,rules,quantity,rules,correct
+netsuite_style,purchase_order,Units,,names_of_this_layout_hidden,rules,,none,correct
+netsuite_style,purchase_order,Item Rate,unit_price,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,purchase_order,Tax Rate,gst_rate,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,purchase_order,Amount,,names_of_this_layout_hidden,rules,,none,correct
+netsuite_style,purchase_order,Document Number,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,llm,correct
+netsuite_style,purchase_order,Date,po_date,names_of_this_layout_hidden,rules_and_llm,po_date,llm,correct
+netsuite_style,purchase_order,Subsidiary,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+netsuite_style,purchase_order,Vendor,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,llm,correct
+netsuite_style,purchase_order,Vendor Tax Reg. Number,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,llm,correct
+netsuite_style,purchase_order,Line ID,line_number,names_of_this_layout_hidden,rules_and_llm,,none,left_open
+netsuite_style,purchase_order,Item,item_code,names_of_this_layout_hidden,rules_and_llm,line_number,rules,wrong
+netsuite_style,purchase_order,Memo,description,names_of_this_layout_hidden,rules_and_llm,description,llm,correct
+netsuite_style,purchase_order,HSN,hsn,names_of_this_layout_hidden,rules_and_llm,hsn,llm,correct
+netsuite_style,purchase_order,Quantity,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,rules,correct
+netsuite_style,purchase_order,Units,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+netsuite_style,purchase_order,Item Rate,unit_price,names_of_this_layout_hidden,rules_and_llm,unit_price,llm,correct
+netsuite_style,purchase_order,Tax Rate,gst_rate,names_of_this_layout_hidden,rules_and_llm,gst_rate,llm,correct
+netsuite_style,purchase_order,Amount,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+netsuite_style,goods_receipt,Document Number,grn_number,all_names_known,rules,,none,left_open
+netsuite_style,goods_receipt,Date,received_on,all_names_known,rules,received_on,rules,correct
+netsuite_style,goods_receipt,Created From,po_number,all_names_known,rules,,none,left_open
+netsuite_style,goods_receipt,Vendor,supplier_name,all_names_known,rules,supplier_name,rules,correct
+netsuite_style,goods_receipt,Item,item_code,all_names_known,rules,,none,left_open
+netsuite_style,goods_receipt,Memo,description,all_names_known,rules,,none,left_open
+netsuite_style,goods_receipt,Quantity,quantity,all_names_known,rules,quantity,rules,correct
+netsuite_style,goods_receipt,Location,,all_names_known,rules,,none,correct
+netsuite_style,goods_receipt,Document Number,grn_number,all_names_known,rules_and_llm,grn_number,llm,correct
+netsuite_style,goods_receipt,Date,received_on,all_names_known,rules_and_llm,received_on,rules,correct
+netsuite_style,goods_receipt,Created From,po_number,all_names_known,rules_and_llm,po_number,llm,correct
+netsuite_style,goods_receipt,Vendor,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+netsuite_style,goods_receipt,Item,item_code,all_names_known,rules_and_llm,item_code,llm,correct
+netsuite_style,goods_receipt,Memo,description,all_names_known,rules_and_llm,description,llm,correct
+netsuite_style,goods_receipt,Quantity,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+netsuite_style,goods_receipt,Location,,all_names_known,rules_and_llm,,none,correct
+netsuite_style,goods_receipt,Document Number,grn_number,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,goods_receipt,Date,received_on,names_of_this_layout_hidden,rules,received_on,rules,correct
+netsuite_style,goods_receipt,Created From,po_number,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,goods_receipt,Vendor,supplier_name,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,goods_receipt,Item,item_code,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,goods_receipt,Memo,description,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,goods_receipt,Quantity,quantity,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,goods_receipt,Location,,names_of_this_layout_hidden,rules,,none,correct
+netsuite_style,goods_receipt,Document Number,grn_number,names_of_this_layout_hidden,rules_and_llm,grn_number,llm,correct
+netsuite_style,goods_receipt,Date,received_on,names_of_this_layout_hidden,rules_and_llm,received_on,rules,correct
+netsuite_style,goods_receipt,Created From,po_number,names_of_this_layout_hidden,rules_and_llm,,none,left_open
+netsuite_style,goods_receipt,Vendor,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,llm,correct
+netsuite_style,goods_receipt,Item,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,llm,correct
+netsuite_style,goods_receipt,Memo,description,names_of_this_layout_hidden,rules_and_llm,description,llm,correct
+netsuite_style,goods_receipt,Quantity,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,llm,correct
+netsuite_style,goods_receipt,Location,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+netsuite_style,invoice,Transaction Number,entry_number,all_names_known,rules,,none,left_open
+netsuite_style,invoice,Reference No.,invoice_number,all_names_known,rules,,none,left_open
+netsuite_style,invoice,Date,invoice_date,all_names_known,rules,,none,left_open
+netsuite_style,invoice,Date Created,,all_names_known,rules,,none,correct
+netsuite_style,invoice,Vendor,supplier_name,all_names_known,rules,supplier_name,rules,correct
+netsuite_style,invoice,Vendor Tax Reg. Number,supplier_gstin,all_names_known,rules,,none,left_open
+netsuite_style,invoice,Created From,po_number,all_names_known,rules,,none,left_open
+netsuite_style,invoice,Place of Supply,place_of_supply,all_names_known,rules,place_of_supply,rules,correct
+netsuite_style,invoice,Item,item_code,all_names_known,rules,,none,left_open
+netsuite_style,invoice,Memo,description,all_names_known,rules,,none,left_open
+netsuite_style,invoice,HSN,hsn,all_names_known,rules,hsn,rules,correct
+netsuite_style,invoice,Quantity,quantity,all_names_known,rules,quantity,rules,correct
+netsuite_style,invoice,Item Rate,unit_price,all_names_known,rules,,none,left_open
+netsuite_style,invoice,Amount (Net),taxable_value,all_names_known,rules,taxable_value,rules,correct
+netsuite_style,invoice,Tax Rate,gst_rate,all_names_known,rules,gst_rate,rules,correct
+netsuite_style,invoice,Amount (IGST),igst,all_names_known,rules,igst,rules,correct
+netsuite_style,invoice,Amount (CGST),cgst,all_names_known,rules,cgst,rules,correct
+netsuite_style,invoice,Amount (SGST),sgst,all_names_known,rules,sgst,rules,correct
+netsuite_style,invoice,Amount (Gross),invoice_total,all_names_known,rules,,none,left_open
+netsuite_style,invoice,Approval Status,,all_names_known,rules,,none,correct
+netsuite_style,invoice,Transaction Number,entry_number,all_names_known,rules_and_llm,,none,left_open
+netsuite_style,invoice,Reference No.,invoice_number,all_names_known,rules_and_llm,invoice_number,llm,correct
+netsuite_style,invoice,Date,invoice_date,all_names_known,rules_and_llm,invoice_date,llm,correct
+netsuite_style,invoice,Date Created,,all_names_known,rules_and_llm,,none,correct
+netsuite_style,invoice,Vendor,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+netsuite_style,invoice,Vendor Tax Reg. Number,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,llm,correct
+netsuite_style,invoice,Created From,po_number,all_names_known,rules_and_llm,,none,left_open
+netsuite_style,invoice,Place of Supply,place_of_supply,all_names_known,rules_and_llm,place_of_supply,rules,correct
+netsuite_style,invoice,Item,item_code,all_names_known,rules_and_llm,item_code,llm,correct
+netsuite_style,invoice,Memo,description,all_names_known,rules_and_llm,description,llm,correct
+netsuite_style,invoice,HSN,hsn,all_names_known,rules_and_llm,hsn,rules,correct
+netsuite_style,invoice,Quantity,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+netsuite_style,invoice,Item Rate,unit_price,all_names_known,rules_and_llm,unit_price,llm,correct
+netsuite_style,invoice,Amount (Net),taxable_value,all_names_known,rules_and_llm,taxable_value,rules,correct
+netsuite_style,invoice,Tax Rate,gst_rate,all_names_known,rules_and_llm,gst_rate,rules,correct
+netsuite_style,invoice,Amount (IGST),igst,all_names_known,rules_and_llm,igst,rules,correct
+netsuite_style,invoice,Amount (CGST),cgst,all_names_known,rules_and_llm,cgst,rules,correct
+netsuite_style,invoice,Amount (SGST),sgst,all_names_known,rules_and_llm,sgst,rules,correct
+netsuite_style,invoice,Amount (Gross),invoice_total,all_names_known,rules_and_llm,invoice_total,llm,correct
+netsuite_style,invoice,Approval Status,,all_names_known,rules_and_llm,,none,correct
+netsuite_style,invoice,Transaction Number,entry_number,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,invoice,Reference No.,invoice_number,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,invoice,Date,invoice_date,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,invoice,Date Created,,names_of_this_layout_hidden,rules,,none,correct
+netsuite_style,invoice,Vendor,supplier_name,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,invoice,Vendor Tax Reg. Number,supplier_gstin,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,invoice,Created From,po_number,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,invoice,Place of Supply,place_of_supply,names_of_this_layout_hidden,rules,place_of_supply,rules,correct
+netsuite_style,invoice,Item,item_code,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,invoice,Memo,description,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,invoice,HSN,hsn,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,invoice,Quantity,quantity,names_of_this_layout_hidden,rules,quantity,rules,correct
+netsuite_style,invoice,Item Rate,unit_price,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,invoice,Amount (Net),taxable_value,names_of_this_layout_hidden,rules,taxable_value,rules,correct
+netsuite_style,invoice,Tax Rate,gst_rate,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,invoice,Amount (IGST),igst,names_of_this_layout_hidden,rules,igst,rules,correct
+netsuite_style,invoice,Amount (CGST),cgst,names_of_this_layout_hidden,rules,cgst,rules,correct
+netsuite_style,invoice,Amount (SGST),sgst,names_of_this_layout_hidden,rules,sgst,rules,correct
+netsuite_style,invoice,Amount (Gross),invoice_total,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,invoice,Approval Status,,names_of_this_layout_hidden,rules,,none,correct
+netsuite_style,invoice,Transaction Number,entry_number,names_of_this_layout_hidden,rules_and_llm,invoice_number,llm,wrong
+netsuite_style,invoice,Reference No.,invoice_number,names_of_this_layout_hidden,rules_and_llm,,none,left_open
+netsuite_style,invoice,Date,invoice_date,names_of_this_layout_hidden,rules_and_llm,invoice_date,llm,correct
+netsuite_style,invoice,Date Created,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+netsuite_style,invoice,Vendor,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,llm,correct
+netsuite_style,invoice,Vendor Tax Reg. Number,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,llm,correct
+netsuite_style,invoice,Created From,po_number,names_of_this_layout_hidden,rules_and_llm,,none,left_open
+netsuite_style,invoice,Place of Supply,place_of_supply,names_of_this_layout_hidden,rules_and_llm,place_of_supply,rules,correct
+netsuite_style,invoice,Item,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,llm,correct
+netsuite_style,invoice,Memo,description,names_of_this_layout_hidden,rules_and_llm,description,llm,correct
+netsuite_style,invoice,HSN,hsn,names_of_this_layout_hidden,rules_and_llm,hsn,llm,correct
+netsuite_style,invoice,Quantity,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,rules,correct
+netsuite_style,invoice,Item Rate,unit_price,names_of_this_layout_hidden,rules_and_llm,unit_price,llm,correct
+netsuite_style,invoice,Amount (Net),taxable_value,names_of_this_layout_hidden,rules_and_llm,taxable_value,rules,correct
+netsuite_style,invoice,Tax Rate,gst_rate,names_of_this_layout_hidden,rules_and_llm,gst_rate,llm,correct
+netsuite_style,invoice,Amount (IGST),igst,names_of_this_layout_hidden,rules_and_llm,igst,rules,correct
+netsuite_style,invoice,Amount (CGST),cgst,names_of_this_layout_hidden,rules_and_llm,cgst,rules,correct
+netsuite_style,invoice,Amount (SGST),sgst,names_of_this_layout_hidden,rules_and_llm,sgst,rules,correct
+netsuite_style,invoice,Amount (Gross),invoice_total,names_of_this_layout_hidden,rules_and_llm,invoice_total,llm,correct
+netsuite_style,invoice,Approval Status,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+netsuite_style,gstr2b,Posting Period,return_period,all_names_known,rules,,none,left_open
+netsuite_style,gstr2b,Counterparty Tax Reg. Number,supplier_gstin,all_names_known,rules,,none,left_open
+netsuite_style,gstr2b,Counterparty,supplier_name,all_names_known,rules,,none,left_open
+netsuite_style,gstr2b,Type,document_type,all_names_known,rules,,none,left_open
+netsuite_style,gstr2b,Counterparty Doc. No.,invoice_number,all_names_known,rules,,none,left_open
+netsuite_style,gstr2b,Counterparty Doc. Date,invoice_date,all_names_known,rules,,none,left_open
+netsuite_style,gstr2b,Place of Supply,place_of_supply,all_names_known,rules,place_of_supply,rules,correct
+netsuite_style,gstr2b,Reverse Charge,reverse_charge,all_names_known,rules,reverse_charge,rules,correct
+netsuite_style,gstr2b,Amount (Net),taxable_value,all_names_known,rules,,none,left_open
+netsuite_style,gstr2b,Amount (IGST),igst,all_names_known,rules,igst,rules,correct
+netsuite_style,gstr2b,Amount (CGST),cgst,all_names_known,rules,cgst,rules,correct
+netsuite_style,gstr2b,Amount (SGST),sgst,all_names_known,rules,sgst,rules,correct
+netsuite_style,gstr2b,Amount (Cess),cess,all_names_known,rules,cess,rules,correct
+netsuite_style,gstr2b,Amount (Gross),invoice_total,all_names_known,rules,,none,left_open
+netsuite_style,gstr2b,Date Filed,filed_on,all_names_known,rules,,none,left_open
+netsuite_style,gstr2b,Claimable,itc_available,all_names_known,rules,,none,left_open
+netsuite_style,gstr2b,Not Claimable Because,itc_reason,all_names_known,rules,,none,left_open
+netsuite_style,gstr2b,Posting Period,return_period,all_names_known,rules_and_llm,return_period,llm,correct
+netsuite_style,gstr2b,Counterparty Tax Reg. Number,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,llm,correct
+netsuite_style,gstr2b,Counterparty,supplier_name,all_names_known,rules_and_llm,supplier_name,llm,correct
+netsuite_style,gstr2b,Type,document_type,all_names_known,rules_and_llm,document_type,llm,correct
+netsuite_style,gstr2b,Counterparty Doc. No.,invoice_number,all_names_known,rules_and_llm,invoice_number,llm,correct
+netsuite_style,gstr2b,Counterparty Doc. Date,invoice_date,all_names_known,rules_and_llm,invoice_date,llm,correct
+netsuite_style,gstr2b,Place of Supply,place_of_supply,all_names_known,rules_and_llm,place_of_supply,rules,correct
+netsuite_style,gstr2b,Reverse Charge,reverse_charge,all_names_known,rules_and_llm,reverse_charge,rules,correct
+netsuite_style,gstr2b,Amount (Net),taxable_value,all_names_known,rules_and_llm,taxable_value,llm,correct
+netsuite_style,gstr2b,Amount (IGST),igst,all_names_known,rules_and_llm,igst,rules,correct
+netsuite_style,gstr2b,Amount (CGST),cgst,all_names_known,rules_and_llm,cgst,rules,correct
+netsuite_style,gstr2b,Amount (SGST),sgst,all_names_known,rules_and_llm,sgst,rules,correct
+netsuite_style,gstr2b,Amount (Cess),cess,all_names_known,rules_and_llm,cess,rules,correct
+netsuite_style,gstr2b,Amount (Gross),invoice_total,all_names_known,rules_and_llm,invoice_total,llm,correct
+netsuite_style,gstr2b,Date Filed,filed_on,all_names_known,rules_and_llm,filed_on,llm,correct
+netsuite_style,gstr2b,Claimable,itc_available,all_names_known,rules_and_llm,itc_available,llm,correct
+netsuite_style,gstr2b,Not Claimable Because,itc_reason,all_names_known,rules_and_llm,itc_reason,llm,correct
+netsuite_style,gstr2b,Posting Period,return_period,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,gstr2b,Counterparty Tax Reg. Number,supplier_gstin,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,gstr2b,Counterparty,supplier_name,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,gstr2b,Type,document_type,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,gstr2b,Counterparty Doc. No.,invoice_number,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,gstr2b,Counterparty Doc. Date,invoice_date,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,gstr2b,Place of Supply,place_of_supply,names_of_this_layout_hidden,rules,place_of_supply,rules,correct
+netsuite_style,gstr2b,Reverse Charge,reverse_charge,names_of_this_layout_hidden,rules,reverse_charge,rules,correct
+netsuite_style,gstr2b,Amount (Net),taxable_value,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,gstr2b,Amount (IGST),igst,names_of_this_layout_hidden,rules,igst,rules,correct
+netsuite_style,gstr2b,Amount (CGST),cgst,names_of_this_layout_hidden,rules,cgst,rules,correct
+netsuite_style,gstr2b,Amount (SGST),sgst,names_of_this_layout_hidden,rules,sgst,rules,correct
+netsuite_style,gstr2b,Amount (Cess),cess,names_of_this_layout_hidden,rules,cess,rules,correct
+netsuite_style,gstr2b,Amount (Gross),invoice_total,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,gstr2b,Date Filed,filed_on,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,gstr2b,Claimable,itc_available,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,gstr2b,Not Claimable Because,itc_reason,names_of_this_layout_hidden,rules,,none,left_open
+netsuite_style,gstr2b,Posting Period,return_period,names_of_this_layout_hidden,rules_and_llm,return_period,llm,correct
+netsuite_style,gstr2b,Counterparty Tax Reg. Number,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,llm,correct
+netsuite_style,gstr2b,Counterparty,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,llm,correct
+netsuite_style,gstr2b,Type,document_type,names_of_this_layout_hidden,rules_and_llm,document_type,llm,correct
+netsuite_style,gstr2b,Counterparty Doc. No.,invoice_number,names_of_this_layout_hidden,rules_and_llm,invoice_number,llm,correct
+netsuite_style,gstr2b,Counterparty Doc. Date,invoice_date,names_of_this_layout_hidden,rules_and_llm,invoice_date,llm,correct
+netsuite_style,gstr2b,Place of Supply,place_of_supply,names_of_this_layout_hidden,rules_and_llm,place_of_supply,rules,correct
+netsuite_style,gstr2b,Reverse Charge,reverse_charge,names_of_this_layout_hidden,rules_and_llm,reverse_charge,rules,correct
+netsuite_style,gstr2b,Amount (Net),taxable_value,names_of_this_layout_hidden,rules_and_llm,taxable_value,llm,correct
+netsuite_style,gstr2b,Amount (IGST),igst,names_of_this_layout_hidden,rules_and_llm,igst,rules,correct
+netsuite_style,gstr2b,Amount (CGST),cgst,names_of_this_layout_hidden,rules_and_llm,cgst,rules,correct
+netsuite_style,gstr2b,Amount (SGST),sgst,names_of_this_layout_hidden,rules_and_llm,sgst,rules,correct
+netsuite_style,gstr2b,Amount (Cess),cess,names_of_this_layout_hidden,rules_and_llm,cess,rules,correct
+netsuite_style,gstr2b,Amount (Gross),invoice_total,names_of_this_layout_hidden,rules_and_llm,invoice_total,llm,correct
+netsuite_style,gstr2b,Date Filed,filed_on,names_of_this_layout_hidden,rules_and_llm,filed_on,llm,correct
+netsuite_style,gstr2b,Claimable,itc_available,names_of_this_layout_hidden,rules_and_llm,itc_available,llm,correct
+netsuite_style,gstr2b,Not Claimable Because,itc_reason,names_of_this_layout_hidden,rules_and_llm,itc_reason,llm,correct
+busy_style,purchase_order,Vch/Bill No,po_number,all_names_known,rules,,none,left_open
+busy_style,purchase_order,Vch Date,po_date,all_names_known,rules,,none,left_open
+busy_style,purchase_order,Account,supplier_name,all_names_known,rules,,none,left_open
+busy_style,purchase_order,GST No.,supplier_gstin,all_names_known,rules,,none,left_open
+busy_style,purchase_order,S.No.,line_number,all_names_known,rules,,none,left_open
+busy_style,purchase_order,Item Alias,item_code,all_names_known,rules,,none,left_open
+busy_style,purchase_order,Item Details,description,all_names_known,rules,,none,left_open
+busy_style,purchase_order,HSN Code,hsn,all_names_known,rules,hsn,rules,correct
+busy_style,purchase_order,Qty.,quantity,all_names_known,rules,quantity,rules,correct
+busy_style,purchase_order,Unit,,all_names_known,rules,,none,correct
+busy_style,purchase_order,List Price,unit_price,all_names_known,rules,,none,left_open
+busy_style,purchase_order,Tax %,gst_rate,all_names_known,rules,gst_rate,rules,correct
+busy_style,purchase_order,Vch/Bill No,po_number,all_names_known,rules_and_llm,po_number,llm,correct
+busy_style,purchase_order,Vch Date,po_date,all_names_known,rules_and_llm,po_date,llm,correct
+busy_style,purchase_order,Account,supplier_name,all_names_known,rules_and_llm,supplier_name,llm,correct
+busy_style,purchase_order,GST No.,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,llm,correct
+busy_style,purchase_order,S.No.,line_number,all_names_known,rules_and_llm,line_number,llm,correct
+busy_style,purchase_order,Item Alias,item_code,all_names_known,rules_and_llm,item_code,llm,correct
+busy_style,purchase_order,Item Details,description,all_names_known,rules_and_llm,description,llm,correct
+busy_style,purchase_order,HSN Code,hsn,all_names_known,rules_and_llm,hsn,rules,correct
+busy_style,purchase_order,Qty.,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+busy_style,purchase_order,Unit,,all_names_known,rules_and_llm,,none,correct
+busy_style,purchase_order,List Price,unit_price,all_names_known,rules_and_llm,unit_price,llm,correct
+busy_style,purchase_order,Tax %,gst_rate,all_names_known,rules_and_llm,gst_rate,rules,correct
+busy_style,purchase_order,Vch/Bill No,po_number,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,purchase_order,Vch Date,po_date,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,purchase_order,Account,supplier_name,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,purchase_order,GST No.,supplier_gstin,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,purchase_order,S.No.,line_number,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,purchase_order,Item Alias,item_code,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,purchase_order,Item Details,description,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,purchase_order,HSN Code,hsn,names_of_this_layout_hidden,rules,hsn,rules,correct
+busy_style,purchase_order,Qty.,quantity,names_of_this_layout_hidden,rules,quantity,rules,correct
+busy_style,purchase_order,Unit,,names_of_this_layout_hidden,rules,,none,correct
+busy_style,purchase_order,List Price,unit_price,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,purchase_order,Tax %,gst_rate,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,purchase_order,Vch/Bill No,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,llm,correct
+busy_style,purchase_order,Vch Date,po_date,names_of_this_layout_hidden,rules_and_llm,po_date,llm,correct
+busy_style,purchase_order,Account,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,llm,correct
+busy_style,purchase_order,GST No.,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,llm,correct
+busy_style,purchase_order,S.No.,line_number,names_of_this_layout_hidden,rules_and_llm,line_number,llm,correct
+busy_style,purchase_order,Item Alias,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,llm,correct
+busy_style,purchase_order,Item Details,description,names_of_this_layout_hidden,rules_and_llm,description,llm,correct
+busy_style,purchase_order,HSN Code,hsn,names_of_this_layout_hidden,rules_and_llm,hsn,rules,correct
+busy_style,purchase_order,Qty.,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,rules,correct
+busy_style,purchase_order,Unit,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+busy_style,purchase_order,List Price,unit_price,names_of_this_layout_hidden,rules_and_llm,unit_price,llm,correct
+busy_style,purchase_order,Tax %,gst_rate,names_of_this_layout_hidden,rules_and_llm,gst_rate,llm,correct
+busy_style,goods_receipt,MR No,grn_number,all_names_known,rules,,none,left_open
+busy_style,goods_receipt,MR Date,received_on,all_names_known,rules,,none,left_open
+busy_style,goods_receipt,Against PO,po_number,all_names_known,rules,,none,left_open
+busy_style,goods_receipt,Account,supplier_name,all_names_known,rules,,none,left_open
+busy_style,goods_receipt,Item Alias,item_code,all_names_known,rules,,none,left_open
+busy_style,goods_receipt,Item Details,description,all_names_known,rules,,none,left_open
+busy_style,goods_receipt,Qty. Recd.,quantity,all_names_known,rules,,none,left_open
+busy_style,goods_receipt,Unit,,all_names_known,rules,,none,correct
+busy_style,goods_receipt,MC Name,,all_names_known,rules,,none,correct
+busy_style,goods_receipt,MR No,grn_number,all_names_known,rules_and_llm,grn_number,llm,correct
+busy_style,goods_receipt,MR Date,received_on,all_names_known,rules_and_llm,received_on,llm,correct
+busy_style,goods_receipt,Against PO,po_number,all_names_known,rules_and_llm,po_number,llm,correct
+busy_style,goods_receipt,Account,supplier_name,all_names_known,rules_and_llm,,none,left_open
+busy_style,goods_receipt,Item Alias,item_code,all_names_known,rules_and_llm,item_code,llm,correct
+busy_style,goods_receipt,Item Details,description,all_names_known,rules_and_llm,description,llm,correct
+busy_style,goods_receipt,Qty. Recd.,quantity,all_names_known,rules_and_llm,quantity,llm,correct
+busy_style,goods_receipt,Unit,,all_names_known,rules_and_llm,,none,correct
+busy_style,goods_receipt,MC Name,,all_names_known,rules_and_llm,,none,correct
+busy_style,goods_receipt,MR No,grn_number,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,goods_receipt,MR Date,received_on,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,goods_receipt,Against PO,po_number,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,goods_receipt,Account,supplier_name,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,goods_receipt,Item Alias,item_code,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,goods_receipt,Item Details,description,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,goods_receipt,Qty. Recd.,quantity,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,goods_receipt,Unit,,names_of_this_layout_hidden,rules,,none,correct
+busy_style,goods_receipt,MC Name,,names_of_this_layout_hidden,rules,,none,correct
+busy_style,goods_receipt,MR No,grn_number,names_of_this_layout_hidden,rules_and_llm,grn_number,llm,correct
+busy_style,goods_receipt,MR Date,received_on,names_of_this_layout_hidden,rules_and_llm,received_on,llm,correct
+busy_style,goods_receipt,Against PO,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,llm,correct
+busy_style,goods_receipt,Account,supplier_name,names_of_this_layout_hidden,rules_and_llm,,none,left_open
+busy_style,goods_receipt,Item Alias,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,llm,correct
+busy_style,goods_receipt,Item Details,description,names_of_this_layout_hidden,rules_and_llm,description,llm,correct
+busy_style,goods_receipt,Qty. Recd.,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,llm,correct
+busy_style,goods_receipt,Unit,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+busy_style,goods_receipt,MC Name,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+busy_style,invoice,Vch No,entry_number,all_names_known,rules,,none,left_open
+busy_style,invoice,Vch Date,,all_names_known,rules,,none,correct
+busy_style,invoice,Party Bill No,invoice_number,all_names_known,rules,,none,left_open
+busy_style,invoice,Party Bill Date,invoice_date,all_names_known,rules,,none,left_open
+busy_style,invoice,Account,supplier_name,all_names_known,rules,,none,left_open
+busy_style,invoice,GST No.,supplier_gstin,all_names_known,rules,,none,left_open
+busy_style,invoice,Against PO,po_number,all_names_known,rules,,none,left_open
+busy_style,invoice,POS,place_of_supply,all_names_known,rules,place_of_supply,rules,correct
+busy_style,invoice,Item Alias,item_code,all_names_known,rules,,none,left_open
+busy_style,invoice,Item Details,description,all_names_known,rules,,none,left_open
+busy_style,invoice,HSN Code,hsn,all_names_known,rules,hsn,rules,correct
+busy_style,invoice,Qty.,quantity,all_names_known,rules,quantity,rules,correct
+busy_style,invoice,Unit,,all_names_known,rules,,none,correct
+busy_style,invoice,Price,unit_price,all_names_known,rules,unit_price,rules,correct
+busy_style,invoice,Taxable Amt,taxable_value,all_names_known,rules,taxable_value,rules,correct
+busy_style,invoice,Tax %,gst_rate,all_names_known,rules,gst_rate,rules,correct
+busy_style,invoice,IGST Amt,igst,all_names_known,rules,igst,rules,correct
+busy_style,invoice,CGST Amt,cgst,all_names_known,rules,cgst,rules,correct
+busy_style,invoice,SGST Amt,sgst,all_names_known,rules,sgst,rules,correct
+busy_style,invoice,Bill Amt,invoice_total,all_names_known,rules,,none,left_open
+busy_style,invoice,Vch No,entry_number,all_names_known,rules_and_llm,entry_number,llm,correct
+busy_style,invoice,Vch Date,,all_names_known,rules_and_llm,invoice_date,llm,wrong
+busy_style,invoice,Party Bill No,invoice_number,all_names_known,rules_and_llm,invoice_number,llm,correct
+busy_style,invoice,Party Bill Date,invoice_date,all_names_known,rules_and_llm,,none,left_open
+busy_style,invoice,Account,supplier_name,all_names_known,rules_and_llm,supplier_name,llm,correct
+busy_style,invoice,GST No.,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,llm,correct
+busy_style,invoice,Against PO,po_number,all_names_known,rules_and_llm,po_number,llm,correct
+busy_style,invoice,POS,place_of_supply,all_names_known,rules_and_llm,place_of_supply,rules,correct
+busy_style,invoice,Item Alias,item_code,all_names_known,rules_and_llm,item_code,llm,correct
+busy_style,invoice,Item Details,description,all_names_known,rules_and_llm,description,llm,correct
+busy_style,invoice,HSN Code,hsn,all_names_known,rules_and_llm,hsn,rules,correct
+busy_style,invoice,Qty.,quantity,all_names_known,rules_and_llm,quantity,rules,correct
+busy_style,invoice,Unit,,all_names_known,rules_and_llm,,none,correct
+busy_style,invoice,Price,unit_price,all_names_known,rules_and_llm,unit_price,rules,correct
+busy_style,invoice,Taxable Amt,taxable_value,all_names_known,rules_and_llm,taxable_value,rules,correct
+busy_style,invoice,Tax %,gst_rate,all_names_known,rules_and_llm,gst_rate,rules,correct
+busy_style,invoice,IGST Amt,igst,all_names_known,rules_and_llm,igst,rules,correct
+busy_style,invoice,CGST Amt,cgst,all_names_known,rules_and_llm,cgst,rules,correct
+busy_style,invoice,SGST Amt,sgst,all_names_known,rules_and_llm,sgst,rules,correct
+busy_style,invoice,Bill Amt,invoice_total,all_names_known,rules_and_llm,,none,left_open
+busy_style,invoice,Vch No,entry_number,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,invoice,Vch Date,,names_of_this_layout_hidden,rules,,none,correct
+busy_style,invoice,Party Bill No,invoice_number,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,invoice,Party Bill Date,invoice_date,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,invoice,Account,supplier_name,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,invoice,GST No.,supplier_gstin,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,invoice,Against PO,po_number,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,invoice,POS,place_of_supply,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,invoice,Item Alias,item_code,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,invoice,Item Details,description,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,invoice,HSN Code,hsn,names_of_this_layout_hidden,rules,hsn,rules,correct
+busy_style,invoice,Qty.,quantity,names_of_this_layout_hidden,rules,quantity,rules,correct
+busy_style,invoice,Unit,,names_of_this_layout_hidden,rules,,none,correct
+busy_style,invoice,Price,unit_price,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,invoice,Taxable Amt,taxable_value,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,invoice,Tax %,gst_rate,names_of_this_layout_hidden,rules,gst_rate,rules,correct
+busy_style,invoice,IGST Amt,igst,names_of_this_layout_hidden,rules,igst,rules,correct
+busy_style,invoice,CGST Amt,cgst,names_of_this_layout_hidden,rules,cgst,rules,correct
+busy_style,invoice,SGST Amt,sgst,names_of_this_layout_hidden,rules,sgst,rules,correct
+busy_style,invoice,Bill Amt,invoice_total,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,invoice,Vch No,entry_number,names_of_this_layout_hidden,rules_and_llm,entry_number,llm,correct
+busy_style,invoice,Vch Date,,names_of_this_layout_hidden,rules_and_llm,invoice_date,llm,wrong
+busy_style,invoice,Party Bill No,invoice_number,names_of_this_layout_hidden,rules_and_llm,invoice_number,llm,correct
+busy_style,invoice,Party Bill Date,invoice_date,names_of_this_layout_hidden,rules_and_llm,,none,left_open
+busy_style,invoice,Account,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,llm,correct
+busy_style,invoice,GST No.,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,llm,correct
+busy_style,invoice,Against PO,po_number,names_of_this_layout_hidden,rules_and_llm,po_number,llm,correct
+busy_style,invoice,POS,place_of_supply,names_of_this_layout_hidden,rules_and_llm,place_of_supply,llm,correct
+busy_style,invoice,Item Alias,item_code,names_of_this_layout_hidden,rules_and_llm,item_code,llm,correct
+busy_style,invoice,Item Details,description,names_of_this_layout_hidden,rules_and_llm,description,llm,correct
+busy_style,invoice,HSN Code,hsn,names_of_this_layout_hidden,rules_and_llm,hsn,rules,correct
+busy_style,invoice,Qty.,quantity,names_of_this_layout_hidden,rules_and_llm,quantity,rules,correct
+busy_style,invoice,Unit,,names_of_this_layout_hidden,rules_and_llm,,none,correct
+busy_style,invoice,Price,unit_price,names_of_this_layout_hidden,rules_and_llm,unit_price,llm,correct
+busy_style,invoice,Taxable Amt,taxable_value,names_of_this_layout_hidden,rules_and_llm,taxable_value,llm,correct
+busy_style,invoice,Tax %,gst_rate,names_of_this_layout_hidden,rules_and_llm,gst_rate,rules,correct
+busy_style,invoice,IGST Amt,igst,names_of_this_layout_hidden,rules_and_llm,igst,rules,correct
+busy_style,invoice,CGST Amt,cgst,names_of_this_layout_hidden,rules_and_llm,cgst,rules,correct
+busy_style,invoice,SGST Amt,sgst,names_of_this_layout_hidden,rules_and_llm,sgst,rules,correct
+busy_style,invoice,Bill Amt,invoice_total,names_of_this_layout_hidden,rules_and_llm,invoice_total,llm,correct
+busy_style,gstr2b,For Month,return_period,all_names_known,rules,,none,left_open
+busy_style,gstr2b,Party GST No.,supplier_gstin,all_names_known,rules,,none,left_open
+busy_style,gstr2b,Party,supplier_name,all_names_known,rules,supplier_name,rules,correct
+busy_style,gstr2b,Doc,document_type,all_names_known,rules,,none,left_open
+busy_style,gstr2b,Party Bill No,invoice_number,all_names_known,rules,,none,left_open
+busy_style,gstr2b,Party Bill Date,invoice_date,all_names_known,rules,,none,left_open
+busy_style,gstr2b,POS,place_of_supply,all_names_known,rules,place_of_supply,rules,correct
+busy_style,gstr2b,RCM,reverse_charge,all_names_known,rules,,none,left_open
+busy_style,gstr2b,Taxable Amt,taxable_value,all_names_known,rules,taxable_value,rules,correct
+busy_style,gstr2b,IGST Amt,igst,all_names_known,rules,igst,rules,correct
+busy_style,gstr2b,CGST Amt,cgst,all_names_known,rules,cgst,rules,correct
+busy_style,gstr2b,SGST Amt,sgst,all_names_known,rules,sgst,rules,correct
+busy_style,gstr2b,Cess Amt,cess,all_names_known,rules,cess,rules,correct
+busy_style,gstr2b,Bill Amt,invoice_total,all_names_known,rules,,none,left_open
+busy_style,gstr2b,Filed On,filed_on,all_names_known,rules,,none,left_open
+busy_style,gstr2b,ITC (Y/N),itc_available,all_names_known,rules,,none,left_open
+busy_style,gstr2b,Why No ITC,itc_reason,all_names_known,rules,,none,left_open
+busy_style,gstr2b,For Month,return_period,all_names_known,rules_and_llm,return_period,llm,correct
+busy_style,gstr2b,Party GST No.,supplier_gstin,all_names_known,rules_and_llm,supplier_gstin,llm,correct
+busy_style,gstr2b,Party,supplier_name,all_names_known,rules_and_llm,supplier_name,rules,correct
+busy_style,gstr2b,Doc,document_type,all_names_known,rules_and_llm,document_type,llm,correct
+busy_style,gstr2b,Party Bill No,invoice_number,all_names_known,rules_and_llm,invoice_number,llm,correct
+busy_style,gstr2b,Party Bill Date,invoice_date,all_names_known,rules_and_llm,invoice_date,llm,correct
+busy_style,gstr2b,POS,place_of_supply,all_names_known,rules_and_llm,place_of_supply,rules,correct
+busy_style,gstr2b,RCM,reverse_charge,all_names_known,rules_and_llm,reverse_charge,llm,correct
+busy_style,gstr2b,Taxable Amt,taxable_value,all_names_known,rules_and_llm,taxable_value,rules,correct
+busy_style,gstr2b,IGST Amt,igst,all_names_known,rules_and_llm,igst,rules,correct
+busy_style,gstr2b,CGST Amt,cgst,all_names_known,rules_and_llm,cgst,rules,correct
+busy_style,gstr2b,SGST Amt,sgst,all_names_known,rules_and_llm,sgst,rules,correct
+busy_style,gstr2b,Cess Amt,cess,all_names_known,rules_and_llm,cess,rules,correct
+busy_style,gstr2b,Bill Amt,invoice_total,all_names_known,rules_and_llm,invoice_total,llm,correct
+busy_style,gstr2b,Filed On,filed_on,all_names_known,rules_and_llm,filed_on,llm,correct
+busy_style,gstr2b,ITC (Y/N),itc_available,all_names_known,rules_and_llm,itc_available,llm,correct
+busy_style,gstr2b,Why No ITC,itc_reason,all_names_known,rules_and_llm,itc_reason,llm,correct
+busy_style,gstr2b,For Month,return_period,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,gstr2b,Party GST No.,supplier_gstin,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,gstr2b,Party,supplier_name,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,gstr2b,Doc,document_type,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,gstr2b,Party Bill No,invoice_number,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,gstr2b,Party Bill Date,invoice_date,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,gstr2b,POS,place_of_supply,names_of_this_layout_hidden,rules,place_of_supply,rules,correct
+busy_style,gstr2b,RCM,reverse_charge,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,gstr2b,Taxable Amt,taxable_value,names_of_this_layout_hidden,rules,taxable_value,rules,correct
+busy_style,gstr2b,IGST Amt,igst,names_of_this_layout_hidden,rules,igst,rules,correct
+busy_style,gstr2b,CGST Amt,cgst,names_of_this_layout_hidden,rules,cgst,rules,correct
+busy_style,gstr2b,SGST Amt,sgst,names_of_this_layout_hidden,rules,sgst,rules,correct
+busy_style,gstr2b,Cess Amt,cess,names_of_this_layout_hidden,rules,cess,rules,correct
+busy_style,gstr2b,Bill Amt,invoice_total,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,gstr2b,Filed On,filed_on,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,gstr2b,ITC (Y/N),itc_available,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,gstr2b,Why No ITC,itc_reason,names_of_this_layout_hidden,rules,,none,left_open
+busy_style,gstr2b,For Month,return_period,names_of_this_layout_hidden,rules_and_llm,return_period,llm,correct
+busy_style,gstr2b,Party GST No.,supplier_gstin,names_of_this_layout_hidden,rules_and_llm,supplier_gstin,llm,correct
+busy_style,gstr2b,Party,supplier_name,names_of_this_layout_hidden,rules_and_llm,supplier_name,llm,correct
+busy_style,gstr2b,Doc,document_type,names_of_this_layout_hidden,rules_and_llm,document_type,llm,correct
+busy_style,gstr2b,Party Bill No,invoice_number,names_of_this_layout_hidden,rules_and_llm,invoice_number,llm,correct
+busy_style,gstr2b,Party Bill Date,invoice_date,names_of_this_layout_hidden,rules_and_llm,invoice_date,llm,correct
+busy_style,gstr2b,POS,place_of_supply,names_of_this_layout_hidden,rules_and_llm,place_of_supply,rules,correct
+busy_style,gstr2b,RCM,reverse_charge,names_of_this_layout_hidden,rules_and_llm,reverse_charge,llm,correct
+busy_style,gstr2b,Taxable Amt,taxable_value,names_of_this_layout_hidden,rules_and_llm,taxable_value,rules,correct
+busy_style,gstr2b,IGST Amt,igst,names_of_this_layout_hidden,rules_and_llm,igst,rules,correct
+busy_style,gstr2b,CGST Amt,cgst,names_of_this_layout_hidden,rules_and_llm,cgst,rules,correct
+busy_style,gstr2b,SGST Amt,sgst,names_of_this_layout_hidden,rules_and_llm,sgst,rules,correct
+busy_style,gstr2b,Cess Amt,cess,names_of_this_layout_hidden,rules_and_llm,cess,rules,correct
+busy_style,gstr2b,Bill Amt,invoice_total,names_of_this_layout_hidden,rules_and_llm,invoice_total,llm,correct
+busy_style,gstr2b,Filed On,filed_on,names_of_this_layout_hidden,rules_and_llm,filed_on,llm,correct
+busy_style,gstr2b,ITC (Y/N),itc_available,names_of_this_layout_hidden,rules_and_llm,itc_available,llm,correct
+busy_style,gstr2b,Why No ITC,itc_reason,names_of_this_layout_hidden,rules_and_llm,itc_reason,llm,correct
