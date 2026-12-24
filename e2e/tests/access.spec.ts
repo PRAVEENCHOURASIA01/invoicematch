@@ -71,3 +71,9 @@ test.describe('on a phone', () => {
     await expect(list).toBeVisible()
   })
 })
+
+test('the page is served with the security headers of the live site', async ({ page }) => {
+  const headers = (await page.goto('/'))?.headers() ?? {}
+  expect(headers['content-security-policy']).toContain("default-src 'self'")
+  expect(headers['x-content-type-options']).toBe('nosniff')
+})
