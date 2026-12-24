@@ -1,4 +1,4 @@
-.PHONY: check check-simulator check-backend check-evaluation check-frontend test-browser evaluate evaluate-llm final verify-results serve web
+.PHONY: check check-simulator check-backend check-evaluation check-frontend test-browser test-live evaluate evaluate-llm final verify-results serve web
 
 check: check-simulator check-backend check-evaluation check-frontend
 
@@ -11,6 +11,9 @@ check-frontend:
 
 test-browser:
 	npm --prefix e2e test
+
+test-live:
+	cd e2e && LIVE_URL=https://invoicematch-beige.vercel.app npx playwright test --config live.config.ts
 
 evaluate:
 	cd evaluation && uv run python -m evaluation --split development --save
