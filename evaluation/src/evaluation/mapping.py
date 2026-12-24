@@ -119,16 +119,23 @@ def totals(scores: list[ColumnScore]) -> dict:
 
 
 def show_mapping(report: dict) -> str:
+    lines = ["All layouts", *show_books(report["totals"])]
+    if report["unseen_layouts"]:
+        lines += ["", "Layouts not used in development", *show_books(report["unseen_layouts"])]
+    failed = [call for call in report["llm_calls"] if call["failure"]]
+    lines.append(f"LLM calls: {len(report['llm_calls'])}, failed: {len(failed)}")
+    return "\n".join(lines)
+
+
+def show_books(books: dict) -> list[str]:
     lines = [f"{'Header names':32}{'Method':16}{'Columns':>8}{'Accuracy':>10}{'Left open':>11}{'Wrong':>7}"]
-    for book, methods in report["totals"].items():
+    for book, methods in books.items():
         for method, found in methods.items():
             share = f"{as_percent(found['accuracy'])}%"
             lines.append(
                 f"{book:32}{method:16}{found['columns']:>8}{share:>10}{found['left_open']:>11}{found['wrong']:>7}"
             )
-    failed = [call for call in report["llm_calls"] if call["failure"]]
-    lines.append(f"LLM calls: {len(report['llm_calls'])}, failed: {len(failed)}")
-    return "\n".join(lines)
+    return lines
 
 
 def as_percent(share: str) -> str:

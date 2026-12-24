@@ -1,4 +1,4 @@
-.PHONY: check check-simulator check-backend check-evaluation check-frontend test-browser evaluate evaluate-llm serve web
+.PHONY: check check-simulator check-backend check-evaluation check-frontend test-browser evaluate evaluate-llm final verify-results serve web
 
 check: check-simulator check-backend check-evaluation check-frontend
 
@@ -18,6 +18,16 @@ evaluate:
 evaluate-llm:
 	cd evaluation && uv run python -m evaluation --split development --measure mapping --save
 	cd evaluation && uv run python -m evaluation --split development --measure writing --save
+
+final:
+	cd evaluation && uv run python -m evaluation --split test --save
+	cd evaluation && uv run python -m evaluation --split test --measure mapping --save
+
+verify-results:
+	cd evaluation && uv run python -m evaluation --split development --check
+	cd evaluation && uv run python -m evaluation --split development --measure mapping --check
+	cd evaluation && uv run python -m evaluation --split test --check
+	cd evaluation && uv run python -m evaluation --split test --measure mapping --check
 
 serve:
 	mkdir -p data

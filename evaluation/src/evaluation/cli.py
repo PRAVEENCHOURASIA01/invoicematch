@@ -7,6 +7,7 @@ from pathlib import Path
 from invoicematch.llm.providers import LlmFailed, Provider, load_llm_limits, provider_from
 from invoicematch.rules_file import load_rules
 
+from evaluation.check import differences, same_mapping
 from evaluation.mapping import measure_layout, save_mapping, show_mapping, totals
 from evaluation.paths import DATA, LIMITS, RESULTS, ROOT, RULES, SEEDS
 from evaluation.report import build_report, save, show
@@ -45,15 +46,27 @@ def read_arguments() -> argparse.Namespace:
     parser = argparse.ArgumentParser(prog="evaluation")
     parser.add_argument("--split", choices=("development", "test"), required=True)
     parser.add_argument("--measure", choices=tuple(MEASURES), default="matching")
-    parser.add_argument("--save", action="store_true")
+    action = parser.add_mutually_exclusive_group()
+    action.add_argument("--save", action="store_true")
+    action.add_argument("--check", action="store_true")
     parser.add_argument("--data", type=Path, default=DATA)
     return parser.parse_args()
 
 
 def main() -> None:
     arguments = read_arguments()
-    split = tomllib.loads(SEEDS.read_text(encoding="utf-8"))[arguments.split]
+    splits = tomllib.loads(SEEDS.read_text(encoding="utf-8"))
+    split = splits[arguments.split]
+    split["unseen_layouts"] = [
+        name for name in split["layouts"] if name not in splits["development"]["layouts"]
+    ]
     MEASURES[arguments.measure](arguments, split)
+
+
+def finish_check(found: list[str]) -> None:
+    if found:
+        raise SystemExit("These saved results cannot be reproduced: " + ", ".join(found))
+    print("\nThe saved results are reproduced exactly.")
 
 
 def refuse_uncommitted(arguments: argparse.Namespace, run: dict) -> None:
@@ -85,8 +98,11 @@ def measure_mapping(arguments: argparse.Namespace, split: dict) -> None:
         for layout in layouts
         for score in measure_layout(layout, seed, layouts, arguments.data, provider, calls)
     ]
-    report = {"run": run, "totals": totals(scores), "llm_calls": calls}
+    unseen = [score for score in scores if score.layout in split["unseen_layouts"]]
+    report = {"run": run, "totals": totals(scores), "unseen_layouts": totals(unseen), "llm_calls": calls}
     print(show_mapping(report))
+    if arguments.check:
+        finish_check(same_mapping(RESULTS / arguments.split, report))
     if arguments.save:
         save_mapping(RESULTS / arguments.split, report, scores)
         print(f"\nSaved to {RESULTS.relative_to(ROOT) / arguments.split}")
@@ -116,6 +132,8 @@ def measure_matching(arguments: argparse.Namespace, split: dict) -> None:
     scored = run_split(pairs, arguments.data, rules)
     report = build_report(run, rules, scored)
     print(show(report["totals"]))
+    if arguments.check:
+        finish_check(differences(RESULTS / arguments.split, report, scored))
     if arguments.save:
         save(RESULTS / arguments.split, report, scored)
         print(f"\nSaved to {RESULTS.relative_to(ROOT) / arguments.split}")
