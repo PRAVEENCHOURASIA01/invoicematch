@@ -1,0 +1,64 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    name: ${{ matrix.project }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [simulator, backend, evaluation]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - name: Start PostgreSQL
+        if: matrix.project == 'backend'
+        run: |
+          sudo systemctl start postgresql.service
+          sudo -u postgres psql -c "CREATE ROLE tester LOGIN PASSWORD 'tester'" -c "CREATE DATABASE invoicematch OWNER tester"
+          echo "TEST_POSTGRES_URL=postgresql://tester:tester@localhost:5432/invoicematch" >> "$GITHUB_ENV"
+      - run: make check-${{ matrix.project }}
+
+  results:
+    name: saved results
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: make verify-results
+
+  browser:
+    name: web page and browser
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - run: npm --prefix frontend ci
+      - run: npm --prefix e2e ci
+      - run: make check-frontend
+      - run: cd e2e && npx playwright install --with-deps chromium
+      - run: make test-browser
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: browser-report
+          path: e2e/playwright-report
+          retention-days: 7
