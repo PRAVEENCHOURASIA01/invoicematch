@@ -5,12 +5,13 @@ from datetime import UTC, datetime, timedelta
 from hashlib import sha256
 from pathlib import Path
 
-from sqlalchemy import delete, select
+from sqlalchemy import Engine, delete, select
 from sqlalchemy.dialects import postgresql, sqlite
 from sqlalchemy.orm import Session
 
 from invoicematch.problems import NoWorkspace, TooManyRequests
 from invoicematch.store.audit import PERSON, entry, record
+from invoicematch.store.database import transaction
 from invoicematch.store.scope import Scope
 from invoicematch.store.tables import Base, RequestCounter, Workspace
 
@@ -25,6 +26,7 @@ class VisitorLimits:
     window_seconds: int
     per_workspace: int
     new_workspaces_per_address: int
+    new_workspaces_per_day: int
 
 
 def load_visitor_limits(path: Path) -> VisitorLimits:
@@ -91,6 +93,28 @@ def purge_expired(session: Session, limits: VisitorLimits) -> int:
         )
     )
     return len(expired)
+
+
+def purge_all_expired(engine: Engine, limits: VisitorLimits) -> int:
+    total = 0
+    while True:
+        with transaction(engine) as session:
+            purged = purge_expired(session, limits)
+        total += purged
+        if purged < PURGED_PER_REQUEST:
+            return total
+
+
+def count_new_workspace(engine: Engine, address: str, limits: VisitorLimits) -> None:
+    with transaction(engine) as session:
+        count_request(session, f"address {address}", limits.new_workspaces_per_address, limits.window_seconds)
+    try:
+        with transaction(engine) as session:
+            count_request(session, "new workspaces", limits.new_workspaces_per_day, DAY_IN_SECONDS)
+    except TooManyRequests:
+        raise TooManyRequests(
+            "The demo has reached its limit for today. Please try again tomorrow."
+        ) from None
 
 
 def count_request(session: Session, key: str, allowed: int, window_seconds: int) -> None:

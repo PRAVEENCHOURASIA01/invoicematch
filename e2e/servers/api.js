@@ -13,6 +13,7 @@ const limits = join(config, 'limits.toml')
 const raised = readFileSync(limits, 'utf-8')
   .replace(/^per_workspace = .*$/m, 'per_workspace = 5000')
   .replace(/^new_workspaces_per_address = .*$/m, 'new_workspaces_per_address = 1000')
+  .replace(/^new_workspaces_per_day = .*$/m, 'new_workspaces_per_day = 1000')
 writeFileSync(limits, raised)
 
 const options = {

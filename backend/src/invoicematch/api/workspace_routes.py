@@ -1,9 +1,9 @@
 from fastapi import APIRouter, Request, Response
 
-from invoicematch.api.context import COOKIE, context_of, scoped
+from invoicematch.api.context import COOKIE, address_of, context_of, scoped
 from invoicematch.api.shapes import WorkspaceOut
 from invoicematch.store.database import transaction
-from invoicematch.store.workspaces import count_request, create_workspace, purge, purge_expired
+from invoicematch.store.workspaces import count_new_workspace, create_workspace, purge, purge_expired
 
 router = APIRouter(prefix="/api/workspace", tags=["workspace"])
 
@@ -12,9 +12,7 @@ router = APIRouter(prefix="/api/workspace", tags=["workspace"])
 def start(request: Request, response: Response) -> WorkspaceOut:
     context = context_of(request)
     limits = context.visitor_limits
-    address = request.client.host if request.client else "unknown"
-    with transaction(context.engine) as session:
-        count_request(session, f"address {address}", limits.new_workspaces_per_address, limits.window_seconds)
+    count_new_workspace(context.engine, address_of(request), limits)
     with transaction(context.engine) as session:
         purge_expired(session, limits)
     with transaction(context.engine) as session:

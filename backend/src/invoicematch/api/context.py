@@ -26,10 +26,19 @@ class Context:
     secure_cookie: bool
     assistant: Assistant
     sample_folder: Path
+    address_header: str | None = None
+    cleanup_secret: str = ""
 
 
 def context_of(request: Request) -> Context:
     return request.app.state.context
+
+
+def address_of(request: Request) -> str:
+    header = context_of(request).address_header
+    if header:
+        return request.headers.get(header) or "unknown"
+    return request.client.host if request.client else "unknown"
 
 
 @contextmanager

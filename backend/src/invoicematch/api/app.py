@@ -3,7 +3,7 @@ from pathlib import Path
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 
-from invoicematch.api import draft_routes, result_routes, upload_routes, workspace_routes
+from invoicematch.api import cleanup_routes, draft_routes, result_routes, upload_routes, workspace_routes
 from invoicematch.api.context import Context
 from invoicematch.ingest.files import load_file_limits
 from invoicematch.ingest.headers import load_header_book
@@ -12,6 +12,8 @@ from invoicematch.llm.providers import load_llm_limits, provider_from
 from invoicematch.problems import Problem
 from invoicematch.rules_file import load_rules
 from invoicematch.settings import (
+    address_header,
+    cleanup_secret,
     config_folder,
     cookie_must_be_secure,
     database_url,
@@ -48,6 +50,8 @@ def load_context() -> Context:
         secure_cookie=cookie_must_be_secure(),
         assistant=load_assistant(config, states),
         sample_folder=sample_folder(),
+        address_header=address_header(),
+        cleanup_secret=cleanup_secret(),
     )
 
 
@@ -64,6 +68,6 @@ def create_app(context: Context | None = None) -> FastAPI:
     )
     app.state.context = context
     app.add_exception_handler(Problem, show_problem)
-    for routes in (workspace_routes, upload_routes, result_routes, draft_routes):
+    for routes in (workspace_routes, upload_routes, result_routes, draft_routes, cleanup_routes):
         app.include_router(routes.router)
     return app

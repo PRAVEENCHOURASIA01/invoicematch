@@ -48,7 +48,8 @@ def engine(request, empty_database, tmp_path):
 @pytest.fixture
 def context(engine):
     limits = ROOT / "config" / "limits.toml"
-    visitor = replace(load_visitor_limits(limits), per_workspace=1000, new_workspaces_per_address=1000)
+    raised = {"per_workspace": 1000, "new_workspaces_per_address": 1000, "new_workspaces_per_day": 100000}
+    visitor = replace(load_visitor_limits(limits), **raised)
     states = load_states(ROOT / "config" / "states.toml")
     assistant = replace(load_assistant(ROOT / "config", states), provider=None)
     return Context(engine, RULES, states, load_file_limits(limits), visitor, True, assistant, ROOT / "sample")
